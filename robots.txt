@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /aari-demo
+
+Sitemap: https://www.aasvaalabs.com/sitemap.xml
