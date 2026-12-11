@@ -116,6 +116,23 @@
     });});
   });
 
+
+  // ROI calculator: indicative productivity value, all maths in the browser
+  d.querySelectorAll('[data-roi]').forEach(function(box){
+    var v=function(k){var el=box.querySelector('[data-k="'+k+'"]');var n=parseFloat(el&&el.value);return isFinite(n)&&n>0?n:0;};
+    var o=function(k,t){var el=box.querySelector('[data-o="'+k+'"]');if(el)el.textContent=t;};
+    var inr=function(x){var neg=x<0;x=Math.abs(x);var t;
+      if(x>=1e7)t='\u20B9'+(x/1e7).toFixed(2)+' crore';else if(x>=1e5)t='\u20B9'+(x/1e5).toFixed(2)+' lakh';else t='\u20B9'+Math.round(x).toLocaleString('en-IN');
+      return (neg?'minus ':'')+t;};
+    var calc=function(){
+      var hours=v('emp')*v('hrs')*v('days')*Math.min(v('cut'),100)/100;
+      var year=hours*v('rate'), month=year/12, setup=v('setup'), mon=v('month');
+      var net=year-setup-12*mon, gain=month-mon;
+      o('hours',Math.round(hours).toLocaleString('en-IN'));o('month',inr(month));o('year',inr(year));o('net',inr(net));
+      o('pay',!setup&&!mon?'Add your costs':(gain<=0?'Running cost is higher than the value':(setup?(Math.ceil(setup/gain*10)/10)+' months':'From month one')));
+    };
+    box.addEventListener('input',calc);calc();
+  });
   // copy email
   d.querySelectorAll('[data-copy]').forEach(function(btn){
     btn.addEventListener('click',function(e){
@@ -131,7 +148,18 @@
     var WA='918058888814', MAIL='saksham@aasvaalabs.com';
     var q=function(id){return d.getElementById(id);};
     var topic=new URLSearchParams(location.search).get('topic');
-    if(topic){var r=form.querySelector('input[name=type][value="'+topic.replace(/"/g,'')+'"]'); if(r) r.checked=true;}
+    // each buyer gets its own next step
+    var INTENT={
+      'Government':['Request a workshop','A workshop for your department.','Tell us the department and the work you want to improve. We will run a use-case workshop on your own records.','Governance OS'],
+      'Enterprise':['Book a technical demo','See Manthaan on your own systems.','Tell us which systems you run and what you want to solve. We will show it working on data like yours, with your IT team in the room.','Manthaan Enterprise and Factory OS'],
+      'Growing business (AARI)':['Free AI assessment','Start with your free AI score.','Take the free AI score first, or tell us what you want to solve and we will suggest the first workflow for Manthaan Lite.','Manthaan Lite'],
+      'Partner or SI':['Discuss partnership','Build, sell or deploy Manthaan with us.','Tell us about your clients and the projects you run. We will come back with where Manthaan fits first.','A partnership']
+    };
+    var setIntent=function(t){var m=INTENT[t];if(!m)return;
+      if(q('c-k'))q('c-k').textContent=m[0];if(q('c-h'))q('c-h').textContent=m[1];if(q('c-l'))q('c-l').textContent=m[2];
+      var sel=q('f-demo');if(sel){for(var i=0;i<sel.options.length;i++){if(sel.options[i].text===m[3]){sel.selectedIndex=i;break;}}}};
+    if(topic){var r=form.querySelector('input[name=type][value="'+topic.replace(/"/g,'')+'"]'); if(r){r.checked=true;setIntent(r.value);}}
+    form.addEventListener('change',function(e){if(e.target.name==='type')setIntent(e.target.value);});
     var fields=[['f-name','e-name','Please add your name.'],['f-org','e-org','Please add your organisation.'],['f-email','e-email','Please add a valid email.'],['f-msg','e-msg','Tell us briefly what you want to solve.']];
     var check=function(show){var first=null;fields.forEach(function(f){var el=q(f[0]),v=el.value.trim(),ok=v.length>1;
       if(f[0]==='f-email')ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);

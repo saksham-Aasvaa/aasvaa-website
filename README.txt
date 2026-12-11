@@ -1,7 +1,23 @@
-Aasvaa Innovation Labs website (www.aasvaalabs.com), version 4.1
+Aasvaa Innovation Labs website (www.aasvaalabs.com), version 5
 =================================================================
 
 A plain static website. No build step, no server code, no database.
+
+What changed in version 5 (12 Dec 2026)
+- Home page shortened, with four starting points: government (Request a
+  workshop), enterprise (Book a technical demo), growing business (free AI
+  assessment) and partners (Discuss partnership). The contact page changes
+  its heading for each one.
+- Enterprise page: Factory OS outcomes (marked Potential benefit) and an
+  ROI calculator (enterprise.html#roi).
+- New pages: partners.html (partner programme) and privacy.html.
+- Platform page: integration list with the status of each system.
+- vercel.json redirects common old addresses (/about, /services,
+  /contact-us and similar) to the new pages.
+- Page-visit counts: the pages load Vercel Web Analytics. It does nothing
+  until you switch on Web Analytics for this project in Vercel.
+- After going live, ask Google Search Console to re-crawl
+  https://www.aasvaalabs.com/sitemap.xml so old pages drop out of search.
 
 How to put it live (Vercel)
 1. Deploy this folder as a static site (no framework, no build command,
@@ -37,6 +53,7 @@ Pages
 - 404.html                    Page not found
 - robots.txt, sitemap.xml     For search engines
 - vercel.json                 Hosting settings for Vercel
+- partners.html, privacy.html Partner programme and privacy notice
 - assets/Aasvaa-Brochure.pdf  Downloadable brochure (16 widescreen slides)
 
 SEO built in: page titles and descriptions, canonical links, social preview

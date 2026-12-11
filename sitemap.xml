@@ -1,13 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.aasvaalabs.com/</loc><lastmod>2026-12-11</lastmod><priority>1.0</priority></url>
-  <url><loc>https://www.aasvaalabs.com/platform</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
-  <url><loc>https://www.aasvaalabs.com/government</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
-  <url><loc>https://www.aasvaalabs.com/enterprise</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
-  <url><loc>https://www.aasvaalabs.com/manthaan-lite</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
-  <url><loc>https://www.aasvaalabs.com/aari</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
-  <url><loc>https://www.aasvaalabs.com/aari-readiness-check</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
-  <url><loc>https://www.aasvaalabs.com/viksit-rajasthan</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
-  <url><loc>https://www.aasvaalabs.com/company</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
-  <url><loc>https://www.aasvaalabs.com/contact</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.aasvaalabs.com/</loc><lastmod>2026-12-12</lastmod><priority>1.0</priority></url>
+  <url><loc>https://www.aasvaalabs.com/platform</loc><lastmod>2026-12-12</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.aasvaalabs.com/government</loc><lastmod>2026-12-12</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.aasvaalabs.com/enterprise</loc><lastmod>2026-12-12</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.aasvaalabs.com/manthaan-lite</loc><lastmod>2026-12-12</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.aasvaalabs.com/aari</loc><lastmod>2026-12-12</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.aasvaalabs.com/aari-readiness-check</loc><lastmod>2026-12-12</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.aasvaalabs.com/viksit-rajasthan</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.aasvaalabs.com/partners</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.aasvaalabs.com/company</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.aasvaalabs.com/contact</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.aasvaalabs.com/privacy</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 </urlset>
