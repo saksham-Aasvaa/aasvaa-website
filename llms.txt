@@ -1,0 +1,37 @@
+# Aasvaa Innovation Labs
+
+> Aasvaa Innovation Labs (Aasvaa Universal Private Limited) is an AI company in Jaipur, India. It builds Manthaan OS, sovereign AI for Indian government and enterprise that runs on premises, in a private or government cloud, or hybrid, connects existing systems such as SAP, Tally, files and portals, answers in Hindi and English with sources, and logs every step.
+
+Key facts:
+- Company: Aasvaa Innovation Labs, operating brand of Aasvaa Universal Private Limited, 313, Shastri Nagar, Jaipur 302016, Rajasthan, India.
+- Contact: saksham@aasvaalabs.com, +91 80588 88814 (call or WhatsApp).
+- Platform: Manthaan OS, a sovereign, private AI platform. Data, models and logs can stay inside the customer's boundary. Access follows role and jurisdiction. Answers cite their sources and totals are computed by code.
+- Live reference: Manthaan runs the Viksit Rajasthan @ 2047 planning portal for the Government of Rajasthan (RITI), with plans for 14,402 Gram Panchayats and 10,245 urban wards.
+- Free tool: AARI, a free AI readiness check that scores an organisation in 8 areas in about 5 minutes and gives use cases and a 90-day plan.
+
+## Products
+
+- [Manthaan OS](https://www.aasvaalabs.com/platform): the sovereign AI platform under every product; on-premise or cloud; SAP, Tally and files; Hindi and English.
+- [Governance OS](https://www.aasvaalabs.com/government): AI for government departments: plan, decide, budget, execute and allocate. Planning is live in Rajasthan; later stages are being built.
+- [Manthaan Enterprise and Factory OS](https://www.aasvaalabs.com/enterprise): private AI for business and manufacturing on SAP, Tally and plant data. Available for pilot.
+- [Manthaan Lite](https://www.aasvaalabs.com/manthaan-lite): a light AI desk for growing businesses that reads Tally, Excel and Google Sheets read-only.
+- [AARI free AI readiness check](https://www.aasvaalabs.com/aari): free AI score in 8 areas with a 90-day plan. [Take the check](https://www.aasvaalabs.com/aari-readiness-check).
+
+## Proof and company
+
+- [Viksit Rajasthan @ 2047 case study](https://www.aasvaalabs.com/viksit-rajasthan): the live state planning portal built on Manthaan.
+- [About Aasvaa](https://www.aasvaalabs.com/company): principles, track record and company details.
+- [Partner programme](https://www.aasvaalabs.com/partners): for system integrators, consultants and technology partners.
+- [Contact and demos](https://www.aasvaalabs.com/contact): book a demo or a government workshop.
+
+## Blog
+
+- [What sovereign AI means for Indian government departments](https://www.aasvaalabs.com/blog/sovereign-ai-for-government-departments-india): What sovereign AI means for an Indian government department, what to check before you buy, and how to start with one workflow that keeps data inside.
+- [How to check your organisation's AI readiness in 8 areas](https://www.aasvaalabs.com/blog/how-to-check-ai-readiness): A simple way to check if your business or department is ready for AI: eight areas to score, questions to ask in each, and signs you are ready to start.
+- [Using AI on SAP and Tally data in manufacturing: a practical start](https://www.aasvaalabs.com/blog/ai-on-sap-and-tally-data-manufacturing): A practical way for Indian manufacturers to use AI on the data SAP, Tally and plant spreadsheets already hold: read first, one workflow, data kept inside.
+
+## Optional
+
+- [Privacy notice](https://www.aasvaalabs.com/privacy)
+- [Sitemap](https://www.aasvaalabs.com/sitemap.xml)
+- [Blog RSS feed](https://www.aasvaalabs.com/blog/feed.xml)
