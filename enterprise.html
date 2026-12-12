@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=550b1916">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.aasvaalabs.com/"}, {"@type": "ListItem", "position": 2, "name": "Enterprise", "item": "https://www.aasvaalabs.com/enterprise"}]}</script>
 
 <script>document.documentElement.className+=" js"</script>
@@ -80,24 +80,76 @@
   </div>
 </section>
 
-<section class="sec" id="roi">
+<section class="sec dark texture roi-sec" id="roi">
   <div class="wrap">
-    <div class="head" data-rv><span class="kicker">ROI calculator</span><h2 class="t-h2">What are the manual hours in your team worth?</h2><p class="lead">Change the numbers to fit your team. Add your own cost figures to see the value left after costs.</p></div>
-    <div class="roi" data-roi data-rv>
-  <form class="roi-in" onsubmit="return false" aria-label="ROI calculator inputs"><div class="field"><label for="roi-emp">People doing the manual work</label><div class="rin"><input id="roi-emp" data-k="emp" type="number" inputmode="decimal" min="1" step="1" value="10"></div></div><div class="field"><label for="roi-hrs">Manual hours per person per day</label><div class="rin"><input id="roi-hrs" data-k="hrs" type="number" inputmode="decimal" min="0.5" step="0.5" value="2"><span>hours</span></div></div><div class="field"><label for="roi-rate">Cost of one hour of their time</label><div class="rin"><input id="roi-rate" data-k="rate" type="number" inputmode="decimal" min="50" step="10" value="350"><span>&#8377;</span></div></div><div class="field"><label for="roi-days">Working days a year</label><div class="rin"><input id="roi-days" data-k="days" type="number" inputmode="decimal" min="200" step="1" value="312"><span>days</span></div></div><div class="field"><label for="roi-cut">Share of that time saved</label><div class="rin"><input id="roi-cut" data-k="cut" type="number" inputmode="decimal" min="10" step="5" value="70"><span>%</span></div></div><div class="field"><label for="roi-setup">One-time set-up cost (yours to enter)</label><div class="rin"><input id="roi-setup" data-k="setup" type="number" inputmode="decimal" min="0" step="1000" value="0"><span>&#8377;</span></div></div><div class="field"><label for="roi-month">Monthly running cost (yours to enter)</label><div class="rin"><input id="roi-month" data-k="month" type="number" inputmode="decimal" min="0" step="500" value="0"><span>&#8377;</span></div></div></form>
-  <div class="roi-out" aria-live="polite">
-    <span class="kicker">Indicative value</span>
-    <div class="ro"><span>Hours recovered a year</span><b data-o="hours">4,368</b></div>
-    <div class="ro"><span>Productivity value a month</span><b data-o="month">&#8377;1.27 lakh</b></div>
-    <div class="ro big"><span>Productivity value a year</span><b data-o="year">&#8377;15.29 lakh</b></div>
-    <div class="ro"><span>Net value in year one, after your costs</span><b data-o="net">&#8377;15.29 lakh</b></div>
-    <div class="ro"><span>Months to pay back set-up</span><b data-o="pay">Add your costs</b></div>
-    <p class="note">Example: 10 people &times; 2 hours a day &times; 312 days &times; 70% saved = 4,368 hours a year. At &#8377;350 an hour, that is about &#8377;15.29 lakh a year of time freed up. This is productivity value, not guaranteed cash savings.</p>
-    <div class="btns"><a class="btn btn-y" href="contact.html?topic=Enterprise">Check these numbers with us <span class="arr" aria-hidden="true">&rarr;</span></a></div>
-  </div>
+    <div class="head" data-rv><span class="kicker">Free ROI calculator</span><h2 class="t-h2">What are the manual hours in your plant and office <span class="hl">worth?</span></h2><p class="lead">Move the sliders to match your team. The value updates as you go. No sign-up needed.</p></div>
+    <div class="calc" data-roi data-rv>
+      <form class="calc-in" onsubmit="return false" aria-label="ROI calculator inputs">
+        <div class="presets"><span>Try an example</span><button type="button" class="chip" data-preset="5,1.5,250,60">Small office</button><button type="button" class="chip" data-preset="10,2,350,70">Accounts and sales team</button><button type="button" class="chip" data-preset="25,1.5,400,60">Plant reporting team</button></div>
+        <div class="sl">
+  <div class="sl-top"><label for="roi-emp">People doing the manual work</label><span class="sl-v"><input class="sl-num" type="number" inputmode="decimal" data-k="emp" min="1" step="1" value="10" aria-label="People doing the manual work, exact number"><span class="u">people</span></span></div>
+  <input class="sl-r" id="roi-emp" type="range" data-k="emp" min="1" max="200" step="1" value="10">
+</div><div class="sl">
+  <div class="sl-top"><label for="roi-hrs">Hours each spends on it a day</label><span class="sl-v"><input class="sl-num" type="number" inputmode="decimal" data-k="hrs" min="0.5" step="0.5" value="2" aria-label="Hours each spends on it a day, exact number"><span class="u">hours</span></span></div>
+  <input class="sl-r" id="roi-hrs" type="range" data-k="hrs" min="0.5" max="8" step="0.5" value="2">
+</div><div class="sl">
+  <div class="sl-top"><label for="roi-rate">Cost of one hour of their time</label><span class="sl-v"><span class="u">&#8377;</span><input class="sl-num" type="number" inputmode="decimal" data-k="rate" min="100" step="50" value="350" aria-label="Cost of one hour of their time, exact number"></span></div>
+  <input class="sl-r" id="roi-rate" type="range" data-k="rate" min="100" max="3000" step="50" value="350">
+</div><div class="sl">
+  <div class="sl-top"><label for="roi-cut">Share of that time AI can take off</label><span class="sl-v"><input class="sl-num" type="number" inputmode="decimal" data-k="cut" min="10" step="5" value="70" aria-label="Share of that time AI can take off, exact number"><span class="u">%</span></span></div>
+  <input class="sl-r" id="roi-cut" type="range" data-k="cut" min="10" max="90" step="5" value="70">
 </div>
+        <div class="seg" role="radiogroup" aria-labelledby="roi-wk"><span class="seg-l" id="roi-wk">Working week</span><div class="segw">
+          <label><input type="radio" name="roi-days" data-k="days" value="260">5 days</label>
+          <label><input type="radio" name="roi-days" data-k="days" value="286">5&frac12; days</label>
+          <label><input type="radio" name="roi-days" data-k="days" value="312" checked>6 days</label>
+        </div></div>
+        <details class="costs"><summary>Add your costs to see payback <span class="opt">(optional)</span></summary>
+          <div class="cost-row">
+            <label>One-time set-up<span class="cin"><span class="u">&#8377;</span><input type="number" inputmode="numeric" data-k="setup" min="0" step="1000" placeholder="0"></span></label>
+            <label>Running cost a month<span class="cin"><span class="u">&#8377;</span><input type="number" inputmode="numeric" data-k="month" min="0" step="500" placeholder="0"></span></label>
+          </div>
+        </details>
+      </form>
+      <div class="calc-out" aria-live="polite">
+        <span class="co-k">Your indicative value</span>
+        <div class="co-big"><b data-o="year">&#8377;15.29 lakh</b><span>a year of team time freed up</span></div>
+        <div class="co-kpis">
+          <div><b data-o="hours">4,368</b><span>hours back a year</span></div>
+          <div><b data-o="month">&#8377;1.27 lakh</b><span>value a month</span></div>
+          <div><b data-o="fte">1.8</b><span>full-time people freed</span></div>
+        </div>
+        <div class="co-bars">
+          <div class="cb"><span>Manual hours a month today</span><i><em data-w="now" style="width:100%"></em></i><b data-o="now">520</b></div>
+          <div class="cb after"><span>After AI takes its share</span><i><em data-w="after" style="width:30%"></em></i><b data-o="after">156</b></div>
+        </div>
+        <div class="co-pay" data-pay hidden>
+          <div><span>Net value in year one</span><b data-o="net">&#8377;0</b></div>
+          <div><span>Pays back set-up in</span><b data-o="pay">-</b></div>
+        </div>
+        <p class="co-note">Indicative productivity value, not guaranteed savings. Full-time people assumes 8 hours a day.</p>
+      </div>
+    </div>
+    <form class="calc-lead" data-lead="roi" novalidate data-rv>
+      <div class="cl-text">
+        <span class="opt-tag">Optional</span>
+        <h3 class="t-h4">Want these numbers checked for your own process?</h3>
+        <p>Leave your email. We will look at your figures and reply with a tailored estimate.</p>
+      </div>
+      <div class="cl-fields">
+        <label class="vh" for="roi-ln">Your name</label><input id="roi-ln" name="name" autocomplete="name" placeholder="Your name">
+        <label class="vh" for="roi-le">Email</label><input id="roi-le" name="email" type="email" autocomplete="email" placeholder="Work email">
+        <label class="vh" for="roi-lo">Organisation</label><input id="roi-lo" name="org" autocomplete="organization" placeholder="Organisation">
+        <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn btn-y" type="submit">Send my estimate <span class="arr" aria-hidden="true"><span class="arr" aria-hidden="true">&rarr;</span></span></button>
+      </div>
+      <p class="cl-err" aria-live="polite"></p>
+      <p class="note">We use your details only to reply about this estimate. See our <a href="privacy.html">privacy notice</a>.</p>
+      <div class="cl-done" hidden><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg></span><div><b>Thank you. Your estimate is with our team.</b><span>We will reply by email. Prefer to talk now? <a href="https://wa.me/918058888814" target="_blank" rel="noopener">Chat on WhatsApp</a>.</span></div></div>
+    </form>
   </div>
 </section>
+
 
 <section class="sec" id="suite">
   <div class="wrap">
@@ -275,7 +327,7 @@
     </div>
   </div>
 </footer>
-<script src="assets/site.js" defer></script>
+<script src="assets/site.js?v=249aaec1" defer></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

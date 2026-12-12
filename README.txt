@@ -1,7 +1,23 @@
-Aasvaa Innovation Labs website (www.aasvaalabs.com), version 5
+Aasvaa Innovation Labs website (www.aasvaalabs.com), version 6
 =================================================================
 
 A plain static website. No build step, no server code, no database.
+
+What changed in version 6 (12 Dec 2026)
+- Style and script links now carry a version tag (site.css?v=...), so
+  browsers load the new design straight away instead of an old saved copy.
+  This is why version 5 looked unstyled in places.
+- Home: the four starting points are now illustrated cards, the ROI
+  calculator is a full section, and the free AI score has its own band.
+- ROI calculator (home and enterprise.html#roi): sliders, example teams,
+  working week, optional costs with payback, and an optional email step.
+  Estimates sent from it go to the same Google Sheet as the AI readiness
+  check, with Industry = "ROI calculator".
+- Contact page: cleaner two-step form. "Send request" saves the request to
+  the same Google Sheet (Industry = "Demo request: ..."), and the visitor
+  can also send it on WhatsApp or by email.
+- Privacy notice updated for the two forms above.
+- The AI readiness check page is not changed by this version.
 
 What changed in version 5 (12 Dec 2026)
 - Home page shortened, with four starting points: government (Request a
