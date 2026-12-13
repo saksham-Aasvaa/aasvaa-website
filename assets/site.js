@@ -132,7 +132,7 @@
     var sec=box.closest('section')||d;
     // money in rupees on the India site; boxes marked data-cur="USD" (global site) show US dollars in the page's language
     var usdBox=box.getAttribute('data-cur')==='USD';
-    var lg=(d.documentElement.lang||'en').slice(0,2), loc=usdBox?({de:'de-DE',it:'it-IT'}[lg]||'en-US'):'en-IN';
+    var lg=(d.documentElement.lang||'en').slice(0,2), loc=usdBox?({fr:'fr-FR',de:'de-DE',it:'it-IT',es:'es-ES',pt:'pt-BR',zh:'zh-CN',ja:'ja-JP'}[lg]||'en-US'):'en-IN';
     var money=usdBox?function(x){try{return new Intl.NumberFormat(loc,{style:'currency',currency:'USD',maximumFractionDigits:0}).format(Math.round(x));}catch(e){return (x<0?'-':'')+'$'+Math.round(Math.abs(x)).toLocaleString('en-US');}}:inr;
     var num=function(x,f){return f?x.toLocaleString(usdBox?loc:'en-US',{minimumFractionDigits:f,maximumFractionDigits:f}):Math.round(x).toLocaleString(loc);};
     var tw=function(k,v){return box.getAttribute('data-t-'+k)||v;};
@@ -248,30 +248,38 @@
 // India | Global and language menu: remember the choice; offer the other edition once
 (function(){
   var d=document, KEY='aasvaa-site';
+  // the cookie tells the server not to send this visitor to their country's edition again (vercel.json geo redirects)
+  var ck=function(v){try{d.cookie=KEY+'='+encodeURIComponent(v)+';path=/;max-age=31536000;SameSite=Lax';}catch(e){}};
   var get=function(){try{return localStorage.getItem(KEY);}catch(e){return null;}};
-  var set=function(v){try{localStorage.setItem(KEY,v);}catch(e){}};
+  var set=function(v){try{localStorage.setItem(KEY,v);}catch(e){}ck(v);};
+  if(get()&&d.cookie.indexOf(KEY+'=')<0)ck(get());
   d.querySelectorAll('[data-site-pref]').forEach(function(a){a.addEventListener('click',function(){set(a.getAttribute('data-site-pref'));});});
   d.addEventListener('click',function(e){d.querySelectorAll('details.sm[open]').forEach(function(m){if(!m.contains(e.target))m.removeAttribute('open');});});
   d.addEventListener('keydown',function(e){if(e.key==='Escape')d.querySelectorAll('details.sm[open]').forEach(function(m){m.removeAttribute('open');});});
   var menu=d.querySelector('details.sm'); if(!menu||get())return;
   var cur=(menu.querySelector('a[aria-current]')||{}).getAttribute?menu.querySelector('a[aria-current]').getAttribute('data-site-pref'):'';
-  var tz='',lang=(navigator.language||'').slice(0,2).toLowerCase();
+  var LANGS=['fr','de','it','es','pt','ar','zh','ja'], tz='',lang=(navigator.language||'').slice(0,2).toLowerCase();
   try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';}catch(e){}
   var inIndia=/^Asia\/(Kolkata|Calcutta)$/.test(tz);
   var want=null;
-  if(cur==='india'&&tz&&!inIndia)want=(['de','it','ar'].indexOf(lang)>-1?lang:'en');
+  if(cur==='india'&&tz&&!inIndia)want=(LANGS.indexOf(lang)>-1?lang:'en');
   else if(cur!=='india'&&inIndia)want='india';
-  else if(cur==='en'&&['de','it','ar'].indexOf(lang)>-1)want=lang;
+  else if(cur==='en'&&LANGS.indexOf(lang)>-1)want=lang;
   if(!want||want===cur)return;
   var link=menu.querySelector('a[data-site-pref="'+want+'"]'); if(!link)return;
-  var T={india:['In India? Our India site has prices in rupees, Manthaan Lite and the free AI score.','Go to the India site'],
+  var T={india:['In India? Our India site has prices in rupees, Manthaan Desk and the free AI score.','Go to the India site'],
     en:['Visiting from outside India? See Aasvaa Global.','Open the global site'],
     de:['Diese Seite gibt es auch auf Deutsch.','Auf Deutsch lesen'],
     it:['Questa pagina è disponibile anche in italiano.','Leggi in italiano'],
-    ar:['هذه الصفحة متاحة أيضًا باللغة العربية.','اقرأ بالعربية']};
+    ar:['هذه الصفحة متاحة أيضًا باللغة العربية.','اقرأ بالعربية'],
+    fr:['Cette page existe aussi en français.','Lire en français'],
+    es:['Esta página también está disponible en español.','Leer en español'],
+    pt:['Esta página também está disponível em português.','Ler em português'],
+    zh:['本页面也提供简体中文版本。','阅读中文版'],
+    ja:['このページは日本語でもご覧いただけます。','日本語で読む']};
   var t=T[want], bar=d.createElement('div');
   bar.className='geo-bar'; bar.setAttribute('role','region'); bar.setAttribute('aria-label','Site suggestion');
-  if(want!=='india'&&want!=='en'){bar.setAttribute('lang',want);if(want==='ar')bar.setAttribute('dir','rtl');}
+  if(want!=='india'&&want!=='en'){bar.setAttribute('lang',want==='zh'?'zh-Hans':want);if(want==='ar')bar.setAttribute('dir','rtl');}
   var p=d.createElement('p'); p.textContent=t[0];
   var a=d.createElement('a'); a.className='btn btn-y'; a.href=link.getAttribute('href'); a.textContent=t[1];
   a.addEventListener('click',function(){set(want);});

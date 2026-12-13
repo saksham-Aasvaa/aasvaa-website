@@ -1277,3 +1277,12 @@ html[lang="ar"] .kicker{text-transform:none}
 [dir="rtl"] .skip:focus{left:auto;right:12px}
 [dir="rtl"] .geo-bar{direction:rtl}
 [dir="rtl"] .sl-r{direction:ltr}
+
+/* Chinese and Japanese */
+html[lang="zh-Hans"] body{font-family:"Noto Sans SC",var(--f-b)}
+html[lang="ja"] body{font-family:"Noto Sans JP",var(--f-b)}
+html[lang="zh-Hans"] :is(h1,h2,h3,h4,.kicker,.t-hero),html[lang="ja"] :is(h1,h2,h3,h4,.kicker,.t-hero){letter-spacing:0;line-break:strict}
+html[lang="zh-Hans"] h1,html[lang="zh-Hans"] h2,html[lang="ja"] h1,html[lang="ja"] h2{font-family:"Space Grotesk","Noto Sans SC","Noto Sans JP",var(--f-d)}
+html[lang="ja"] h1,html[lang="ja"] h2{font-family:"Space Grotesk","Noto Sans JP",var(--f-d)}
+html[lang="zh-Hans"] .kicker,html[lang="ja"] .kicker{text-transform:none}
+.sm-pop{max-height:min(70vh,520px);overflow:auto}
