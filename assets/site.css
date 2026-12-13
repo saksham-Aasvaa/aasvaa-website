@@ -29,8 +29,9 @@ button,input,textarea{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:6px;box-shadow:0 0 0 5px var(--lemon)}
 .dark :focus-visible,.nav :focus-visible,.foot :focus-visible{outline-color:var(--lemon);box-shadow:none}
 .hi{font-family:var(--f-hi);line-height:1.7}
-.skip{position:absolute;left:-9999px;top:10px;z-index:300;background:var(--lemon);color:var(--ink);padding:10px 16px;border-radius:10px;font-weight:600}
-.skip:focus{left:12px}
+/* skip link: hidden in a 1px clipped box (no off-screen offset, so RTL pages get no sideways scroll); shown on keyboard focus */
+.skip{position:absolute;top:10px;inset-inline-start:12px;z-index:300;background:var(--lemon);color:var(--ink);border-radius:10px;font-weight:600;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+.skip:focus{width:auto;height:auto;padding:10px 16px;overflow:visible;clip:auto;clip-path:none}
 
 /* ---------- layout ---------- */
 .wrap{width:100%;max-width:calc(var(--wrap) + 2*var(--gut));margin:0 auto;padding-left:max(var(--gut),env(safe-area-inset-left));padding-right:max(var(--gut),env(safe-area-inset-right))}
@@ -1002,7 +1003,7 @@ a.ci:hover{border-color:var(--ink)}
 /* form fields: never stretch radios or checkboxes */
 .field input[type=radio],.field input[type=checkbox]{width:auto;padding:0;border:0;background:none}
 .vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.hp{position:absolute!important;left:-9999px;width:1px;height:1px;opacity:0}
+.hp{position:absolute!important;width:1px;height:1px;padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;opacity:0;pointer-events:none}
 .yl .ticks li::before{background-color:#fff}
 .yl .ticks{gap:12px;margin-top:24px}
 
