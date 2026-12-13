@@ -1424,6 +1424,650 @@
     },
     {
       "source": "/",
+      "destination": "/global/ru",
+      "permanent": false,
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "(RU|BY|KZ|KG)"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "aasvaa-site"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|facebookexternalhit|WhatsApp|Lighthouse|HeadlessChrome|Google-InspectionTool|Mediapartners).*"
+        }
+      ]
+    },
+    {
+      "source": "/:p(platform|partners|contact)",
+      "destination": "/global/ru/:p",
+      "permanent": false,
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "(RU|BY|KZ|KG)"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "aasvaa-site"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|facebookexternalhit|WhatsApp|Lighthouse|HeadlessChrome|Google-InspectionTool|Mediapartners).*"
+        }
+      ]
+    },
+    {
+      "source": "/:p(government|enterprise)",
+      "destination": "/global/ru/industries",
+      "permanent": false,
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "(RU|BY|KZ|KG)"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "aasvaa-site"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|facebookexternalhit|WhatsApp|Lighthouse|HeadlessChrome|Google-InspectionTool|Mediapartners).*"
+        }
+      ]
+    },
+    {
+      "source": "/:p(manthaan-lite|manthaan-desk)",
+      "destination": "/global/ru",
+      "permanent": false,
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "(RU|BY|KZ|KG)"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "aasvaa-site"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|facebookexternalhit|WhatsApp|Lighthouse|HeadlessChrome|Google-InspectionTool|Mediapartners).*"
+        }
+      ]
+    },
+    {
+      "source": "/:p(aari|aari-readiness-check|ai-fit-check|ai-fit-check-start)",
+      "destination": "/global/ai-readiness-check",
+      "permanent": false,
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "(RU|BY|KZ|KG)"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "aasvaa-site"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|facebookexternalhit|WhatsApp|Lighthouse|HeadlessChrome|Google-InspectionTool|Mediapartners).*"
+        }
+      ]
+    },
+    {
+      "source": "/global",
+      "destination": "/global/ru",
+      "permanent": false,
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "(RU|BY|KZ|KG)"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "aasvaa-site"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|facebookexternalhit|WhatsApp|Lighthouse|HeadlessChrome|Google-InspectionTool|Mediapartners).*"
+        }
+      ]
+    },
+    {
+      "source": "/global/:p(platform|partners|contact|industries)",
+      "destination": "/global/ru/:p",
+      "permanent": false,
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "(RU|BY|KZ|KG)"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "aasvaa-site"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|facebookexternalhit|WhatsApp|Lighthouse|HeadlessChrome|Google-InspectionTool|Mediapartners).*"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/global/ko",
+      "permanent": false,
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "(KR)"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "aasvaa-site"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|facebookexternalhit|WhatsApp|Lighthouse|HeadlessChrome|Google-InspectionTool|Mediapartners).*"
+        }
+      ]
+    },
+    {
+      "source": "/:p(platform|partners|contact)",
+      "destination": "/global/ko/:p",
+      "permanent": false,
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "(KR)"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "aasvaa-site"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|facebookexternalhit|WhatsApp|Lighthouse|HeadlessChrome|Google-InspectionTool|Mediapartners).*"
+        }
+      ]
+    },
+    {
+      "source": "/:p(government|enterprise)",
+      "destination": "/global/ko/industries",
+      "permanent": false,
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "(KR)"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "aasvaa-site"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|facebookexternalhit|WhatsApp|Lighthouse|HeadlessChrome|Google-InspectionTool|Mediapartners).*"
+        }
+      ]
+    },
+    {
+      "source": "/:p(manthaan-lite|manthaan-desk)",
+      "destination": "/global/ko",
+      "permanent": false,
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "(KR)"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "aasvaa-site"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|facebookexternalhit|WhatsApp|Lighthouse|HeadlessChrome|Google-InspectionTool|Mediapartners).*"
+        }
+      ]
+    },
+    {
+      "source": "/:p(aari|aari-readiness-check|ai-fit-check|ai-fit-check-start)",
+      "destination": "/global/ai-readiness-check",
+      "permanent": false,
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "(KR)"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "aasvaa-site"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|facebookexternalhit|WhatsApp|Lighthouse|HeadlessChrome|Google-InspectionTool|Mediapartners).*"
+        }
+      ]
+    },
+    {
+      "source": "/global",
+      "destination": "/global/ko",
+      "permanent": false,
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "(KR)"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "aasvaa-site"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|facebookexternalhit|WhatsApp|Lighthouse|HeadlessChrome|Google-InspectionTool|Mediapartners).*"
+        }
+      ]
+    },
+    {
+      "source": "/global/:p(platform|partners|contact|industries)",
+      "destination": "/global/ko/:p",
+      "permanent": false,
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "(KR)"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "aasvaa-site"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|facebookexternalhit|WhatsApp|Lighthouse|HeadlessChrome|Google-InspectionTool|Mediapartners).*"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/global/th",
+      "permanent": false,
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "(TH)"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "aasvaa-site"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|facebookexternalhit|WhatsApp|Lighthouse|HeadlessChrome|Google-InspectionTool|Mediapartners).*"
+        }
+      ]
+    },
+    {
+      "source": "/:p(platform|partners|contact)",
+      "destination": "/global/th/:p",
+      "permanent": false,
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "(TH)"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "aasvaa-site"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|facebookexternalhit|WhatsApp|Lighthouse|HeadlessChrome|Google-InspectionTool|Mediapartners).*"
+        }
+      ]
+    },
+    {
+      "source": "/:p(government|enterprise)",
+      "destination": "/global/th/industries",
+      "permanent": false,
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "(TH)"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "aasvaa-site"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|facebookexternalhit|WhatsApp|Lighthouse|HeadlessChrome|Google-InspectionTool|Mediapartners).*"
+        }
+      ]
+    },
+    {
+      "source": "/:p(manthaan-lite|manthaan-desk)",
+      "destination": "/global/th",
+      "permanent": false,
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "(TH)"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "aasvaa-site"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|facebookexternalhit|WhatsApp|Lighthouse|HeadlessChrome|Google-InspectionTool|Mediapartners).*"
+        }
+      ]
+    },
+    {
+      "source": "/:p(aari|aari-readiness-check|ai-fit-check|ai-fit-check-start)",
+      "destination": "/global/ai-readiness-check",
+      "permanent": false,
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "(TH)"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "aasvaa-site"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|facebookexternalhit|WhatsApp|Lighthouse|HeadlessChrome|Google-InspectionTool|Mediapartners).*"
+        }
+      ]
+    },
+    {
+      "source": "/global",
+      "destination": "/global/th",
+      "permanent": false,
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "(TH)"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "aasvaa-site"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|facebookexternalhit|WhatsApp|Lighthouse|HeadlessChrome|Google-InspectionTool|Mediapartners).*"
+        }
+      ]
+    },
+    {
+      "source": "/global/:p(platform|partners|contact|industries)",
+      "destination": "/global/th/:p",
+      "permanent": false,
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "(TH)"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "aasvaa-site"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|facebookexternalhit|WhatsApp|Lighthouse|HeadlessChrome|Google-InspectionTool|Mediapartners).*"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/global/id",
+      "permanent": false,
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "(ID)"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "aasvaa-site"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|facebookexternalhit|WhatsApp|Lighthouse|HeadlessChrome|Google-InspectionTool|Mediapartners).*"
+        }
+      ]
+    },
+    {
+      "source": "/:p(platform|partners|contact)",
+      "destination": "/global/id/:p",
+      "permanent": false,
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "(ID)"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "aasvaa-site"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|facebookexternalhit|WhatsApp|Lighthouse|HeadlessChrome|Google-InspectionTool|Mediapartners).*"
+        }
+      ]
+    },
+    {
+      "source": "/:p(government|enterprise)",
+      "destination": "/global/id/industries",
+      "permanent": false,
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "(ID)"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "aasvaa-site"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|facebookexternalhit|WhatsApp|Lighthouse|HeadlessChrome|Google-InspectionTool|Mediapartners).*"
+        }
+      ]
+    },
+    {
+      "source": "/:p(manthaan-lite|manthaan-desk)",
+      "destination": "/global/id",
+      "permanent": false,
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "(ID)"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "aasvaa-site"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|facebookexternalhit|WhatsApp|Lighthouse|HeadlessChrome|Google-InspectionTool|Mediapartners).*"
+        }
+      ]
+    },
+    {
+      "source": "/:p(aari|aari-readiness-check|ai-fit-check|ai-fit-check-start)",
+      "destination": "/global/ai-readiness-check",
+      "permanent": false,
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "(ID)"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "aasvaa-site"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|facebookexternalhit|WhatsApp|Lighthouse|HeadlessChrome|Google-InspectionTool|Mediapartners).*"
+        }
+      ]
+    },
+    {
+      "source": "/global",
+      "destination": "/global/id",
+      "permanent": false,
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "(ID)"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "aasvaa-site"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|facebookexternalhit|WhatsApp|Lighthouse|HeadlessChrome|Google-InspectionTool|Mediapartners).*"
+        }
+      ]
+    },
+    {
+      "source": "/global/:p(platform|partners|contact|industries)",
+      "destination": "/global/id/:p",
+      "permanent": false,
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "(ID)"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "aasvaa-site"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|facebookexternalhit|WhatsApp|Lighthouse|HeadlessChrome|Google-InspectionTool|Mediapartners).*"
+        }
+      ]
+    },
+    {
+      "source": "/",
       "destination": "/global",
       "permanent": false,
       "has": [

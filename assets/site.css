@@ -1285,4 +1285,10 @@ html[lang="zh-Hans"] :is(h1,h2,h3,h4,.kicker,.t-hero),html[lang="ja"] :is(h1,h2,
 html[lang="zh-Hans"] h1,html[lang="zh-Hans"] h2,html[lang="ja"] h1,html[lang="ja"] h2{font-family:"Space Grotesk","Noto Sans SC","Noto Sans JP",var(--f-d)}
 html[lang="ja"] h1,html[lang="ja"] h2{font-family:"Space Grotesk","Noto Sans JP",var(--f-d)}
 html[lang="zh-Hans"] .kicker,html[lang="ja"] .kicker{text-transform:none}
+html[lang="ko"] body{font-family:"Noto Sans KR",var(--f-b);word-break:keep-all}
+html[lang="ko"] :is(h1,h2,h3,h4,.kicker,.t-hero){font-family:"Space Grotesk","Noto Sans KR",var(--f-d);letter-spacing:0}
+html[lang="th"] body{font-family:"Noto Sans Thai",var(--f-b);line-height:1.75}
+html[lang="th"] :is(h1,h2,h3,h4,.kicker,.t-hero){font-family:"Noto Sans Thai",var(--f-d);letter-spacing:0;line-height:1.35}
+html[lang="ru"] :is(h1,h2,h3,h4,.kicker,.t-hero){font-family:"Inter",var(--f-d);letter-spacing:-.01em}
+html[lang="ko"] .kicker,html[lang="th"] .kicker,html[lang="ru"] .kicker{text-transform:none}
 .sm-pop{max-height:min(70vh,520px);overflow:auto}

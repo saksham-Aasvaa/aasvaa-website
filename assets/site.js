@@ -132,7 +132,7 @@
     var sec=box.closest('section')||d;
     // money in rupees on the India site; boxes marked data-cur="USD" (global site) show US dollars in the page's language
     var usdBox=box.getAttribute('data-cur')==='USD';
-    var lg=(d.documentElement.lang||'en').slice(0,2), loc=usdBox?({fr:'fr-FR',de:'de-DE',it:'it-IT',es:'es-ES',pt:'pt-BR',zh:'zh-CN',ja:'ja-JP'}[lg]||'en-US'):'en-IN';
+    var lg=(d.documentElement.lang||'en').slice(0,2), loc=usdBox?({fr:'fr-FR',de:'de-DE',it:'it-IT',es:'es-ES',pt:'pt-BR',zh:'zh-CN',ja:'ja-JP',ru:'ru-RU',ko:'ko-KR',th:'th-TH',id:'id-ID'}[lg]||'en-US'):'en-IN';
     var money=usdBox?function(x){try{return new Intl.NumberFormat(loc,{style:'currency',currency:'USD',maximumFractionDigits:0}).format(Math.round(x));}catch(e){return (x<0?'-':'')+'$'+Math.round(Math.abs(x)).toLocaleString('en-US');}}:inr;
     var num=function(x,f){return f?x.toLocaleString(usdBox?loc:'en-US',{minimumFractionDigits:f,maximumFractionDigits:f}):Math.round(x).toLocaleString(loc);};
     var tw=function(k,v){return box.getAttribute('data-t-'+k)||v;};
@@ -258,7 +258,7 @@
   d.addEventListener('keydown',function(e){if(e.key==='Escape')d.querySelectorAll('details.sm[open]').forEach(function(m){m.removeAttribute('open');});});
   var menu=d.querySelector('details.sm'); if(!menu||get())return;
   var cur=(menu.querySelector('a[aria-current]')||{}).getAttribute?menu.querySelector('a[aria-current]').getAttribute('data-site-pref'):'';
-  var LANGS=['fr','de','it','es','pt','ar','zh','ja'], tz='',lang=(navigator.language||'').slice(0,2).toLowerCase();
+  var LANGS=['fr','de','it','es','pt','id','ru','ar','zh','ja','ko','th'], tz='',lang=(navigator.language||'').slice(0,2).toLowerCase();
   try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';}catch(e){}
   var inIndia=/^Asia\/(Kolkata|Calcutta)$/.test(tz);
   var want=null;
@@ -276,7 +276,11 @@
     es:['Esta página también está disponible en español.','Leer en español'],
     pt:['Esta página também está disponível em português.','Ler em português'],
     zh:['本页面也提供简体中文版本。','阅读中文版'],
-    ja:['このページは日本語でもご覧いただけます。','日本語で読む']};
+    ja:['このページは日本語でもご覧いただけます。','日本語で読む'],
+    ru:['Эта страница есть и на русском языке.','Читать на русском'],
+    ko:['이 페이지는 한국어로도 볼 수 있습니다.','한국어로 보기'],
+    th:['หน้านี้มีภาษาไทยด้วย','อ่านเป็นภาษาไทย'],
+    id:['Halaman ini juga tersedia dalam bahasa Indonesia.','Baca dalam bahasa Indonesia']};
   var t=T[want], bar=d.createElement('div');
   bar.className='geo-bar'; bar.setAttribute('role','region'); bar.setAttribute('aria-label','Site suggestion');
   if(want!=='india'&&want!=='en'){bar.setAttribute('lang',want==='zh'?'zh-Hans':want);if(want==='ar')bar.setAttribute('dir','rtl');}
