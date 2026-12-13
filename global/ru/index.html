@@ -42,7 +42,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=75184bd8">
+<link rel="stylesheet" href="/assets/site.css?v=a5e9c86e">
 
 <script>document.documentElement.className+=" js"</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.aasvaalabs.com/global", "name": "Aasvaa Global", "inLanguage": "en", "about": {"@id": "https://www.aasvaalabs.com/#org"}}</script>
@@ -67,15 +67,47 @@
 </header>
 <main id="main">
 
-<section class="ph dark texture">
-  <div class="wrap">
-    <div class="ph-text" data-rv>
+<section class="hx dark texture">
+  <div class="wrap hx-grid">
+    <div data-rv>
       <span class="kicker dot">Aasvaa Global · Manthaan OS</span>
-      <h1 class="t-hero">Суверенный AI, который остаётся в ваших границах, <span class="hl">на ваших данных.</span></h1>
+      <h1>Суверенный AI, который остаётся в ваших границах, <span class="hl">на ваших данных.</span></h1>
       <p class="lead">Manthaan OS подключает системы, которые у вас уже есть, отвечает со ссылками на источники и превращает записи в планы, решения и готовую работу. Он работает на ваших серверах или в суверенном облаке в вашей стране. Для государства, госорганов и бизнеса.</p>
       <div class="btns"><a class="btn btn-y" href="/global/ru/contact">Записаться на демо <span class="arr" aria-hidden="true">&rarr;</span></a><a class="btn btn-o" href="/global/ru/partners">Станьте партнёром <span class="arr" aria-hidden="true">&rarr;</span></a></div>
       <div class="proofline"><span class="tag live pulse">Работает в масштабе штата: Раджастхан, Индия</span><span class="tag live">Продукты работают с декабря 2024 года</span><span class="tag">Сделано в Индии</span></div>
     </div>
+    <div class="demo gdemo" data-demo data-loop>
+  <div class="demo-top"><span class="who">Manthaan OS · внутри вашей сети</span><div class="demo-tabs" role="tablist" aria-label="Примеры вопросов"><button type="button" role="tab" id="gdt0" aria-controls="gds0" aria-selected="true">Государство</button><button type="button" role="tab" id="gdt1" aria-controls="gds1" aria-selected="false" tabindex="-1">Завод</button><button type="button" role="tab" id="gdt2" aria-controls="gds2" aria-selected="false" tabindex="-1">Договоры</button></div></div>
+  <div class="demo-body"><div class="scn on run" id="gds0" role="tabpanel" aria-labelledby="gdt0">
+  <div class="bub"><small>Ваш вопрос</small><p class="q">Какие дорожные объекты в Районе 4 отстают более чем на 30 дней?</p><p class="tr">Вопрос районного чиновника, на английском</p></div>
+  <div class="bub"><small>Manthaan читает ваши документы</small><div class="src"><span style="--i:0">Реестр общественных работ</span><span style="--i:1">Список подрядчиков</span><span style="--i:2">Приказы об утверждении</span></div></div>
+  <div class="bub ans"><small>Ответ со ссылками на источники</small><p>4 дорожных объекта отстают более чем на 30 дней. 2 из них у подрядчика X. Краткая справка к совещанию готова.<span class="cite" style="--i:0">1</span><span class="cite" style="--i:1">3</span></p></div>
+  <details class="trace"><summary>Как Manthaan это проверил</summary><ol>
+    <li><b>Доступ проверен</b><span>Районный чиновник. Видит только документы Района 4.</span></li>
+    <li><b>Цифры рассчитаны кодом</b><code dir="ltr">works.filter(district = 4, days_late &gt; 30)<br>count = 4 · contractor_X = 2</code></li>
+    <li><b>Указанные источники</b><ul><li>Реестр объектов, 4 строки</li><li>Список подрядчиков, 2 строки</li><li>Приказы об утверждении, 4 файла</li></ul></li></ol></details>
+  <p class="log"><span>Доступ проверен: районный чиновник, только Район 4</span><span>Прочитано 3 источника</span><b>Записано</b></p>
+</div><div class="scn" id="gds1" role="tabpanel" aria-labelledby="gdt1" aria-hidden="true">
+  <div class="bub"><small>Ваш вопрос</small><p class="q">Сравни долю брака на линии 2 за эту неделю со средним за 30 дней.</p><p class="tr">Вопрос директора завода, на английском</p></div>
+  <div class="bub"><small>Manthaan читает ваши документы</small><div class="src"><span style="--i:0">Журнал производства</span><span style="--i:1">Журнал брака по качеству</span><span style="--i:2">Журнал обслуживания</span></div></div>
+  <div class="bub ans"><small>Ответ со ссылками на источники</small><p>Брак на линии 2 на этой неделе 4,6% при среднем за 30 дней 2,8%. Основной рост приходится на смену B, после замены штампа во вторник.<span class="cite" style="--i:0">1</span><span class="cite" style="--i:1">3</span></p></div>
+  <details class="trace"><summary>Как Manthaan это проверил</summary><ol>
+    <li><b>Доступ проверен</b><span>Директор завода. Видит данные о производстве и качестве Завода 1.</span></li>
+    <li><b>Цифры рассчитаны кодом</b><code dir="ltr">scrap = rejected / produced<br>this week: 1,150 / 25,000 = 4.6%<br>Shift B: 740 / 10,700 = 6.9%</code></li>
+    <li><b>Указанные источники</b><ul><li>Журнал производства, линия 2, 7 смен</li><li>Журнал брака, 38 записей</li><li>Журнал обслуживания, запись о замене штампа во вторник</li></ul></li></ol></details>
+  <p class="log"><span>Доступ проверен: директор завода, Завод 1</span><span>Прочитано 3 источника</span><b>Записано</b></p>
+</div><div class="scn" id="gds2" role="tabpanel" aria-labelledby="gdt2" aria-hidden="true">
+  <div class="bub"><small>Ваш вопрос</small><p class="q">Какие договоры с поставщиками продлеваются в ближайшие 60 дней?</p><p class="tr">Вопрос руководителя закупок, на английском</p></div>
+  <div class="bub"><small>Manthaan читает ваши документы</small><div class="src"><span style="--i:0">Реестр договоров</span><span style="--i:1">Список поставщиков</span><span style="--i:2">Календарь продлений</span></div></div>
+  <div class="bub ans"><small>Ответ со ссылками на источники</small><p>6 договоров продлеваются в ближайшие 60 дней. 2 продлятся автоматически, если не отправить уведомление до 15 января. Письма-уведомления подготовлены для вашей проверки.<span class="cite" style="--i:0">1</span><span class="cite" style="--i:1">3</span></p></div>
+  <details class="trace"><summary>Как Manthaan это проверил</summary><ol>
+    <li><b>Доступ проверен</b><span>Руководитель закупок. Видит договоры с поставщиками.</span></li>
+    <li><b>Цифры рассчитаны кодом</b><code dir="ltr">contracts.filter(renewal_date &lt;= today + 60)<br>count = 6 · auto_renew = 2</code></li>
+    <li><b>Указанные источники</b><ul><li>Реестр договоров, 6 договоров</li><li>Список поставщиков, 6 строк</li><li>Календарь продлений, ближайшие 60 дней</li></ul></li></ol></details>
+  <p class="log"><span>Доступ проверен: руководитель закупок, договоры с поставщиками</span><span>Прочитано 3 источника</span><b>Записано</b></p>
+</div></div>
+  <p class="note">Иллюстративный пример на тестовых данных. Выберите вкладку и откройте «Как Manthaan это проверил».</p>
+</div>
   </div>
 </section>
 
@@ -83,9 +115,9 @@
   <div class="wrap">
     <div class="head" data-rv><span class="kicker">С чего начать</span><h2 class="t-h2">Три способа начать. Выберите свой.</h2></div>
     <div class="g g3">
-      <div class="card" data-rv><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M9 21V10M15 21V10M19 21V10M2 10h20L12 3z"/></svg></span><h3 class="t-h4">Государство и госсектор</h3><p class="body">Планы, бюджеты, работы и услуги для граждан на одной суверенной платформе, а каждое решение принимают должностные лица.</p><a class="more" href="/global/ru/industries#government">Governance OS и Manthaan ONE <span class="arr" aria-hidden="true">&rarr;</span></a></div>
-      <div class="card" data-rv><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V10l6 4V10l6 4V6h6v15z"/><path d="M7 18h2M12 18h2M17 18h2"/></svg></span><h3 class="t-h4">Бизнес и промышленность</h3><p class="body">Частный AI, который читает вашу ERP, договоры и данные завода и отвечает со ссылками на источники. Factory OS доступен для пилота.</p><a class="more" href="/global/ru/industries#enterprise">Manthaan Enterprise <span class="arr" aria-hidden="true">&rarr;</span></a></div>
-      <div class="card" data-rv><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11l3-3a2 2 0 013 0l4 4"/><path d="M3 12l4 4 3 1 4-1 4-4M14 8l2-2 5 5"/></svg></span><h3 class="t-h4">Системные интеграторы и облака</h3><p class="body">Добавьте суверенный AI в свои проекты или предлагайте модули Manthaan в своём облаке и маркетплейсе.</p><a class="more" href="/global/ru/partners">Станьте партнёром <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+      <div class="card gx-path-card" data-rv><div class="gx-mini" aria-hidden="true"><ul class="gx-rows"><li><i class="d on"></i><span>План села</span><em class="live">Работает</em></li><li><i class="d on"></i><span>План района</span><em class="live">Работает</em></li><li><i class="d"></i><span>Бюджет</span><em class="build">В разработке</em></li><li><i class="d"></i><span>Объекты на карте</span><em class="build">В разработке</em></li></ul></div><h3 class="t-h4">Государство и госсектор</h3><p class="body">Планы, бюджеты, работы и услуги для граждан на одной суверенной платформе, а каждое решение принимают должностные лица.</p><a class="more" href="/global/ru/industries#government">Governance OS и Manthaan ONE <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+      <div class="card gx-path-card" data-rv><div class="gx-mini" aria-hidden="true"><div class="gx-bars"><i style="--h:28%"></i><i style="--h:30%"></i><i style="--h:26%"></i><i style="--h:46%" class=hi></i><i style="--h:52%" class=hi></i><i style="--h:41%"></i><i style="--h:33%"></i></div><div class="gx-cap"><span>Брак на линии 2, пример недели</span><span class="cite">3</span></div></div><h3 class="t-h4">Бизнес и промышленность</h3><p class="body">Частный AI, который читает вашу ERP, договоры и данные завода и отвечает со ссылками на источники. Factory OS доступен для пилота.</p><a class="more" href="/global/ru/industries#enterprise">Manthaan Enterprise <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+      <div class="card gx-path-card" data-rv><div class="gx-mini" aria-hidden="true"><div class="gx-chain"><span>Ваш клиент</span><b>&rarr;</b><span class="me">Вы</span><b>&rarr;</b><span class="os">Manthaan OS</span></div></div><h3 class="t-h4">Системные интеграторы и облака</h3><p class="body">Добавьте суверенный AI в свои проекты или предлагайте модули Manthaan в своём облаке и маркетплейсе.</p><a class="more" href="/global/ru/partners">Станьте партнёром <span class="arr" aria-hidden="true">&rarr;</span></a></div>
     </div>
   </div>
 </section>
@@ -130,6 +162,7 @@
       </div>
     </div>
   </div>
+  <div class="wrap mt-l"><div class="capband gx-nums" data-rv><div><span class="bignum" data-count="14402" data-suffix="">14,402</span><p>грам-панчаятов охвачено порталом планирования штата</p></div><div><span class="bignum" data-count="10245" data-suffix="">10,245</span><p>городских округов охвачено тем же порталом</p></div><div><span class="bignum" data-count="30" data-suffix="+">30+</span><p>ИТ-продуктов создал наш основатель</p></div><div><span class="bignum" data-count="4" data-suffix="+">4+</span><p>проектов для правительства Раджастхана в опыте нашего основателя</p></div></div></div>
 </section>
 
 <section class="sec dark texture" id="gulf">
@@ -139,6 +172,20 @@
       <h2 class="t-h2">Создано для правил Персидского залива <span class="hl">в области данных.</span></h2>
       <p class="lead mt">Государства и компании Персидского залива хотят ИИ, который держит национальные данные в стране. Manthaan OS создан именно для этого: для внедрения внутри страны через местных системных интеграторов и суверенные облачные платформы. Сейчас мы выстраиваем такие партнёрства в регионе.</p>
       <div class="btns mt"><a class="btn btn-y" href="/global/ru/contact?topic=Partner%20or%20SI">Обсудить с нами Персидский залив <span class="arr" aria-hidden="true">&rarr;</span></a><a class="btn btn-o" href="/global/ru/partners">Станьте партнёром <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+      <div class="gx-clock on-dark" data-clock data-t-shared="{n} ч общего рабочего времени в будни" data-t-none="Общих рабочих часов мало. Можем созвониться в начале или в конце вашего дня." data-rv>
+  <div class="gx-ck-top"><span class="kicker">Сравнить рабочие часы</span><div class="gx-ck-chips" role="group" aria-label="Сравнить рабочие часы"><button type="button" class="chip" data-tz="" aria-pressed="true">Ваше время</button><button type="button" class="chip" data-tz="Asia/Dubai" aria-pressed="false">Дубай</button><button type="button" class="chip" data-tz="Asia/Riyadh" aria-pressed="false">Эр-Рияд</button><button type="button" class="chip" data-tz="Europe/London" aria-pressed="false">Лондон</button><button type="button" class="chip" data-tz="Europe/Berlin" aria-pressed="false">Берлин</button><button type="button" class="chip" data-tz="Asia/Singapore" aria-pressed="false">Сингапур</button><button type="button" class="chip" data-tz="Asia/Tokyo" aria-pressed="false">Токио</button><button type="button" class="chip" data-tz="America/New_York" aria-pressed="false">Нью-Йорк</button></div></div>
+  <div class="gx-ck-now">
+    <div><span data-ck-lab>Ваше время</span><b data-ck="you">--:--</b></div>
+    <div><span>Наше время в Джайпуре</span><b data-ck="us">--:--</b></div>
+  </div>
+  <div class="gx-ck-bar" dir="ltr" aria-hidden="true">
+    <div class="gx-ck-row"><span>Ваш рабочий день</span><i data-ck-bar="you"></i></div>
+    <div class="gx-ck-row us"><span>Наш рабочий день в Джайпуре</span><i data-ck-bar="us"></i></div>
+    <div class="gx-ck-axis"><span>0:00</span><span>6:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div>
+  </div>
+  <p class="gx-ck-sum" data-ck="sum" aria-live="polite">Наша команда в Индии опережает время стран Персидского залива на 1,5 или 2,5 часа, в зависимости от страны.</p>
+  <p class="note">Рабочее время с 9:00 до 18:00 у обеих сторон, показано в выбранном вами часовом поясе.</p>
+</div>
     </div>
     <ul class="ticks" data-rv>
       <li><div><b>Размещение в стране</b><span>Работает на вашей площадке или в суверенном или государственном облаке в вашей стране, поэтому данные, модели и журналы остаются там.</span></div></li>
@@ -165,7 +212,7 @@
     <div class="head" data-rv><span class="kicker">Бесплатный калькулятор ROI</span><h2 class="t-h2">Сколько стоят ручные часы <span class="hl">вашей команды?</span></h2><p class="lead">Передвиньте ползунки под свою команду. Значение обновляется сразу. Регистрация не нужна.</p></div>
     <div class="calc" data-roi data-rv data-cur="USD" data-t-months="мес." data-t-first="С первого месяца" data-t-higher="Текущие расходы выше" data-t-err="Пожалуйста, укажите действительный email, чтобы мы могли ответить.">
       <form class="calc-in" onsubmit="return false" aria-label="Входные данные калькулятора ROI">
-        <div class="presets"><span>Попробовать пример</span><button type="button" class="chip" data-preset="15,2,30,60">Госучреждение</button><button type="button" class="chip" data-preset="25,1.5,35,60">Производственный завод</button><button type="button" class="chip" data-preset="12,2,45,65">Сервисная компания, 50 сотрудников</button></div>
+        <div class="curpick"><label for="roi-cur">Валюта</label><select class="select" id="roi-cur" data-cur-sel><option value="USD">USD</option></select><span class="note">Начальные значения даны для примера в выбранной валюте. Мы не пересчитываем валюты.</span></div><div class="presets"><span>Попробовать пример</span><button type="button" class="chip" data-preset="15,2,30,60">Госучреждение</button><button type="button" class="chip" data-preset="25,1.5,35,60">Производственный завод</button><button type="button" class="chip" data-preset="12,2,45,65">Сервисная компания, 50 сотрудников</button></div>
         <div class="sl">
   <div class="sl-top"><label for="roi-emp">Люди, выполняющие ручную работу</label><span class="sl-v"><input class="sl-num" type="number" inputmode="decimal" data-k="emp" min="1" step="1" value="10" aria-label="Люди, выполняющие ручную работу, точное число"><span class="u">чел.</span></span></div>
   <input class="sl-r" id="roi-emp" type="range" data-k="emp" min="1" max="200" step="1" value="10">
@@ -173,7 +220,7 @@
   <div class="sl-top"><label for="roi-hrs">Часов в день у каждого на это</label><span class="sl-v"><input class="sl-num" type="number" inputmode="decimal" data-k="hrs" min="0.5" step="0.5" value="2" aria-label="Часов в день у каждого на это, точное число"><span class="u">часов</span></span></div>
   <input class="sl-r" id="roi-hrs" type="range" data-k="hrs" min="0.5" max="8" step="0.5" value="2">
 </div><div class="sl">
-  <div class="sl-top"><label for="roi-rate">Стоимость одного часа их времени</label><span class="sl-v"><span class="u">$</span><input class="sl-num" type="number" inputmode="decimal" data-k="rate" min="5" step="1" value="30" aria-label="Стоимость одного часа их времени, точное число"></span></div>
+  <div class="sl-top"><label for="roi-rate">Стоимость одного часа их времени</label><span class="sl-v"><span class="u" data-cur-sym>$</span><input class="sl-num" type="number" inputmode="decimal" data-k="rate" min="5" step="1" value="30" aria-label="Стоимость одного часа их времени, точное число"></span></div>
   <input class="sl-r" id="roi-rate" type="range" data-k="rate" min="5" max="200" step="1" value="30">
 </div><div class="sl">
   <div class="sl-top"><label for="roi-cut">Доля этого времени, которую может взять AI</label><span class="sl-v"><input class="sl-num" type="number" inputmode="decimal" data-k="cut" min="10" step="5" value="70" aria-label="Доля этого времени, которую может взять AI, точное число"><span class="u">%</span></span></div>
@@ -186,8 +233,8 @@
         </div></div>
         <details class="costs"><summary>Добавьте свои затраты, чтобы увидеть окупаемость <span class="opt">(необязательно)</span></summary>
           <div class="cost-row">
-            <label>Разовая настройка<span class="cin"><span class="u">$</span><input type="number" inputmode="numeric" data-k="setup" min="0" step="100" placeholder="0"></span></label>
-            <label>Текущие расходы в месяц<span class="cin"><span class="u">$</span><input type="number" inputmode="numeric" data-k="month" min="0" step="50" placeholder="0"></span></label>
+            <label>Разовая настройка<span class="cin"><span class="u" data-cur-sym>$</span><input type="number" inputmode="numeric" data-k="setup" min="0" step="100" placeholder="0"></span></label>
+            <label>Текущие расходы в месяц<span class="cin"><span class="u" data-cur-sym>$</span><input type="number" inputmode="numeric" data-k="month" min="0" step="50" placeholder="0"></span></label>
           </div>
         </details>
       </form>
@@ -314,7 +361,7 @@
     </div>
   </div>
 </footer>
-<script src="/assets/site.js?v=6859cb80" defer></script>
+<script src="/assets/site.js?v=3aefd55f" defer></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

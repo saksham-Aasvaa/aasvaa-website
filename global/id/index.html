@@ -42,7 +42,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=75184bd8">
+<link rel="stylesheet" href="/assets/site.css?v=a5e9c86e">
 
 <script>document.documentElement.className+=" js"</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.aasvaalabs.com/global", "name": "Aasvaa Global", "inLanguage": "en", "about": {"@id": "https://www.aasvaalabs.com/#org"}}</script>
@@ -67,15 +67,47 @@
 </header>
 <main id="main">
 
-<section class="ph dark texture">
-  <div class="wrap">
-    <div class="ph-text" data-rv>
+<section class="hx dark texture">
+  <div class="wrap hx-grid">
+    <div data-rv>
       <span class="kicker dot">Aasvaa Global · Manthaan OS</span>
-      <h1 class="t-hero">AI berdaulat yang tetap di dalam perbatasan Anda, <span class="hl">di atas data Anda.</span></h1>
+      <h1>AI berdaulat yang tetap di dalam perbatasan Anda, <span class="hl">di atas data Anda.</span></h1>
       <p class="lead">Manthaan OS menghubungkan sistem yang sudah Anda jalankan, menjawab dengan sumber, dan mengubah catatan menjadi rencana, keputusan, dan pekerjaan yang selesai. Berjalan di server Anda sendiri atau di cloud berdaulat di negara Anda. Untuk pemerintah, lembaga publik, dan perusahaan.</p>
       <div class="btns"><a class="btn btn-y" href="/global/id/contact">Pesan demo <span class="arr" aria-hidden="true">&rarr;</span></a><a class="btn btn-o" href="/global/id/partners">Bermitra dengan kami <span class="arr" aria-hidden="true">&rarr;</span></a></div>
       <div class="proofline"><span class="tag live pulse">Berjalan di skala negara bagian: Rajasthan, India</span><span class="tag live">Produk berjalan sejak Desember 2024</span><span class="tag">Dibuat di India</span></div>
     </div>
+    <div class="demo gdemo" data-demo data-loop>
+  <div class="demo-top"><span class="who">Manthaan OS · di dalam jaringan Anda</span><div class="demo-tabs" role="tablist" aria-label="Contoh pertanyaan"><button type="button" role="tab" id="gdt0" aria-controls="gds0" aria-selected="true">Pemerintah</button><button type="button" role="tab" id="gdt1" aria-controls="gds1" aria-selected="false" tabindex="-1">Pabrik</button><button type="button" role="tab" id="gdt2" aria-controls="gds2" aria-selected="false" tabindex="-1">Kontrak</button></div></div>
+  <div class="demo-body"><div class="scn on run" id="gds0" role="tabpanel" aria-labelledby="gdt0">
+  <div class="bub"><small>Pertanyaan Anda</small><p class="q">Pekerjaan jalan mana di Distrik 4 yang terlambat lebih dari 30 hari?</p><p class="tr">Ditanyakan oleh pejabat distrik, dalam bahasa Inggris</p></div>
+  <div class="bub"><small>Manthaan membaca arsip Anda</small><div class="src"><span style="--i:0">Register pekerjaan umum</span><span style="--i:1">Daftar kontraktor</span><span style="--i:2">Surat persetujuan</span></div></div>
+  <div class="bub ans"><small>Jawaban, dengan sumber</small><p>4 pekerjaan jalan terlambat lebih dari 30 hari. Kontraktor X memegang 2 di antaranya. Catatan singkat untuk rapat tinjauan sudah siap.<span class="cite" style="--i:0">1</span><span class="cite" style="--i:1">3</span></p></div>
+  <details class="trace"><summary>Cara Manthaan memeriksanya</summary><ol>
+    <li><b>Akses diperiksa</b><span>Pejabat distrik. Hanya dapat melihat arsip Distrik 4.</span></li>
+    <li><b>Angka dihitung oleh kode</b><code dir="ltr">works.filter(district = 4, days_late &gt; 30)<br>count = 4 · contractor_X = 2</code></li>
+    <li><b>Sumber yang dikutip</b><ul><li>Register pekerjaan, 4 baris</li><li>Daftar kontraktor, 2 baris</li><li>Surat persetujuan, 4 berkas</li></ul></li></ol></details>
+  <p class="log"><span>Akses diperiksa: pejabat distrik, hanya Distrik 4</span><span>3 sumber dibaca</span><b>Tercatat</b></p>
+</div><div class="scn" id="gds1" role="tabpanel" aria-labelledby="gdt1" aria-hidden="true">
+  <div class="bub"><small>Pertanyaan Anda</small><p class="q">Bandingkan tingkat scrap Lini 2 minggu ini dengan rata-rata 30 hari.</p><p class="tr">Ditanyakan oleh kepala pabrik, dalam bahasa Inggris</p></div>
+  <div class="bub"><small>Manthaan membaca arsip Anda</small><div class="src"><span style="--i:0">Log produksi</span><span style="--i:1">Register penolakan mutu</span><span style="--i:2">Log pemeliharaan</span></div></div>
+  <div class="bub ans"><small>Jawaban, dengan sumber</small><p>Scrap Lini 2 sebesar 4,6% minggu ini, dibandingkan rata-rata 30 hari sebesar 2,8%. Sebagian besar kenaikan ada di Shift B, setelah penggantian cetakan hari Selasa.<span class="cite" style="--i:0">1</span><span class="cite" style="--i:1">3</span></p></div>
+  <details class="trace"><summary>Cara Manthaan memeriksanya</summary><ol>
+    <li><b>Akses diperiksa</b><span>Kepala pabrik. Dapat melihat data produksi dan mutu Pabrik 1.</span></li>
+    <li><b>Angka dihitung oleh kode</b><code dir="ltr">scrap = rejected / produced<br>this week: 1,150 / 25,000 = 4.6%<br>Shift B: 740 / 10,700 = 6.9%</code></li>
+    <li><b>Sumber yang dikutip</b><ul><li>Log produksi, Lini 2, 7 shift</li><li>Register penolakan, 38 entri</li><li>Log pemeliharaan, penggantian cetakan hari Selasa</li></ul></li></ol></details>
+  <p class="log"><span>Akses diperiksa: kepala pabrik, Pabrik 1</span><span>3 sumber dibaca</span><b>Tercatat</b></p>
+</div><div class="scn" id="gds2" role="tabpanel" aria-labelledby="gdt2" aria-hidden="true">
+  <div class="bub"><small>Pertanyaan Anda</small><p class="q">Kontrak pemasok mana yang diperpanjang dalam 60 hari ke depan?</p><p class="tr">Ditanyakan oleh kepala pengadaan, dalam bahasa Inggris</p></div>
+  <div class="bub"><small>Manthaan membaca arsip Anda</small><div class="src"><span style="--i:0">Repositori kontrak</span><span style="--i:1">Daftar pemasok</span><span style="--i:2">Kalender perpanjangan</span></div></div>
+  <div class="bub ans"><small>Jawaban, dengan sumber</small><p>6 kontrak diperpanjang dalam 60 hari ke depan. 2 diperpanjang otomatis kecuali pemberitahuan dikirim sebelum 15 Januari. Surat pemberitahuan sudah disiapkan untuk Anda tinjau.<span class="cite" style="--i:0">1</span><span class="cite" style="--i:1">3</span></p></div>
+  <details class="trace"><summary>Cara Manthaan memeriksanya</summary><ol>
+    <li><b>Akses diperiksa</b><span>Kepala pengadaan. Dapat melihat kontrak pemasok.</span></li>
+    <li><b>Angka dihitung oleh kode</b><code dir="ltr">contracts.filter(renewal_date &lt;= today + 60)<br>count = 6 · auto_renew = 2</code></li>
+    <li><b>Sumber yang dikutip</b><ul><li>Repositori kontrak, 6 kontrak</li><li>Daftar pemasok, 6 baris</li><li>Kalender perpanjangan, 60 hari ke depan</li></ul></li></ol></details>
+  <p class="log"><span>Akses diperiksa: kepala pengadaan, kontrak pemasok</span><span>3 sumber dibaca</span><b>Tercatat</b></p>
+</div></div>
+  <p class="note">Contoh ilustrasi dengan data sampel. Pilih tab, lalu buka "Cara Manthaan memeriksanya".</p>
+</div>
   </div>
 </section>
 
@@ -83,9 +115,9 @@
   <div class="wrap">
     <div class="head" data-rv><span class="kicker">Titik awal</span><h2 class="t-h2">Tiga cara memulai. Pilih yang cocok.</h2></div>
     <div class="g g3">
-      <div class="card" data-rv><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M9 21V10M15 21V10M19 21V10M2 10h20L12 3z"/></svg></span><h3 class="t-h4">Pemerintah dan sektor publik</h3><p class="body">Rencana, anggaran, pekerjaan, dan layanan warga dalam satu platform berdaulat, dengan pejabat memegang setiap keputusan.</p><a class="more" href="/global/id/industries#government">Governance OS dan Manthaan ONE <span class="arr" aria-hidden="true">&rarr;</span></a></div>
-      <div class="card" data-rv><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V10l6 4V10l6 4V6h6v15z"/><path d="M7 18h2M12 18h2M17 18h2"/></svg></span><h3 class="t-h4">Perusahaan dan industri</h3><p class="body">AI privat yang membaca ERP, kontrak, dan data pabrik Anda serta menjawab dengan sumber. Factory OS tersedia untuk pilot.</p><a class="more" href="/global/id/industries#enterprise">Manthaan Enterprise <span class="arr" aria-hidden="true">&rarr;</span></a></div>
-      <div class="card" data-rv><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11l3-3a2 2 0 013 0l4 4"/><path d="M3 12l4 4 3 1 4-1 4-4M14 8l2-2 5 5"/></svg></span><h3 class="t-h4">Integrator sistem dan cloud</h3><p class="body">Tambahkan AI berdaulat ke proyek yang Anda kerjakan, atau tawarkan modul Manthaan di cloud dan marketplace Anda.</p><a class="more" href="/global/id/partners">Bermitra dengan kami <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+      <div class="card gx-path-card" data-rv><div class="gx-mini" aria-hidden="true"><ul class="gx-rows"><li><i class="d on"></i><span>Rencana desa</span><em class="live">Berjalan</em></li><li><i class="d on"></i><span>Rencana kelurahan</span><em class="live">Berjalan</em></li><li><i class="d"></i><span>Anggaran</span><em class="build">Dalam pengembangan</em></li><li><i class="d"></i><span>Pekerjaan di peta</span><em class="build">Dalam pengembangan</em></li></ul></div><h3 class="t-h4">Pemerintah dan sektor publik</h3><p class="body">Rencana, anggaran, pekerjaan, dan layanan warga dalam satu platform berdaulat, dengan pejabat memegang setiap keputusan.</p><a class="more" href="/global/id/industries#government">Governance OS dan Manthaan ONE <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+      <div class="card gx-path-card" data-rv><div class="gx-mini" aria-hidden="true"><div class="gx-bars"><i style="--h:28%"></i><i style="--h:30%"></i><i style="--h:26%"></i><i style="--h:46%" class=hi></i><i style="--h:52%" class=hi></i><i style="--h:41%"></i><i style="--h:33%"></i></div><div class="gx-cap"><span>Scrap Lini 2, minggu contoh</span><span class="cite">3</span></div></div><h3 class="t-h4">Perusahaan dan industri</h3><p class="body">AI privat yang membaca ERP, kontrak, dan data pabrik Anda serta menjawab dengan sumber. Factory OS tersedia untuk pilot.</p><a class="more" href="/global/id/industries#enterprise">Manthaan Enterprise <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+      <div class="card gx-path-card" data-rv><div class="gx-mini" aria-hidden="true"><div class="gx-chain"><span>Klien Anda</span><b>&rarr;</b><span class="me">Anda</span><b>&rarr;</b><span class="os">Manthaan OS</span></div></div><h3 class="t-h4">Integrator sistem dan cloud</h3><p class="body">Tambahkan AI berdaulat ke proyek yang Anda kerjakan, atau tawarkan modul Manthaan di cloud dan marketplace Anda.</p><a class="more" href="/global/id/partners">Bermitra dengan kami <span class="arr" aria-hidden="true">&rarr;</span></a></div>
     </div>
   </div>
 </section>
@@ -130,6 +162,7 @@
       </div>
     </div>
   </div>
+  <div class="wrap mt-l"><div class="capband gx-nums" data-rv><div><span class="bignum" data-count="14402" data-suffix="">14,402</span><p>Gram Panchayat yang dicakup portal perencanaan negara bagian</p></div><div><span class="bignum" data-count="10245" data-suffix="">10,245</span><p>kelurahan perkotaan yang dicakup portal yang sama</p></div><div><span class="bignum" data-count="30" data-suffix="+">30+</span><p>produk TI yang diselesaikan oleh pendiri kami</p></div><div><span class="bignum" data-count="4" data-suffix="+">4+</span><p>proyek Pemerintah Rajasthan dalam rekam jejak pendiri kami</p></div></div></div>
 </section>
 
 <section class="sec dark texture" id="gulf">
@@ -139,6 +172,20 @@
       <h2 class="t-h2">Dibuat untuk aturan data <span class="hl">kawasan Teluk.</span></h2>
       <p class="lead mt">Pemerintah dan perusahaan di kawasan Teluk menginginkan AI yang menjaga data nasional tetap di dalam negeri. Manthaan OS dirancang untuk itu, untuk penerapan di dalam negeri melalui integrator sistem lokal dan penyedia cloud berdaulat. Kami sedang membangun kemitraan tersebut di kawasan ini.</p>
       <div class="btns mt"><a class="btn btn-y" href="/global/id/contact?topic=Partner%20or%20SI">Bicarakan Teluk dengan kami <span class="arr" aria-hidden="true">&rarr;</span></a><a class="btn btn-o" href="/global/id/partners">Bermitra dengan kami <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+      <div class="gx-clock on-dark" data-clock data-t-shared="{n} jam kerja bersama pada hari kerja" data-t-none="Sedikit jam kerja yang sama. Kami bisa bertemu di awal atau akhir hari Anda." data-rv>
+  <div class="gx-ck-top"><span class="kicker">Bandingkan jam kerja</span><div class="gx-ck-chips" role="group" aria-label="Bandingkan jam kerja"><button type="button" class="chip" data-tz="" aria-pressed="true">Waktu Anda</button><button type="button" class="chip" data-tz="Asia/Dubai" aria-pressed="false">Dubai</button><button type="button" class="chip" data-tz="Asia/Riyadh" aria-pressed="false">Riyadh</button><button type="button" class="chip" data-tz="Europe/London" aria-pressed="false">London</button><button type="button" class="chip" data-tz="Europe/Berlin" aria-pressed="false">Berlin</button><button type="button" class="chip" data-tz="Asia/Singapore" aria-pressed="false">Singapura</button><button type="button" class="chip" data-tz="Asia/Tokyo" aria-pressed="false">Tokyo</button><button type="button" class="chip" data-tz="America/New_York" aria-pressed="false">New York</button></div></div>
+  <div class="gx-ck-now">
+    <div><span data-ck-lab>Waktu Anda</span><b data-ck="you">--:--</b></div>
+    <div><span>Waktu kami di Jaipur</span><b data-ck="us">--:--</b></div>
+  </div>
+  <div class="gx-ck-bar" dir="ltr" aria-hidden="true">
+    <div class="gx-ck-row"><span>Hari kerja Anda</span><i data-ck-bar="you"></i></div>
+    <div class="gx-ck-row us"><span>Hari kerja kami di Jaipur</span><i data-ck-bar="us"></i></div>
+    <div class="gx-ck-axis"><span>0:00</span><span>6:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div>
+  </div>
+  <p class="gx-ck-sum" data-ck="sum" aria-live="polite">Tim kami di India 1,5 sampai 2,5 jam lebih cepat dari waktu Teluk.</p>
+  <p class="note">Berdasarkan jam kerja pukul 09.00 sampai 18.00 di kedua sisi, ditampilkan dalam zona waktu yang Anda pilih.</p>
+</div>
     </div>
     <ul class="ticks" data-rv>
       <li><div><b>Hosting di dalam negeri</b><span>Berjalan di lokasi Anda atau di cloud berdaulat atau pemerintah di dalam negara Anda, sehingga data, model, dan log tetap di sana.</span></div></li>
@@ -165,7 +212,7 @@
     <div class="head" data-rv><span class="kicker">Kalkulator ROI gratis</span><h2 class="t-h2">Berapa nilai jam kerja manual <span class="hl">tim Anda?</span></h2><p class="lead">Geser slider sesuai tim Anda. Nilainya langsung diperbarui. Tidak perlu mendaftar.</p></div>
     <div class="calc" data-roi data-rv data-cur="USD" data-t-months="bulan" data-t-first="Sejak bulan pertama" data-t-higher="Biaya operasional lebih tinggi" data-t-err="Mohon isi email yang valid agar kami bisa membalas.">
       <form class="calc-in" onsubmit="return false" aria-label="Input kalkulator ROI">
-        <div class="presets"><span>Coba contoh</span><button type="button" class="chip" data-preset="15,2,30,60">Kantor pemerintah</button><button type="button" class="chip" data-preset="25,1.5,35,60">Pabrik manufaktur</button><button type="button" class="chip" data-preset="12,2,45,65">Perusahaan jasa, 50 staf</button></div>
+        <div class="curpick"><label for="roi-cur">Mata uang</label><select class="select" id="roi-cur" data-cur-sel><option value="USD">USD</option></select><span class="note">Nilai awal adalah contoh dalam mata uang yang Anda pilih. Kami tidak mengonversi antar mata uang.</span></div><div class="presets"><span>Coba contoh</span><button type="button" class="chip" data-preset="15,2,30,60">Kantor pemerintah</button><button type="button" class="chip" data-preset="25,1.5,35,60">Pabrik manufaktur</button><button type="button" class="chip" data-preset="12,2,45,65">Perusahaan jasa, 50 staf</button></div>
         <div class="sl">
   <div class="sl-top"><label for="roi-emp">Orang yang mengerjakan pekerjaan manual</label><span class="sl-v"><input class="sl-num" type="number" inputmode="decimal" data-k="emp" min="1" step="1" value="10" aria-label="Orang yang mengerjakan pekerjaan manual, angka pasti"><span class="u">orang</span></span></div>
   <input class="sl-r" id="roi-emp" type="range" data-k="emp" min="1" max="200" step="1" value="10">
@@ -173,7 +220,7 @@
   <div class="sl-top"><label for="roi-hrs">Jam yang dihabiskan tiap orang per hari</label><span class="sl-v"><input class="sl-num" type="number" inputmode="decimal" data-k="hrs" min="0.5" step="0.5" value="2" aria-label="Jam yang dihabiskan tiap orang per hari, angka pasti"><span class="u">jam</span></span></div>
   <input class="sl-r" id="roi-hrs" type="range" data-k="hrs" min="0.5" max="8" step="0.5" value="2">
 </div><div class="sl">
-  <div class="sl-top"><label for="roi-rate">Biaya satu jam waktu mereka</label><span class="sl-v"><span class="u">$</span><input class="sl-num" type="number" inputmode="decimal" data-k="rate" min="5" step="1" value="30" aria-label="Biaya satu jam waktu mereka, angka pasti"></span></div>
+  <div class="sl-top"><label for="roi-rate">Biaya satu jam waktu mereka</label><span class="sl-v"><span class="u" data-cur-sym>$</span><input class="sl-num" type="number" inputmode="decimal" data-k="rate" min="5" step="1" value="30" aria-label="Biaya satu jam waktu mereka, angka pasti"></span></div>
   <input class="sl-r" id="roi-rate" type="range" data-k="rate" min="5" max="200" step="1" value="30">
 </div><div class="sl">
   <div class="sl-top"><label for="roi-cut">Porsi waktu yang bisa diambil alih AI</label><span class="sl-v"><input class="sl-num" type="number" inputmode="decimal" data-k="cut" min="10" step="5" value="70" aria-label="Porsi waktu yang bisa diambil alih AI, angka pasti"><span class="u">%</span></span></div>
@@ -186,8 +233,8 @@
         </div></div>
         <details class="costs"><summary>Masukkan biaya Anda untuk melihat masa balik modal <span class="opt">(opsional)</span></summary>
           <div class="cost-row">
-            <label>Penyiapan satu kali<span class="cin"><span class="u">$</span><input type="number" inputmode="numeric" data-k="setup" min="0" step="100" placeholder="0"></span></label>
-            <label>Biaya operasional per bulan<span class="cin"><span class="u">$</span><input type="number" inputmode="numeric" data-k="month" min="0" step="50" placeholder="0"></span></label>
+            <label>Penyiapan satu kali<span class="cin"><span class="u" data-cur-sym>$</span><input type="number" inputmode="numeric" data-k="setup" min="0" step="100" placeholder="0"></span></label>
+            <label>Biaya operasional per bulan<span class="cin"><span class="u" data-cur-sym>$</span><input type="number" inputmode="numeric" data-k="month" min="0" step="50" placeholder="0"></span></label>
           </div>
         </details>
       </form>
@@ -314,7 +361,7 @@
     </div>
   </div>
 </footer>
-<script src="/assets/site.js?v=6859cb80" defer></script>
+<script src="/assets/site.js?v=3aefd55f" defer></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

@@ -132,8 +132,25 @@
     var sec=box.closest('section')||d;
     // money in rupees on the India site; boxes marked data-cur="USD" (global site) show US dollars in the page's language
     var usdBox=box.getAttribute('data-cur')==='USD';
-    var lg=(d.documentElement.lang||'en').slice(0,2), loc=usdBox?({fr:'fr-FR',de:'de-DE',it:'it-IT',es:'es-ES',pt:'pt-BR',zh:'zh-CN',ja:'ja-JP',ru:'ru-RU',ko:'ko-KR',th:'th-TH',id:'id-ID'}[lg]||'en-US'):'en-IN';
-    var money=usdBox?function(x){try{return new Intl.NumberFormat(loc,{style:'currency',currency:'USD',maximumFractionDigits:0}).format(Math.round(x));}catch(e){return (x<0?'-':'')+'$'+Math.round(Math.abs(x)).toLocaleString('en-US');}}:inr;
+    var lg=(d.documentElement.lang||'en').slice(0,2), loc=usdBox?({fr:'fr-FR',de:'de-DE',it:'it-IT',es:'es-ES',pt:'pt-BR',zh:'zh-CN',ja:'ja-JP',ru:'ru-RU',ko:'ko-KR',th:'th-TH',id:'id-ID',ar:'ar-AE'}[lg]||'en-US'):'en-IN';
+    // global site: the visitor picks a currency. Each currency has its own example hourly cost and slider range; nothing is converted.
+    var CUR={USD:[30,5,200,1],EUR:[30,5,200,1],GBP:[25,5,180,1],CHF:[50,10,300,1],AED:[100,20,800,5],SAR:[100,20,800,5],QAR:[100,20,800,5],OMR:[10,2,80,1],KWD:[8,2,60,1],BHD:[10,2,80,1],
+      JPY:[4000,500,30000,100],CNY:[150,20,1500,10],KRW:[40000,5000,300000,1000],SGD:[40,5,250,1],MYR:[80,10,600,5],IDR:[150000,20000,1500000,5000],THB:[600,100,6000,50],
+      AUD:[45,5,300,1],NZD:[45,5,300,1],CAD:[40,5,250,1],BRL:[100,10,1000,5],MXN:[500,50,4000,10],ZAR:[350,50,3000,10],RUB:[1500,200,15000,100]};
+    var cur='USD',curSel=box.querySelector('[data-cur-sel]');
+    if(usdBox&&curSel){
+      var EU='AT BE CY DE EE ES FI FR GR HR IE IT LT LU LV MT NL PT SI SK'.split(' '),REG={US:'USD',GB:'GBP',CH:'CHF',AE:'AED',SA:'SAR',QA:'QAR',OM:'OMR',KW:'KWD',BH:'BHD',JP:'JPY',CN:'CNY',KR:'KRW',SG:'SGD',MY:'MYR',ID:'IDR',TH:'THB',AU:'AUD',NZ:'NZD',CA:'CAD',BR:'BRL',MX:'MXN',ZA:'ZAR',RU:'RUB'};
+      var byLang={fr:'EUR',de:'EUR',it:'EUR',es:'EUR',pt:'BRL',ar:'AED',zh:'CNY',ja:'JPY',ko:'KRW',th:'THB',id:'IDR',ru:'RUB'};
+      var pick=null;try{pick=localStorage.getItem('aasvaa-cur');}catch(e){}
+      if(!CUR[pick]){pick=null;(navigator.languages||[navigator.language||'']).some(function(l){var r=(String(l).split(/[-_]/)[1]||'').toUpperCase();if(r){pick=EU.indexOf(r)>-1?'EUR':(REG[r]||null);}return !!pick;});}
+      cur=CUR[pick]?pick:(byLang[lg]||'USD');
+      var dn=null;try{dn=new Intl.DisplayNames([d.documentElement.lang||'en'],{type:'currency'});}catch(e){}
+      curSel.innerHTML='';
+      Object.keys(CUR).forEach(function(c){var o=d.createElement('option');o.value=c;var n='';try{n=dn?dn.of(c):'';}catch(e){}o.textContent=n&&n!==c?c+' · '+n:c;curSel.appendChild(o);});
+      curSel.value=cur;
+    }
+    var money=usdBox?function(x){try{return new Intl.NumberFormat(loc,{style:'currency',currency:cur,currencyDisplay:'narrowSymbol',maximumFractionDigits:0}).format(Math.round(x));}catch(e){try{return new Intl.NumberFormat(loc,{style:'currency',currency:cur,maximumFractionDigits:0}).format(Math.round(x));}catch(e2){return cur+' '+Math.round(x).toLocaleString('en-US');}}}:inr;
+    var symOf=function(c){try{var p=new Intl.NumberFormat(loc,{style:'currency',currency:c,currencyDisplay:'narrowSymbol'}).formatToParts(1).filter(function(x){return x.type==='currency';})[0];return p?p.value:c;}catch(e){return c;}};
     var num=function(x,f){return f?x.toLocaleString(usdBox?loc:'en-US',{minimumFractionDigits:f,maximumFractionDigits:f}):Math.round(x).toLocaleString(loc);};
     var tw=function(k,v){return box.getAttribute('data-t-'+k)||v;};
     var ranges=box.querySelectorAll('.sl-r'), nums=box.querySelectorAll('.sl-num');
@@ -164,7 +181,20 @@
       var v=b.dataset.preset.split(','),ks=['emp','hrs','rate','cut'];
       ks.forEach(function(k,i){var n=box.querySelector('.sl-num[data-k="'+k+'"]'),r=box.querySelector('.sl-r[data-k="'+k+'"]');if(n)n.value=v[i];if(r){r.value=v[i];fill(r);}});
       clearPreset();b.setAttribute('aria-pressed','true');calc();});});
-    box.addEventListener('change',calc);box.addEventListener('input',function(e){if(e.target.matches('[data-k="setup"],[data-k="month"]'))calc();});
+    box.addEventListener('change',function(e){if(e.target===curSel)return;calc();});box.addEventListener('input',function(e){if(e.target.matches('[data-k="setup"],[data-k="month"]'))calc();});
+    var setCur=function(c,first){
+      if(!CUR[c])return;cur=c;var v=CUR[c],k=v[0]/30;
+      var r=box.querySelector('.sl-r[data-k="rate"]'),n=box.querySelector('.sl-num[data-k="rate"]');
+      if(r){r.min=v[1];r.max=v[2];r.step=v[3];r.value=v[0];fill(r);}
+      if(n){n.min=v[1];n.step=v[3];n.value=v[0];}
+      box.querySelectorAll('[data-cur-sym]').forEach(function(x){x.textContent=symOf(c);});
+      box.querySelectorAll('[data-preset]').forEach(function(b){var p=b.getAttribute('data-p0');if(!p){p=b.dataset.preset;b.setAttribute('data-p0',p);}
+        var a=p.split(','),st=v[3];a[2]=String(Math.max(v[1],Math.round(+a[2]*k/st)*st));b.dataset.preset=a.join(',');});
+      if(!first){box.querySelectorAll('input[data-k="setup"],input[data-k="month"]').forEach(function(x){x.value='';});clearPreset();
+        try{localStorage.setItem('aasvaa-cur',c);}catch(e){}}
+      calc();
+    };
+    if(usdBox&&curSel){curSel.addEventListener('change',function(){setCur(curSel.value);});setCur(cur,true);}
     calc();
     // optional: send the estimate to the team
     var lf=sec.querySelector('[data-lead="roi"]');
@@ -176,7 +206,7 @@
       sendLead({Name:lf.querySelector('[name=name]').value.trim(),Email:v,Business:lf.querySelector('[name=org]').value.trim(),
         Industry:'ROI calculator','Team size':String(L.emp),Goals:'ROI estimate',
         'Est. money a year':money(L.y),'Est. hours a month':String(Math.round(L.saved/12)),
-        'All answers':(usdBox?'edition=global, currency=USD, ':'')+'people='+L.emp+', hours a day='+L.hrs+', cost an hour='+L.rate+', share saved='+L.cut+'%, working days='+L.days+', set-up='+L.setup+', running a month='+L.mon,
+        'All answers':(usdBox?'edition=global, currency='+cur+', ':'')+'people='+L.emp+', hours a day='+L.hrs+', cost an hour='+L.rate+', share saved='+L.cut+'%, working days='+L.days+', set-up='+L.setup+', running a month='+L.mon,
         hp:lf.querySelector('[name=hp]').value});
       lf.classList.add('sent');var dn=lf.querySelector('.cl-done');if(dn){dn.hidden=false;}
     });
@@ -308,4 +338,34 @@
   var x=d.createElement('button'); x.type='button'; x.setAttribute('aria-label','Close'); x.textContent='×';
   x.addEventListener('click',function(){set(cur||'stay');bar.remove();});
   bar.appendChild(p);bar.appendChild(a);bar.appendChild(x);d.body.appendChild(bar);
+})();
+/* global edition: working hours compared with Jaipur, and the Factory OS sample approval. Without this file both show their plain text. */
+(function(){
+  var d=document,lang=d.documentElement.lang||'en';
+  d.querySelectorAll('[data-clock]').forEach(function(ck){
+    var tz='',IST=330,q=function(k){return ck.querySelector('[data-ck="'+k+'"]');};
+    var off=function(z){var now=new Date();if(!z)return -now.getTimezoneOffset();
+      try{var p=new Intl.DateTimeFormat('en-US',{timeZone:z,hourCycle:'h23',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'}).formatToParts(now);
+        var g=function(t){var x=p.filter(function(y){return y.type===t;})[0];return x?+x.value:0;};
+        return Math.round((Date.UTC(g('year'),g('month')-1,g('day'),g('hour')%24,g('minute'))-Math.floor(now.getTime()/60000)*60000)/60000);}catch(e){return -now.getTimezoneOffset();}};
+    var fmt=function(z){try{return new Intl.DateTimeFormat(lang,z?{hour:'numeric',minute:'2-digit',timeZone:z}:{hour:'numeric',minute:'2-digit'}).format(new Date());}catch(e){return '';}};
+    var seg=function(bar,a,b,cls){var e=d.createElement('em');if(cls)e.className=cls;e.style.left=(a/1440*100)+'%';e.style.width=((b-a)/1440*100)+'%';bar.appendChild(e);};
+    var draw=function(){
+      var o=off(tz),s=((9*60-(IST-o))%1440+1440)%1440,ours=s+540>1440?[[s,1440],[0,s+540-1440]]:[[s,s+540]],ov=0;
+      var yb=ck.querySelector('[data-ck-bar=you]'),ob=ck.querySelector('[data-ck-bar=us]');
+      [yb,ob].forEach(function(b){[].slice.call(b.querySelectorAll('em')).forEach(function(e){e.remove();});});
+      seg(yb,540,1080);ours.forEach(function(r){seg(ob,r[0],r[1]);var a=Math.max(r[0],540),b=Math.min(r[1],1080);if(b>a){ov+=b-a;seg(ob,a,b,'ov');}});
+      q('you').textContent=fmt(tz);q('us').textContent=fmt('Asia/Kolkata');
+      var h=Math.round(ov/30)/2,sum=q('sum');
+      sum.textContent=h>=1?(ck.getAttribute('data-t-shared')||'{n}').replace('{n}',h.toLocaleString(lang)):(ck.getAttribute('data-t-none')||'');
+    };
+    ck.querySelectorAll('[data-tz]').forEach(function(b){b.addEventListener('click',function(){
+      tz=b.getAttribute('data-tz');ck.querySelectorAll('[data-tz]').forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});
+      var lab=ck.querySelector('[data-ck-lab]');if(lab)lab.textContent=b.textContent;draw();});});
+    draw();setInterval(function(){if(!d.hidden)draw();},30000);
+  });
+  d.querySelectorAll('[data-fix]').forEach(function(f){
+    var b=f.querySelector('[data-fix-btn]'),m=f.querySelector('[data-fix-msg]'),li=f.querySelector('[data-fix-step]');if(!b)return;
+    b.hidden=false;b.addEventListener('click',function(){m.textContent=b.getAttribute('data-t-done')||'';li.classList.remove('wait');li.classList.add('done','just');b.remove();m.setAttribute('role','status');});
+  });
 })();

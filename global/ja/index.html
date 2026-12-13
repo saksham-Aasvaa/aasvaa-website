@@ -43,7 +43,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=75184bd8">
+<link rel="stylesheet" href="/assets/site.css?v=a5e9c86e">
 
 <script>document.documentElement.className+=" js"</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.aasvaalabs.com/global", "name": "Aasvaa Global", "inLanguage": "en", "about": {"@id": "https://www.aasvaalabs.com/#org"}}</script>
@@ -68,15 +68,47 @@
 </header>
 <main id="main">
 
-<section class="ph dark texture">
-  <div class="wrap">
-    <div class="ph-text" data-rv>
+<section class="hx dark texture">
+  <div class="wrap hx-grid">
+    <div data-rv>
       <span class="kicker dot">Aasvaa Global · Manthaan OS</span>
-      <h1 class="t-hero">国境の内側にとどまるソブリンAI、 <span class="hl">あなたのデータで。</span></h1>
+      <h1>国境の内側にとどまるソブリンAI、 <span class="hl">あなたのデータで。</span></h1>
       <p class="lead">Manthaan OS は今お使いのシステムをつなぎ、出典つきで回答し、記録を計画、決定、完成した成果物に変えます。自社サーバー、または自国内のソブリンクラウドで稼働します。政府、公的機関、企業向けです。</p>
       <div class="btns"><a class="btn btn-y" href="/global/ja/contact">デモを予約 <span class="arr" aria-hidden="true">&rarr;</span></a><a class="btn btn-o" href="/global/ja/partners">パートナーになる <span class="arr" aria-hidden="true">&rarr;</span></a></div>
       <div class="proofline"><span class="tag live pulse">州規模で稼働中：インド・ラージャスターン州</span><span class="tag live">2024年12月から製品が稼働中</span><span class="tag">インドで開発</span></div>
     </div>
+    <div class="demo gdemo" data-demo data-loop>
+  <div class="demo-top"><span class="who">Manthaan OS · 貴社ネットワーク内</span><div class="demo-tabs" role="tablist" aria-label="質問の例"><button type="button" role="tab" id="gdt0" aria-controls="gds0" aria-selected="true">政府</button><button type="button" role="tab" id="gdt1" aria-controls="gds1" aria-selected="false" tabindex="-1">工場</button><button type="button" role="tab" id="gdt2" aria-controls="gds2" aria-selected="false" tabindex="-1">契約</button></div></div>
+  <div class="demo-body"><div class="scn on run" id="gds0" role="tabpanel" aria-labelledby="gdt0">
+  <div class="bub"><small>あなたの質問</small><p class="q">第 4 地区で 30 日以上遅れている道路工事はどれですか？</p><p class="tr">地区担当官の質問（英語）</p></div>
+  <div class="bub"><small>Manthaan が記録を読む</small><div class="src"><span style="--i:0">公共工事台帳</span><span style="--i:1">請負業者リスト</span><span style="--i:2">承認命令</span></div></div>
+  <div class="bub ans"><small>回答（出典付き）</small><p>道路工事 4 件が 30 日以上遅延しています。うち 2 件は請負業者 X の担当です。レビュー会議用の短い資料を用意しました。<span class="cite" style="--i:0">1</span><span class="cite" style="--i:1">3</span></p></div>
+  <details class="trace"><summary>Manthaan の確認方法</summary><ol>
+    <li><b>アクセス確認済み</b><span>地区担当官。第 4 地区の記録のみ閲覧できます。</span></li>
+    <li><b>コードで計算した数値</b><code dir="ltr">works.filter(district = 4, days_late &gt; 30)<br>count = 4 · contractor_X = 2</code></li>
+    <li><b>引用した資料</b><ul><li>工事台帳、4 行</li><li>請負業者リスト、2 行</li><li>承認命令、4 ファイル</li></ul></li></ol></details>
+  <p class="log"><span>アクセス確認済み：地区担当官、第 4 地区のみ</span><span>3 件の資料を参照</span><b>記録済み</b></p>
+</div><div class="scn" id="gds1" role="tabpanel" aria-labelledby="gdt1" aria-hidden="true">
+  <div class="bub"><small>あなたの質問</small><p class="q">今週のライン 2 の不良率を 30 日平均と比べて。</p><p class="tr">工場長の質問（英語）</p></div>
+  <div class="bub"><small>Manthaan が記録を読む</small><div class="src"><span style="--i:0">生産記録</span><span style="--i:1">品質不良台帳</span><span style="--i:2">保全記録</span></div></div>
+  <div class="bub ans"><small>回答（出典付き）</small><p>ライン 2 の今週の不良率は 4.6%、30 日平均は 2.8% です。増加の大半は火曜日の金型交換後の B 直で起きています。<span class="cite" style="--i:0">1</span><span class="cite" style="--i:1">3</span></p></div>
+  <details class="trace"><summary>Manthaan の確認方法</summary><ol>
+    <li><b>アクセス確認済み</b><span>工場長。第 1 工場の生産・品質データを閲覧できます。</span></li>
+    <li><b>コードで計算した数値</b><code dir="ltr">scrap = rejected / produced<br>this week: 1,150 / 25,000 = 4.6%<br>Shift B: 740 / 10,700 = 6.9%</code></li>
+    <li><b>引用した資料</b><ul><li>生産記録、ライン 2、7 直</li><li>不良台帳、38 件</li><li>保全記録、火曜日の金型交換</li></ul></li></ol></details>
+  <p class="log"><span>アクセス確認済み：工場長、第 1 工場</span><span>3 件の資料を参照</span><b>記録済み</b></p>
+</div><div class="scn" id="gds2" role="tabpanel" aria-labelledby="gdt2" aria-hidden="true">
+  <div class="bub"><small>あなたの質問</small><p class="q">今後 60 日以内に更新される仕入先契約はどれですか？</p><p class="tr">調達責任者の質問（英語）</p></div>
+  <div class="bub"><small>Manthaan が記録を読む</small><div class="src"><span style="--i:0">契約リポジトリ</span><span style="--i:1">仕入先リスト</span><span style="--i:2">更新カレンダー</span></div></div>
+  <div class="bub ans"><small>回答（出典付き）</small><p>6 件の契約が今後 60 日以内に更新されます。うち 2 件は 1 月 15 日までに通知しないと自動更新されます。通知書の案を用意しましたのでご確認ください。<span class="cite" style="--i:0">1</span><span class="cite" style="--i:1">3</span></p></div>
+  <details class="trace"><summary>Manthaan の確認方法</summary><ol>
+    <li><b>アクセス確認済み</b><span>調達責任者。仕入先契約を閲覧できます。</span></li>
+    <li><b>コードで計算した数値</b><code dir="ltr">contracts.filter(renewal_date &lt;= today + 60)<br>count = 6 · auto_renew = 2</code></li>
+    <li><b>引用した資料</b><ul><li>契約リポジトリ、6 件</li><li>仕入先リスト、6 行</li><li>更新カレンダー、今後 60 日</li></ul></li></ol></details>
+  <p class="log"><span>アクセス確認済み：調達責任者、仕入先契約</span><span>3 件の資料を参照</span><b>記録済み</b></p>
+</div></div>
+  <p class="note">サンプルデータによるイメージ例です。タブを選んで「Manthaan の確認方法」を開いてください。</p>
+</div>
   </div>
 </section>
 
@@ -84,9 +116,9 @@
   <div class="wrap">
     <div class="head" data-rv><span class="kicker">どこから始めるか</span><h2 class="t-h2">始め方は3つ。お選びください。</h2></div>
     <div class="g g3">
-      <div class="card" data-rv><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M9 21V10M15 21V10M19 21V10M2 10h20L12 3z"/></svg></span><h3 class="t-h4">政府・公共部門</h3><p class="body">計画、予算、事業、市民サービスをひとつのソブリンプラットフォームで。すべての決定は行政職員が担います。</p><a class="more" href="/global/ja/industries#government">Governance OS と Manthaan ONE <span class="arr" aria-hidden="true">&rarr;</span></a></div>
-      <div class="card" data-rv><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V10l6 4V10l6 4V6h6v15z"/><path d="M7 18h2M12 18h2M17 18h2"/></svg></span><h3 class="t-h4">企業・産業</h3><p class="body">ERP、契約書、工場データを読み取り、出典つきで回答する非公開AI。Factory OS はパイロット提供中です。</p><a class="more" href="/global/ja/industries#enterprise">Manthaan Enterprise <span class="arr" aria-hidden="true">&rarr;</span></a></div>
-      <div class="card" data-rv><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11l3-3a2 2 0 013 0l4 4"/><path d="M3 12l4 4 3 1 4-1 4-4M14 8l2-2 5 5"/></svg></span><h3 class="t-h4">SIとクラウド事業者</h3><p class="body">提供するプロジェクトにソブリンAIを加える、または自社のクラウドやマーケットプレイスで Manthaan のモジュールを提供できます。</p><a class="more" href="/global/ja/partners">パートナーになる <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+      <div class="card gx-path-card" data-rv><div class="gx-mini" aria-hidden="true"><ul class="gx-rows"><li><i class="d on"></i><span>村の計画</span><em class="live">稼働中</em></li><li><i class="d on"></i><span>区の計画</span><em class="live">稼働中</em></li><li><i class="d"></i><span>予算</span><em class="build">開発中</em></li><li><i class="d"></i><span>地図上の工事</span><em class="build">開発中</em></li></ul></div><h3 class="t-h4">政府・公共部門</h3><p class="body">計画、予算、事業、市民サービスをひとつのソブリンプラットフォームで。すべての決定は行政職員が担います。</p><a class="more" href="/global/ja/industries#government">Governance OS と Manthaan ONE <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+      <div class="card gx-path-card" data-rv><div class="gx-mini" aria-hidden="true"><div class="gx-bars"><i style="--h:28%"></i><i style="--h:30%"></i><i style="--h:26%"></i><i style="--h:46%" class=hi></i><i style="--h:52%" class=hi></i><i style="--h:41%"></i><i style="--h:33%"></i></div><div class="gx-cap"><span>ライン 2 の不良、サンプル週</span><span class="cite">3</span></div></div><h3 class="t-h4">企業・産業</h3><p class="body">ERP、契約書、工場データを読み取り、出典つきで回答する非公開AI。Factory OS はパイロット提供中です。</p><a class="more" href="/global/ja/industries#enterprise">Manthaan Enterprise <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+      <div class="card gx-path-card" data-rv><div class="gx-mini" aria-hidden="true"><div class="gx-chain"><span>貴社の顧客</span><b>&rarr;</b><span class="me">あなた</span><b>&rarr;</b><span class="os">Manthaan OS</span></div></div><h3 class="t-h4">SIとクラウド事業者</h3><p class="body">提供するプロジェクトにソブリンAIを加える、または自社のクラウドやマーケットプレイスで Manthaan のモジュールを提供できます。</p><a class="more" href="/global/ja/partners">パートナーになる <span class="arr" aria-hidden="true">&rarr;</span></a></div>
     </div>
   </div>
 </section>
@@ -131,6 +163,7 @@
       </div>
     </div>
   </div>
+  <div class="wrap mt-l"><div class="capband gx-nums" data-rv><div><span class="bignum" data-count="14402" data-suffix="">14,402</span><p>州の計画ポータルが対象とするグラム・パンチャーヤット</p></div><div><span class="bignum" data-count="10245" data-suffix="">10,245</span><p>同じポータルが対象とする都市区</p></div><div><span class="bignum" data-count="30" data-suffix="+">30+</span><p>創業者が手がけた IT 製品</p></div><div><span class="bignum" data-count="4" data-suffix="+">4+</span><p>創業者の実績にあるラージャスターン州政府のプロジェクト</p></div></div></div>
 </section>
 
 <section class="sec dark texture" id="gulf">
@@ -140,6 +173,20 @@
       <h2 class="t-h2">湾岸地域の <span class="hl">データ規則に合わせて設計。</span></h2>
       <p class="lead mt">湾岸地域の政府や企業は、国家のデータを国内にとどめるAIを求めています。Manthaan OS はまさにそのために設計されており、現地のシステムインテグレーターやソブリンクラウド事業者を通じて国内で提供できます。現在、地域でこうしたパートナーシップを築いています。</p>
       <div class="btns mt"><a class="btn btn-y" href="/global/ja/contact?topic=Partner%20or%20SI">湾岸地域について相談 <span class="arr" aria-hidden="true">&rarr;</span></a><a class="btn btn-o" href="/global/ja/partners">パートナーになる <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+      <div class="gx-clock on-dark" data-clock data-t-shared="平日の共通勤務時間は {n} 時間" data-t-none="共通の勤務時間はわずかです。そちらの朝早くか夕方にお話しできます。" data-rv>
+  <div class="gx-ck-top"><span class="kicker">勤務時間を比べる</span><div class="gx-ck-chips" role="group" aria-label="勤務時間を比べる"><button type="button" class="chip" data-tz="" aria-pressed="true">あなたの時刻</button><button type="button" class="chip" data-tz="Asia/Dubai" aria-pressed="false">ドバイ</button><button type="button" class="chip" data-tz="Asia/Riyadh" aria-pressed="false">リヤド</button><button type="button" class="chip" data-tz="Europe/London" aria-pressed="false">ロンドン</button><button type="button" class="chip" data-tz="Europe/Berlin" aria-pressed="false">ベルリン</button><button type="button" class="chip" data-tz="Asia/Singapore" aria-pressed="false">シンガポール</button><button type="button" class="chip" data-tz="Asia/Tokyo" aria-pressed="false">東京</button><button type="button" class="chip" data-tz="America/New_York" aria-pressed="false">ニューヨーク</button></div></div>
+  <div class="gx-ck-now">
+    <div><span data-ck-lab>あなたの時刻</span><b data-ck="you">--:--</b></div>
+    <div><span>ジャイプールの時刻</span><b data-ck="us">--:--</b></div>
+  </div>
+  <div class="gx-ck-bar" dir="ltr" aria-hidden="true">
+    <div class="gx-ck-row"><span>あなたの勤務時間</span><i data-ck-bar="you"></i></div>
+    <div class="gx-ck-row us"><span>ジャイプールでの勤務時間</span><i data-ck-bar="us"></i></div>
+    <div class="gx-ck-axis"><span>0:00</span><span>6:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div>
+  </div>
+  <p class="gx-ck-sum" data-ck="sum" aria-live="polite">インドのチームは湾岸時間より 1.5〜2.5 時間進んでいます。</p>
+  <p class="note">双方の勤務時間を午前 9 時〜午後 6 時として、選んだタイムゾーンで表示しています。</p>
+</div>
     </div>
     <ul class="ticks" data-rv>
       <li><div><b>国内ホスティング</b><span>自社拠点、または自国内のソブリンクラウドや政府クラウドで稼働するため、データ、モデル、ログはそこにとどまります。</span></div></li>
@@ -166,7 +213,7 @@
     <div class="head" data-rv><span class="kicker">無料ROI計算ツール</span><h2 class="t-h2">チームの手作業の時間は、 <span class="hl">どれだけの価値がありますか？</span></h2><p class="lead">スライダーをチームに合わせて動かすと、価値がその場で更新されます。登録は不要です。</p></div>
     <div class="calc" data-roi data-rv data-cur="USD" data-t-months="か月" data-t-first="初月から" data-t-higher="運用コストの方が高くなります" data-t-err="返信のため、有効なメールアドレスを入力してください。">
       <form class="calc-in" onsubmit="return false" aria-label="ROI計算ツールの入力項目">
-        <div class="presets"><span>例を試す</span><button type="button" class="chip" data-preset="15,2,30,60">行政機関</button><button type="button" class="chip" data-preset="25,1.5,35,60">製造工場</button><button type="button" class="chip" data-preset="12,2,45,65">サービス企業、従業員50人</button></div>
+        <div class="curpick"><label for="roi-cur">通貨</label><select class="select" id="roi-cur" data-cur-sel><option value="USD">USD</option></select><span class="note">初期値は選んだ通貨での例です。通貨間の換算は行いません。</span></div><div class="presets"><span>例を試す</span><button type="button" class="chip" data-preset="15,2,30,60">行政機関</button><button type="button" class="chip" data-preset="25,1.5,35,60">製造工場</button><button type="button" class="chip" data-preset="12,2,45,65">サービス企業、従業員50人</button></div>
         <div class="sl">
   <div class="sl-top"><label for="roi-emp">手作業を行っている人数</label><span class="sl-v"><input class="sl-num" type="number" inputmode="decimal" data-k="emp" min="1" step="1" value="10" aria-label="手作業を行っている人数（正確な数値）"><span class="u">人</span></span></div>
   <input class="sl-r" id="roi-emp" type="range" data-k="emp" min="1" max="200" step="1" value="10">
@@ -174,7 +221,7 @@
   <div class="sl-top"><label for="roi-hrs">1人あたり1日にかける時間</label><span class="sl-v"><input class="sl-num" type="number" inputmode="decimal" data-k="hrs" min="0.5" step="0.5" value="2" aria-label="1人あたり1日にかける時間（正確な数値）"><span class="u">時間</span></span></div>
   <input class="sl-r" id="roi-hrs" type="range" data-k="hrs" min="0.5" max="8" step="0.5" value="2">
 </div><div class="sl">
-  <div class="sl-top"><label for="roi-rate">1時間あたりの人件費</label><span class="sl-v"><span class="u">$</span><input class="sl-num" type="number" inputmode="decimal" data-k="rate" min="5" step="1" value="30" aria-label="1時間あたりの人件費（正確な数値）"></span></div>
+  <div class="sl-top"><label for="roi-rate">1時間あたりの人件費</label><span class="sl-v"><span class="u" data-cur-sym>$</span><input class="sl-num" type="number" inputmode="decimal" data-k="rate" min="5" step="1" value="30" aria-label="1時間あたりの人件費（正確な数値）"></span></div>
   <input class="sl-r" id="roi-rate" type="range" data-k="rate" min="5" max="200" step="1" value="30">
 </div><div class="sl">
   <div class="sl-top"><label for="roi-cut">そのうちAIが肩代わりできる割合</label><span class="sl-v"><input class="sl-num" type="number" inputmode="decimal" data-k="cut" min="10" step="5" value="70" aria-label="そのうちAIが肩代わりできる割合（正確な数値）"><span class="u">%</span></span></div>
@@ -187,8 +234,8 @@
         </div></div>
         <details class="costs"><summary>コストを入力して回収期間を確認 <span class="opt">（任意）</span></summary>
           <div class="cost-row">
-            <label>初期導入費<span class="cin"><span class="u">$</span><input type="number" inputmode="numeric" data-k="setup" min="0" step="100" placeholder="0"></span></label>
-            <label>月額運用コスト<span class="cin"><span class="u">$</span><input type="number" inputmode="numeric" data-k="month" min="0" step="50" placeholder="0"></span></label>
+            <label>初期導入費<span class="cin"><span class="u" data-cur-sym>$</span><input type="number" inputmode="numeric" data-k="setup" min="0" step="100" placeholder="0"></span></label>
+            <label>月額運用コスト<span class="cin"><span class="u" data-cur-sym>$</span><input type="number" inputmode="numeric" data-k="month" min="0" step="50" placeholder="0"></span></label>
           </div>
         </details>
       </form>
@@ -315,7 +362,7 @@
     </div>
   </div>
 </footer>
-<script src="/assets/site.js?v=6859cb80" defer></script>
+<script src="/assets/site.js?v=3aefd55f" defer></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

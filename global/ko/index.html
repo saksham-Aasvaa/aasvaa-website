@@ -43,7 +43,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=75184bd8">
+<link rel="stylesheet" href="/assets/site.css?v=a5e9c86e">
 
 <script>document.documentElement.className+=" js"</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.aasvaalabs.com/global", "name": "Aasvaa Global", "inLanguage": "en", "about": {"@id": "https://www.aasvaalabs.com/#org"}}</script>
@@ -68,15 +68,47 @@
 </header>
 <main id="main">
 
-<section class="ph dark texture">
-  <div class="wrap">
-    <div class="ph-text" data-rv>
+<section class="hx dark texture">
+  <div class="wrap hx-grid">
+    <div data-rv>
       <span class="kicker dot">Aasvaa Global · Manthaan OS</span>
-      <h1 class="t-hero">국경 안에 머무는 소버린 AI, <span class="hl">귀사의 데이터로.</span></h1>
+      <h1>국경 안에 머무는 소버린 AI, <span class="hl">귀사의 데이터로.</span></h1>
       <p class="lead">Manthaan OS는 이미 쓰고 있는 시스템을 연결하고, 출처와 함께 답하며, 기록을 계획, 결정, 완성된 업무로 바꿉니다. 귀사의 서버나 자국의 소버린 클라우드에서 운영됩니다. 정부, 공공기관, 기업을 위한 플랫폼입니다.</p>
       <div class="btns"><a class="btn btn-y" href="/global/ko/contact">데모 예약 <span class="arr" aria-hidden="true">&rarr;</span></a><a class="btn btn-o" href="/global/ko/partners">파트너 되기 <span class="arr" aria-hidden="true">&rarr;</span></a></div>
       <div class="proofline"><span class="tag live pulse">주 단위 규모로 운영 중: 인도 라자스탄</span><span class="tag live">2024년 12월부터 운영 중인 제품</span><span class="tag">인도에서 개발</span></div>
     </div>
+    <div class="demo gdemo" data-demo data-loop>
+  <div class="demo-top"><span class="who">Manthaan OS · 귀사 네트워크 안</span><div class="demo-tabs" role="tablist" aria-label="질문 예시"><button type="button" role="tab" id="gdt0" aria-controls="gds0" aria-selected="true">정부</button><button type="button" role="tab" id="gdt1" aria-controls="gds1" aria-selected="false" tabindex="-1">공장</button><button type="button" role="tab" id="gdt2" aria-controls="gds2" aria-selected="false" tabindex="-1">계약</button></div></div>
+  <div class="demo-body"><div class="scn on run" id="gds0" role="tabpanel" aria-labelledby="gdt0">
+  <div class="bub"><small>질문</small><p class="q">4지구에서 30일 넘게 지연된 도로 공사는 어디인가요?</p><p class="tr">지구 담당관의 질문, 영어</p></div>
+  <div class="bub"><small>Manthaan이 기록을 읽습니다</small><div class="src"><span style="--i:0">공공 공사 대장</span><span style="--i:1">시공사 목록</span><span style="--i:2">승인 명령</span></div></div>
+  <div class="bub ans"><small>답변과 출처</small><p>도로 공사 4건이 30일 넘게 지연되고 있습니다. 그중 2건은 시공사 X 담당입니다. 검토 회의용 짧은 요약이 준비되어 있습니다.<span class="cite" style="--i:0">1</span><span class="cite" style="--i:1">3</span></p></div>
+  <details class="trace"><summary>Manthaan의 확인 방법</summary><ol>
+    <li><b>접근 권한 확인</b><span>지구 담당관. 4지구 기록만 볼 수 있습니다.</span></li>
+    <li><b>코드로 계산한 숫자</b><code dir="ltr">works.filter(district = 4, days_late &gt; 30)<br>count = 4 · contractor_X = 2</code></li>
+    <li><b>인용한 자료</b><ul><li>공사 대장, 4행</li><li>시공사 목록, 2행</li><li>승인 명령, 파일 4개</li></ul></li></ol></details>
+  <p class="log"><span>접근 권한 확인: 지구 담당관, 4지구만</span><span>자료 3건 확인</span><b>기록됨</b></p>
+</div><div class="scn" id="gds1" role="tabpanel" aria-labelledby="gdt1" aria-hidden="true">
+  <div class="bub"><small>질문</small><p class="q">이번 주 2라인 불량률을 30일 평균과 비교해 줘.</p><p class="tr">공장장의 질문, 영어</p></div>
+  <div class="bub"><small>Manthaan이 기록을 읽습니다</small><div class="src"><span style="--i:0">생산 기록</span><span style="--i:1">품질 불량 대장</span><span style="--i:2">정비 기록</span></div></div>
+  <div class="bub ans"><small>답변과 출처</small><p>이번 주 2라인 불량률은 4.6%로, 30일 평균 2.8%보다 높습니다. 증가분 대부분은 화요일 금형 교체 이후 B조에서 발생했습니다.<span class="cite" style="--i:0">1</span><span class="cite" style="--i:1">3</span></p></div>
+  <details class="trace"><summary>Manthaan의 확인 방법</summary><ol>
+    <li><b>접근 권한 확인</b><span>공장장. 1공장의 생산 및 품질 데이터를 볼 수 있습니다.</span></li>
+    <li><b>코드로 계산한 숫자</b><code dir="ltr">scrap = rejected / produced<br>this week: 1,150 / 25,000 = 4.6%<br>Shift B: 740 / 10,700 = 6.9%</code></li>
+    <li><b>인용한 자료</b><ul><li>생산 기록, 2라인, 7교대</li><li>불량 대장, 38건</li><li>정비 기록, 화요일 금형 교체</li></ul></li></ol></details>
+  <p class="log"><span>접근 권한 확인: 공장장, 1공장</span><span>자료 3건 확인</span><b>기록됨</b></p>
+</div><div class="scn" id="gds2" role="tabpanel" aria-labelledby="gdt2" aria-hidden="true">
+  <div class="bub"><small>질문</small><p class="q">앞으로 60일 안에 갱신되는 공급업체 계약은 무엇인가요?</p><p class="tr">구매 책임자의 질문, 영어</p></div>
+  <div class="bub"><small>Manthaan이 기록을 읽습니다</small><div class="src"><span style="--i:0">계약 저장소</span><span style="--i:1">공급업체 목록</span><span style="--i:2">갱신 일정표</span></div></div>
+  <div class="bub ans"><small>답변과 출처</small><p>계약 6건이 앞으로 60일 안에 갱신됩니다. 그중 2건은 1월 15일까지 통지하지 않으면 자동 갱신됩니다. 통지서 초안을 준비해 두었으니 검토해 주세요.<span class="cite" style="--i:0">1</span><span class="cite" style="--i:1">3</span></p></div>
+  <details class="trace"><summary>Manthaan의 확인 방법</summary><ol>
+    <li><b>접근 권한 확인</b><span>구매 책임자. 공급업체 계약을 볼 수 있습니다.</span></li>
+    <li><b>코드로 계산한 숫자</b><code dir="ltr">contracts.filter(renewal_date &lt;= today + 60)<br>count = 6 · auto_renew = 2</code></li>
+    <li><b>인용한 자료</b><ul><li>계약 저장소, 계약 6건</li><li>공급업체 목록, 6행</li><li>갱신 일정표, 향후 60일</li></ul></li></ol></details>
+  <p class="log"><span>접근 권한 확인: 구매 책임자, 공급업체 계약</span><span>자료 3건 확인</span><b>기록됨</b></p>
+</div></div>
+  <p class="note">샘플 데이터를 쓴 예시입니다. 탭을 고른 뒤 "Manthaan의 확인 방법"을 열어 보세요.</p>
+</div>
   </div>
 </section>
 
@@ -84,9 +116,9 @@
   <div class="wrap">
     <div class="head" data-rv><span class="kicker">시작점</span><h2 class="t-h2">세 가지 시작 방법. 하나를 고르세요.</h2></div>
     <div class="g g3">
-      <div class="card" data-rv><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M9 21V10M15 21V10M19 21V10M2 10h20L12 3z"/></svg></span><h3 class="t-h4">정부와 공공 부문</h3><p class="body">계획, 예산, 사업, 대민 서비스를 하나의 소버린 플랫폼에서, 모든 결정은 공무원이 내립니다.</p><a class="more" href="/global/ko/industries#government">Governance OS와 Manthaan ONE <span class="arr" aria-hidden="true">&rarr;</span></a></div>
-      <div class="card" data-rv><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V10l6 4V10l6 4V6h6v15z"/><path d="M7 18h2M12 18h2M17 18h2"/></svg></span><h3 class="t-h4">기업과 산업</h3><p class="body">ERP, 계약서, 공장 데이터를 읽고 출처와 함께 답하는 비공개 AI. Factory OS는 파일럿 가능합니다.</p><a class="more" href="/global/ko/industries#enterprise">Manthaan Enterprise <span class="arr" aria-hidden="true">&rarr;</span></a></div>
-      <div class="card" data-rv><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11l3-3a2 2 0 013 0l4 4"/><path d="M3 12l4 4 3 1 4-1 4-4M14 8l2-2 5 5"/></svg></span><h3 class="t-h4">시스템 통합업체와 클라우드</h3><p class="body">수행하는 프로젝트에 소버린 AI를 더하거나, 귀사의 클라우드와 마켓플레이스에서 Manthaan 모듈을 제공하세요.</p><a class="more" href="/global/ko/partners">파트너 되기 <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+      <div class="card gx-path-card" data-rv><div class="gx-mini" aria-hidden="true"><ul class="gx-rows"><li><i class="d on"></i><span>마을 계획</span><em class="live">운영 중</em></li><li><i class="d on"></i><span>동 계획</span><em class="live">운영 중</em></li><li><i class="d"></i><span>예산</span><em class="build">개발 중</em></li><li><i class="d"></i><span>지도 위 공사</span><em class="build">개발 중</em></li></ul></div><h3 class="t-h4">정부와 공공 부문</h3><p class="body">계획, 예산, 사업, 대민 서비스를 하나의 소버린 플랫폼에서, 모든 결정은 공무원이 내립니다.</p><a class="more" href="/global/ko/industries#government">Governance OS와 Manthaan ONE <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+      <div class="card gx-path-card" data-rv><div class="gx-mini" aria-hidden="true"><div class="gx-bars"><i style="--h:28%"></i><i style="--h:30%"></i><i style="--h:26%"></i><i style="--h:46%" class=hi></i><i style="--h:52%" class=hi></i><i style="--h:41%"></i><i style="--h:33%"></i></div><div class="gx-cap"><span>2라인 불량, 예시 주간</span><span class="cite">3</span></div></div><h3 class="t-h4">기업과 산업</h3><p class="body">ERP, 계약서, 공장 데이터를 읽고 출처와 함께 답하는 비공개 AI. Factory OS는 파일럿 가능합니다.</p><a class="more" href="/global/ko/industries#enterprise">Manthaan Enterprise <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+      <div class="card gx-path-card" data-rv><div class="gx-mini" aria-hidden="true"><div class="gx-chain"><span>귀사의 고객</span><b>&rarr;</b><span class="me">나</span><b>&rarr;</b><span class="os">Manthaan OS</span></div></div><h3 class="t-h4">시스템 통합업체와 클라우드</h3><p class="body">수행하는 프로젝트에 소버린 AI를 더하거나, 귀사의 클라우드와 마켓플레이스에서 Manthaan 모듈을 제공하세요.</p><a class="more" href="/global/ko/partners">파트너 되기 <span class="arr" aria-hidden="true">&rarr;</span></a></div>
     </div>
   </div>
 </section>
@@ -131,6 +163,7 @@
       </div>
     </div>
   </div>
+  <div class="wrap mt-l"><div class="capband gx-nums" data-rv><div><span class="bignum" data-count="14402" data-suffix="">14,402</span><p>주 계획 포털이 다루는 그람 판차야트</p></div><div><span class="bignum" data-count="10245" data-suffix="">10,245</span><p>같은 포털이 다루는 도시 구</p></div><div><span class="bignum" data-count="30" data-suffix="+">30+</span><p>창업자가 만든 IT 제품</p></div><div><span class="bignum" data-count="4" data-suffix="+">4+</span><p>창업자 경력의 라자스탄 주정부 프로젝트</p></div></div></div>
 </section>
 
 <section class="sec dark texture" id="gulf">
@@ -140,6 +173,20 @@
       <h2 class="t-h2">걸프 지역의 <span class="hl">데이터 규정에 맞춘 설계.</span></h2>
       <p class="lead mt">걸프 지역의 정부와 기업은 국가 데이터를 국내에 두는 AI를 원합니다. Manthaan OS는 바로 이를 위해 설계되었으며, 현지 시스템 통합업체와 소버린 클라우드 사업자를 통해 국내에서 제공할 수 있습니다. 현재 지역 내 파트너십을 구축하고 있습니다.</p>
       <div class="btns mt"><a class="btn btn-y" href="/global/ko/contact?topic=Partner%20or%20SI">걸프 지역 상담하기 <span class="arr" aria-hidden="true">&rarr;</span></a><a class="btn btn-o" href="/global/ko/partners">파트너 되기 <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+      <div class="gx-clock on-dark" data-clock data-t-shared="평일 겹치는 근무 시간 {n}시간" data-t-none="겹치는 근무 시간이 적습니다. 하루 중 이른 시간이나 늦은 시간에 만날 수 있습니다." data-rv>
+  <div class="gx-ck-top"><span class="kicker">근무 시간 비교</span><div class="gx-ck-chips" role="group" aria-label="근무 시간 비교"><button type="button" class="chip" data-tz="" aria-pressed="true">내 시간</button><button type="button" class="chip" data-tz="Asia/Dubai" aria-pressed="false">두바이</button><button type="button" class="chip" data-tz="Asia/Riyadh" aria-pressed="false">리야드</button><button type="button" class="chip" data-tz="Europe/London" aria-pressed="false">런던</button><button type="button" class="chip" data-tz="Europe/Berlin" aria-pressed="false">베를린</button><button type="button" class="chip" data-tz="Asia/Singapore" aria-pressed="false">싱가포르</button><button type="button" class="chip" data-tz="Asia/Tokyo" aria-pressed="false">도쿄</button><button type="button" class="chip" data-tz="America/New_York" aria-pressed="false">뉴욕</button></div></div>
+  <div class="gx-ck-now">
+    <div><span data-ck-lab>내 시간</span><b data-ck="you">--:--</b></div>
+    <div><span>자이푸르 시간</span><b data-ck="us">--:--</b></div>
+  </div>
+  <div class="gx-ck-bar" dir="ltr" aria-hidden="true">
+    <div class="gx-ck-row"><span>내 근무 시간</span><i data-ck-bar="you"></i></div>
+    <div class="gx-ck-row us"><span>자이푸르 근무 시간</span><i data-ck-bar="us"></i></div>
+    <div class="gx-ck-axis"><span>0:00</span><span>6:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div>
+  </div>
+  <p class="gx-ck-sum" data-ck="sum" aria-live="polite">인도 팀은 걸프 시간보다 1.5~2.5시간 빠릅니다.</p>
+  <p class="note">양측 근무 시간을 오전 9시~오후 6시로 보고, 선택한 시간대로 표시합니다.</p>
+</div>
     </div>
     <ul class="ticks" data-rv>
       <li><div><b>국내 호스팅</b><span>귀사의 현장이나 자국 내 소버린·정부 클라우드에서 운영되므로 데이터, 모델, 로그가 그곳에 머뭅니다.</span></div></li>
@@ -166,7 +213,7 @@
     <div class="head" data-rv><span class="kicker">무료 ROI 계산기</span><h2 class="t-h2">팀의 수작업 시간은 <span class="hl">얼마의 가치가 있을까요?</span></h2><p class="lead">팀에 맞게 슬라이더를 움직이세요. 값이 바로 바뀝니다. 가입은 필요 없습니다.</p></div>
     <div class="calc" data-roi data-rv data-cur="USD" data-t-months="개월" data-t-first="첫 달부터" data-t-higher="운영 비용이 더 큽니다" data-t-err="답변드릴 수 있도록 올바른 이메일을 입력해 주세요.">
       <form class="calc-in" onsubmit="return false" aria-label="ROI 계산기 입력값">
-        <div class="presets"><span>예시 보기</span><button type="button" class="chip" data-preset="15,2,30,60">정부 기관</button><button type="button" class="chip" data-preset="25,1.5,35,60">제조 공장</button><button type="button" class="chip" data-preset="12,2,45,65">서비스 기업, 직원 50명</button></div>
+        <div class="curpick"><label for="roi-cur">통화</label><select class="select" id="roi-cur" data-cur-sel><option value="USD">USD</option></select><span class="note">초기값은 선택한 통화의 예시입니다. 통화 간 환산은 하지 않습니다.</span></div><div class="presets"><span>예시 보기</span><button type="button" class="chip" data-preset="15,2,30,60">정부 기관</button><button type="button" class="chip" data-preset="25,1.5,35,60">제조 공장</button><button type="button" class="chip" data-preset="12,2,45,65">서비스 기업, 직원 50명</button></div>
         <div class="sl">
   <div class="sl-top"><label for="roi-emp">수작업을 하는 인원</label><span class="sl-v"><input class="sl-num" type="number" inputmode="decimal" data-k="emp" min="1" step="1" value="10" aria-label="수작업을 하는 인원, 정확한 숫자"><span class="u">명</span></span></div>
   <input class="sl-r" id="roi-emp" type="range" data-k="emp" min="1" max="200" step="1" value="10">
@@ -174,7 +221,7 @@
   <div class="sl-top"><label for="roi-hrs">1인당 하루 투입 시간</label><span class="sl-v"><input class="sl-num" type="number" inputmode="decimal" data-k="hrs" min="0.5" step="0.5" value="2" aria-label="1인당 하루 투입 시간, 정확한 숫자"><span class="u">시간</span></span></div>
   <input class="sl-r" id="roi-hrs" type="range" data-k="hrs" min="0.5" max="8" step="0.5" value="2">
 </div><div class="sl">
-  <div class="sl-top"><label for="roi-rate">1시간당 인건비</label><span class="sl-v"><span class="u">$</span><input class="sl-num" type="number" inputmode="decimal" data-k="rate" min="5" step="1" value="30" aria-label="1시간당 인건비, 정확한 숫자"></span></div>
+  <div class="sl-top"><label for="roi-rate">1시간당 인건비</label><span class="sl-v"><span class="u" data-cur-sym>$</span><input class="sl-num" type="number" inputmode="decimal" data-k="rate" min="5" step="1" value="30" aria-label="1시간당 인건비, 정확한 숫자"></span></div>
   <input class="sl-r" id="roi-rate" type="range" data-k="rate" min="5" max="200" step="1" value="30">
 </div><div class="sl">
   <div class="sl-top"><label for="roi-cut">AI가 덜어줄 수 있는 시간 비율</label><span class="sl-v"><input class="sl-num" type="number" inputmode="decimal" data-k="cut" min="10" step="5" value="70" aria-label="AI가 덜어줄 수 있는 시간 비율, 정확한 숫자"><span class="u">%</span></span></div>
@@ -187,8 +234,8 @@
         </div></div>
         <details class="costs"><summary>비용을 입력하면 회수 기간을 볼 수 있습니다 <span class="opt">(선택)</span></summary>
           <div class="cost-row">
-            <label>1회 구축 비용<span class="cin"><span class="u">$</span><input type="number" inputmode="numeric" data-k="setup" min="0" step="100" placeholder="0"></span></label>
-            <label>월 운영 비용<span class="cin"><span class="u">$</span><input type="number" inputmode="numeric" data-k="month" min="0" step="50" placeholder="0"></span></label>
+            <label>1회 구축 비용<span class="cin"><span class="u" data-cur-sym>$</span><input type="number" inputmode="numeric" data-k="setup" min="0" step="100" placeholder="0"></span></label>
+            <label>월 운영 비용<span class="cin"><span class="u" data-cur-sym>$</span><input type="number" inputmode="numeric" data-k="month" min="0" step="50" placeholder="0"></span></label>
           </div>
         </details>
       </form>
@@ -315,7 +362,7 @@
     </div>
   </div>
 </footer>
-<script src="/assets/site.js?v=6859cb80" defer></script>
+<script src="/assets/site.js?v=3aefd55f" defer></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

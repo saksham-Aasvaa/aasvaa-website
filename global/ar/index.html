@@ -43,7 +43,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=75184bd8">
+<link rel="stylesheet" href="/assets/site.css?v=a5e9c86e">
 
 <script>document.documentElement.className+=" js"</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.aasvaalabs.com/global", "name": "Aasvaa Global", "inLanguage": "en", "about": {"@id": "https://www.aasvaalabs.com/#org"}}</script>
@@ -68,15 +68,47 @@
 </header>
 <main id="main">
 
-<section class="ph dark texture">
-  <div class="wrap">
-    <div class="ph-text" data-rv>
+<section class="hx dark texture">
+  <div class="wrap hx-grid">
+    <div data-rv>
       <span class="kicker dot">Aasvaa Global · Manthaan OS</span>
-      <h1 class="t-hero">ذكاء اصطناعي سيادي يبقى داخل حدودكم، <span class="hl">على بياناتكم.</span></h1>
+      <h1>ذكاء اصطناعي سيادي يبقى داخل حدودكم، <span class="hl">على بياناتكم.</span></h1>
       <p class="lead">يربط Manthaan OS الأنظمة التي تستخدمونها بالفعل، ويجيب مع ذكر المصادر، ويحوّل السجلات إلى خطط وقرارات وعمل مُنجَز. يعمل على خوادمكم أو على سحابة سيادية في بلدكم. للحكومات والجهات العامة والمؤسسات.</p>
       <div class="btns"><a class="btn btn-y" href="/global/ar/contact">احجزوا عرضاً <span class="arr" aria-hidden="true">&rarr;</span></a><a class="btn btn-o" href="/global/ar/partners">كونوا شركاءنا <span class="arr" aria-hidden="true">&rarr;</span></a></div>
       <div class="proofline"><span class="tag live pulse">قيد التشغيل على مستوى ولاية: راجستان، الهند</span><span class="tag live">منتجات قيد التشغيل منذ ديسمبر 2024</span><span class="tag">صُنع في الهند</span></div>
     </div>
+    <div class="demo gdemo" data-demo data-loop>
+  <div class="demo-top"><span class="who">Manthaan OS · داخل شبكتك</span><div class="demo-tabs" role="tablist" aria-label="أسئلة نموذجية"><button type="button" role="tab" id="gdt0" aria-controls="gds0" aria-selected="true">الحكومة</button><button type="button" role="tab" id="gdt1" aria-controls="gds1" aria-selected="false" tabindex="-1">المصنع</button><button type="button" role="tab" id="gdt2" aria-controls="gds2" aria-selected="false" tabindex="-1">العقود</button></div></div>
+  <div class="demo-body"><div class="scn on run" id="gds0" role="tabpanel" aria-labelledby="gdt0">
+  <div class="bub"><small>سؤالك</small><p class="q">أي أعمال الطرق في المنطقة 4 متأخرة أكثر من 30 يومًا؟</p><p class="tr">سؤال من مسؤول منطقة، بالإنجليزية</p></div>
+  <div class="bub"><small>Manthaan يقرأ سجلاتك</small><div class="src"><span style="--i:0">سجل الأشغال العامة</span><span style="--i:1">قائمة المقاولين</span><span style="--i:2">أوامر الاعتماد</span></div></div>
+  <div class="bub ans"><small>الإجابة، مع المصادر</small><p>4 أعمال طرق متأخرة أكثر من 30 يومًا. المقاول X لديه 2 منها. مذكرة قصيرة لاجتماع المراجعة جاهزة.<span class="cite" style="--i:0">1</span><span class="cite" style="--i:1">3</span></p></div>
+  <details class="trace"><summary>كيف تحقق Manthaan من ذلك</summary><ol>
+    <li><b>تم التحقق من الصلاحية</b><span>مسؤول المنطقة. يرى سجلات المنطقة 4 فقط.</span></li>
+    <li><b>أرقام تحسبها الشيفرة</b><code dir="ltr">works.filter(district = 4, days_late &gt; 30)<br>count = 4 · contractor_X = 2</code></li>
+    <li><b>المصادر المذكورة</b><ul><li>سجل الأعمال، 4 صفوف</li><li>قائمة المقاولين، صفّان</li><li>أوامر الاعتماد، 4 ملفات</li></ul></li></ol></details>
+  <p class="log"><span>تم التحقق من الصلاحية: مسؤول المنطقة، المنطقة 4 فقط</span><span>تمت قراءة 3 مصادر</span><b>تم التسجيل</b></p>
+</div><div class="scn" id="gds1" role="tabpanel" aria-labelledby="gdt1" aria-hidden="true">
+  <div class="bub"><small>سؤالك</small><p class="q">قارن نسبة الهالك في الخط 2 هذا الأسبوع بمتوسط 30 يومًا.</p><p class="tr">سؤال من مدير المصنع، بالإنجليزية</p></div>
+  <div class="bub"><small>Manthaan يقرأ سجلاتك</small><div class="src"><span style="--i:0">سجل الإنتاج</span><span style="--i:1">سجل رفض الجودة</span><span style="--i:2">سجل الصيانة</span></div></div>
+  <div class="bub ans"><small>الإجابة، مع المصادر</small><p>نسبة الهالك في الخط 2 هذا الأسبوع 4.6%، مقابل متوسط 30 يومًا قدره 2.8%. معظم الارتفاع في الوردية B بعد تغيير القالب يوم الثلاثاء.<span class="cite" style="--i:0">1</span><span class="cite" style="--i:1">3</span></p></div>
+  <details class="trace"><summary>كيف تحقق Manthaan من ذلك</summary><ol>
+    <li><b>تم التحقق من الصلاحية</b><span>مدير المصنع. يرى بيانات الإنتاج والجودة للمصنع 1.</span></li>
+    <li><b>أرقام تحسبها الشيفرة</b><code dir="ltr">scrap = rejected / produced<br>this week: 1,150 / 25,000 = 4.6%<br>Shift B: 740 / 10,700 = 6.9%</code></li>
+    <li><b>المصادر المذكورة</b><ul><li>سجل الإنتاج، الخط 2، 7 ورديات</li><li>سجل الرفض، 38 قيدًا</li><li>سجل الصيانة، تغيير القالب يوم الثلاثاء</li></ul></li></ol></details>
+  <p class="log"><span>تم التحقق من الصلاحية: مدير المصنع، المصنع 1</span><span>تمت قراءة 3 مصادر</span><b>تم التسجيل</b></p>
+</div><div class="scn" id="gds2" role="tabpanel" aria-labelledby="gdt2" aria-hidden="true">
+  <div class="bub"><small>سؤالك</small><p class="q">أي عقود الموردين تتجدد خلال الـ60 يومًا القادمة؟</p><p class="tr">سؤال من رئيس المشتريات، بالإنجليزية</p></div>
+  <div class="bub"><small>Manthaan يقرأ سجلاتك</small><div class="src"><span style="--i:0">مستودع العقود</span><span style="--i:1">قائمة الموردين</span><span style="--i:2">تقويم التجديدات</span></div></div>
+  <div class="bub ans"><small>الإجابة، مع المصادر</small><p>6 عقود تتجدد خلال الـ60 يومًا القادمة. 2 منها تتجدد تلقائيًا ما لم يُرسل إشعار قبل 15 يناير. خطابات الإشعار مُعدّة لمراجعتك.<span class="cite" style="--i:0">1</span><span class="cite" style="--i:1">3</span></p></div>
+  <details class="trace"><summary>كيف تحقق Manthaan من ذلك</summary><ol>
+    <li><b>تم التحقق من الصلاحية</b><span>رئيس المشتريات. يرى عقود الموردين.</span></li>
+    <li><b>أرقام تحسبها الشيفرة</b><code dir="ltr">contracts.filter(renewal_date &lt;= today + 60)<br>count = 6 · auto_renew = 2</code></li>
+    <li><b>المصادر المذكورة</b><ul><li>مستودع العقود، 6 عقود</li><li>قائمة الموردين، 6 صفوف</li><li>تقويم التجديدات، الـ60 يومًا القادمة</li></ul></li></ol></details>
+  <p class="log"><span>تم التحقق من الصلاحية: رئيس المشتريات، عقود الموردين</span><span>تمت قراءة 3 مصادر</span><b>تم التسجيل</b></p>
+</div></div>
+  <p class="note">مثال توضيحي ببيانات نموذجية. اختر علامة تبويب، ثم افتح «كيف تحقق Manthaan من ذلك».</p>
+</div>
   </div>
 </section>
 
@@ -84,9 +116,9 @@
   <div class="wrap">
     <div class="head" data-rv><span class="kicker">من أين تبدؤون</span><h2 class="t-h2">ثلاث طرق للبدء. اختاروا ما يناسبكم.</h2></div>
     <div class="g g3">
-      <div class="card" data-rv><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M9 21V10M15 21V10M19 21V10M2 10h20L12 3z"/></svg></span><h3 class="t-h4">الحكومة والقطاع العام</h3><p class="body">الخطط والميزانيات والأشغال وخدمات المواطنين على منصة سيادية واحدة، ويبقى المسؤولون أصحاب القرار في كل خطوة.</p><a class="more" href="/global/ar/industries#government">Governance OS و Manthaan ONE <span class="arr" aria-hidden="true">&rarr;</span></a></div>
-      <div class="card" data-rv><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V10l6 4V10l6 4V6h6v15z"/><path d="M7 18h2M12 18h2M17 18h2"/></svg></span><h3 class="t-h4">المؤسسات والصناعة</h3><p class="body">ذكاء اصطناعي خاص يقرأ نظام تخطيط الموارد والعقود وبيانات المصنع، ويجيب مع ذكر المصادر. Factory OS متاح للمشاريع التجريبية.</p><a class="more" href="/global/ar/industries#enterprise">Manthaan Enterprise <span class="arr" aria-hidden="true">&rarr;</span></a></div>
-      <div class="card" data-rv><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11l3-3a2 2 0 013 0l4 4"/><path d="M3 12l4 4 3 1 4-1 4-4M14 8l2-2 5 5"/></svg></span><h3 class="t-h4">مكاملو الأنظمة ومزوّدو السحابة</h3><p class="body">أضيفوا الذكاء الاصطناعي السيادي إلى المشاريع التي تنفذونها، أو قدّموا وحدات Manthaan على سحابتكم ومنصتكم.</p><a class="more" href="/global/ar/partners">كونوا شركاءنا <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+      <div class="card gx-path-card" data-rv><div class="gx-mini" aria-hidden="true"><ul class="gx-rows"><li><i class="d on"></i><span>خطة القرية</span><em class="live">قيد التشغيل</em></li><li><i class="d on"></i><span>خطة الحي</span><em class="live">قيد التشغيل</em></li><li><i class="d"></i><span>الميزانية</span><em class="build">قيد التطوير</em></li><li><i class="d"></i><span>الأعمال على الخريطة</span><em class="build">قيد التطوير</em></li></ul></div><h3 class="t-h4">الحكومة والقطاع العام</h3><p class="body">الخطط والميزانيات والأشغال وخدمات المواطنين على منصة سيادية واحدة، ويبقى المسؤولون أصحاب القرار في كل خطوة.</p><a class="more" href="/global/ar/industries#government">Governance OS و Manthaan ONE <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+      <div class="card gx-path-card" data-rv><div class="gx-mini" aria-hidden="true"><div class="gx-bars"><i style="--h:28%"></i><i style="--h:30%"></i><i style="--h:26%"></i><i style="--h:46%" class=hi></i><i style="--h:52%" class=hi></i><i style="--h:41%"></i><i style="--h:33%"></i></div><div class="gx-cap"><span>هالك الخط 2، أسبوع نموذجي</span><span class="cite">3</span></div></div><h3 class="t-h4">المؤسسات والصناعة</h3><p class="body">ذكاء اصطناعي خاص يقرأ نظام تخطيط الموارد والعقود وبيانات المصنع، ويجيب مع ذكر المصادر. Factory OS متاح للمشاريع التجريبية.</p><a class="more" href="/global/ar/industries#enterprise">Manthaan Enterprise <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+      <div class="card gx-path-card" data-rv><div class="gx-mini" aria-hidden="true"><div class="gx-chain"><span>عميلك</span><b>&rarr;</b><span class="me">أنت</span><b>&rarr;</b><span class="os">Manthaan OS</span></div></div><h3 class="t-h4">مكاملو الأنظمة ومزوّدو السحابة</h3><p class="body">أضيفوا الذكاء الاصطناعي السيادي إلى المشاريع التي تنفذونها، أو قدّموا وحدات Manthaan على سحابتكم ومنصتكم.</p><a class="more" href="/global/ar/partners">كونوا شركاءنا <span class="arr" aria-hidden="true">&rarr;</span></a></div>
     </div>
   </div>
 </section>
@@ -131,6 +163,7 @@
       </div>
     </div>
   </div>
+  <div class="wrap mt-l"><div class="capband gx-nums" data-rv><div><span class="bignum" data-count="14402" data-suffix="">14,402</span><p>غرام بانشايات تغطيها بوابة التخطيط في الولاية</p></div><div><span class="bignum" data-count="10245" data-suffix="">10,245</span><p>حيًا حضريًا تغطيها البوابة نفسها</p></div><div><span class="bignum" data-count="30" data-suffix="+">30+</span><p>منتجًا تقنيًا سلّمها مؤسسنا</p></div><div><span class="bignum" data-count="4" data-suffix="+">4+</span><p>مشاريع لحكومة راجستان في سجل مؤسسنا</p></div></div></div>
 </section>
 
 <section class="sec dark texture" id="gulf">
@@ -140,6 +173,20 @@
       <h2 class="t-h2">مصمَّم وفق <span class="hl">قواعد البيانات في الخليج.</span></h2>
       <p class="lead mt">تريد الحكومات والمؤسسات في الخليج ذكاءً اصطناعياً يُبقي البيانات الوطنية داخل البلد. صُمّم Manthaan OS لهذا الغرض تحديداً، ليُنفَّذ داخل البلد عبر مُكاملي أنظمة محليين ومزوّدي سحابة سيادية. ونعمل حالياً على بناء هذه الشراكات في المنطقة.</p>
       <div class="btns mt"><a class="btn btn-y" href="/global/ar/contact?topic=Partner%20or%20SI">تحدّثوا إلينا عن الخليج <span class="arr" aria-hidden="true">&rarr;</span></a><a class="btn btn-o" href="/global/ar/partners">كونوا شركاءنا <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+      <div class="gx-clock on-dark" data-clock data-t-shared="{n} ساعات عمل مشتركة في أيام الأسبوع" data-t-none="ساعات عمل مشتركة قليلة. يمكننا الاجتماع في بداية يومك أو نهايته." data-rv>
+  <div class="gx-ck-top"><span class="kicker">قارن ساعات العمل</span><div class="gx-ck-chips" role="group" aria-label="قارن ساعات العمل"><button type="button" class="chip" data-tz="" aria-pressed="true">توقيتك</button><button type="button" class="chip" data-tz="Asia/Dubai" aria-pressed="false">دبي</button><button type="button" class="chip" data-tz="Asia/Riyadh" aria-pressed="false">الرياض</button><button type="button" class="chip" data-tz="Europe/London" aria-pressed="false">لندن</button><button type="button" class="chip" data-tz="Europe/Berlin" aria-pressed="false">برلين</button><button type="button" class="chip" data-tz="Asia/Singapore" aria-pressed="false">سنغافورة</button><button type="button" class="chip" data-tz="Asia/Tokyo" aria-pressed="false">طوكيو</button><button type="button" class="chip" data-tz="America/New_York" aria-pressed="false">نيويورك</button></div></div>
+  <div class="gx-ck-now">
+    <div><span data-ck-lab>توقيتك</span><b data-ck="you">--:--</b></div>
+    <div><span>توقيتنا في جايبور</span><b data-ck="us">--:--</b></div>
+  </div>
+  <div class="gx-ck-bar" dir="ltr" aria-hidden="true">
+    <div class="gx-ck-row"><span>يوم عملك</span><i data-ck-bar="you"></i></div>
+    <div class="gx-ck-row us"><span>يوم عملنا في جايبور</span><i data-ck-bar="us"></i></div>
+    <div class="gx-ck-axis"><span>0:00</span><span>6:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div>
+  </div>
+  <p class="gx-ck-sum" data-ck="sum" aria-live="polite">فريقنا في الهند متقدم بساعة ونصف إلى ساعتين ونصف على توقيت الخليج.</p>
+  <p class="note">على أساس ساعات عمل من 9 صباحًا إلى 6 مساءً لدى الطرفين، معروضة بالمنطقة الزمنية التي تختارها.</p>
+</div>
     </div>
     <ul class="ticks" data-rv>
       <li><div><b>استضافة داخل البلد</b><span>يعمل في مقركم أو على سحابة سيادية أو حكومية داخل بلدكم، فتبقى البيانات والنماذج والسجلات هناك.</span></div></li>
@@ -166,7 +213,7 @@
     <div class="head" data-rv><span class="kicker">حاسبة مجانية للعائد على الاستثمار</span><h2 class="t-h2">ما قيمة ساعات العمل اليدوي <span class="hl">في فريقكم؟</span></h2><p class="lead">حرّكوا المؤشرات بما يناسب فريقكم. تتحدث القيمة فوراً. دون تسجيل.</p></div>
     <div class="calc" data-roi data-rv data-cur="USD" data-t-months="أشهر" data-t-first="من الشهر الأول" data-t-higher="التكلفة التشغيلية أعلى" data-t-err="يرجى إدخال بريد إلكتروني صحيح لنتمكن من الرد.">
       <form class="calc-in" onsubmit="return false" aria-label="مدخلات حاسبة العائد على الاستثمار">
-        <div class="presets"><span>جرّبوا مثالاً</span><button type="button" class="chip" data-preset="15,2,30,60">مكتب حكومي</button><button type="button" class="chip" data-preset="25,1.5,35,60">مصنع إنتاج</button><button type="button" class="chip" data-preset="12,2,45,65">شركة خدمات، 50 موظفاً</button></div>
+        <div class="curpick"><label for="roi-cur">العملة</label><select class="select" id="roi-cur" data-cur-sel><option value="USD">USD</option></select><span class="note">القيم الابتدائية أمثلة بالعملة التي تختارها. لا نحوّل بين العملات.</span></div><div class="presets"><span>جرّبوا مثالاً</span><button type="button" class="chip" data-preset="15,2,30,60">مكتب حكومي</button><button type="button" class="chip" data-preset="25,1.5,35,60">مصنع إنتاج</button><button type="button" class="chip" data-preset="12,2,45,65">شركة خدمات، 50 موظفاً</button></div>
         <div class="sl">
   <div class="sl-top"><label for="roi-emp">عدد الأشخاص الذين يؤدون العمل اليدوي</label><span class="sl-v"><input class="sl-num" type="number" inputmode="decimal" data-k="emp" min="1" step="1" value="10" aria-label="عدد الأشخاص الذين يؤدون العمل اليدوي، الرقم الدقيق"><span class="u">أشخاص</span></span></div>
   <input class="sl-r" id="roi-emp" type="range" data-k="emp" min="1" max="200" step="1" value="10">
@@ -174,7 +221,7 @@
   <div class="sl-top"><label for="roi-hrs">عدد الساعات اليومية لكل شخص</label><span class="sl-v"><input class="sl-num" type="number" inputmode="decimal" data-k="hrs" min="0.5" step="0.5" value="2" aria-label="عدد الساعات اليومية لكل شخص، الرقم الدقيق"><span class="u">ساعات</span></span></div>
   <input class="sl-r" id="roi-hrs" type="range" data-k="hrs" min="0.5" max="8" step="0.5" value="2">
 </div><div class="sl">
-  <div class="sl-top"><label for="roi-rate">تكلفة ساعة واحدة من وقتهم</label><span class="sl-v"><span class="u">$</span><input class="sl-num" type="number" inputmode="decimal" data-k="rate" min="5" step="1" value="30" aria-label="تكلفة ساعة واحدة من وقتهم، الرقم الدقيق"></span></div>
+  <div class="sl-top"><label for="roi-rate">تكلفة ساعة واحدة من وقتهم</label><span class="sl-v"><span class="u" data-cur-sym>$</span><input class="sl-num" type="number" inputmode="decimal" data-k="rate" min="5" step="1" value="30" aria-label="تكلفة ساعة واحدة من وقتهم، الرقم الدقيق"></span></div>
   <input class="sl-r" id="roi-rate" type="range" data-k="rate" min="5" max="200" step="1" value="30">
 </div><div class="sl">
   <div class="sl-top"><label for="roi-cut">حصة ذلك الوقت التي يمكن للذكاء الاصطناعي توفيرها</label><span class="sl-v"><input class="sl-num" type="number" inputmode="decimal" data-k="cut" min="10" step="5" value="70" aria-label="حصة ذلك الوقت التي يمكن للذكاء الاصطناعي توفيرها، الرقم الدقيق"><span class="u">%</span></span></div>
@@ -187,8 +234,8 @@
         </div></div>
         <details class="costs"><summary>أضيفوا تكاليفكم لمعرفة مدة استرداد التكلفة <span class="opt">(اختياري)</span></summary>
           <div class="cost-row">
-            <label>الإعداد لمرة واحدة<span class="cin"><span class="u">$</span><input type="number" inputmode="numeric" data-k="setup" min="0" step="100" placeholder="0"></span></label>
-            <label>التكلفة التشغيلية شهرياً<span class="cin"><span class="u">$</span><input type="number" inputmode="numeric" data-k="month" min="0" step="50" placeholder="0"></span></label>
+            <label>الإعداد لمرة واحدة<span class="cin"><span class="u" data-cur-sym>$</span><input type="number" inputmode="numeric" data-k="setup" min="0" step="100" placeholder="0"></span></label>
+            <label>التكلفة التشغيلية شهرياً<span class="cin"><span class="u" data-cur-sym>$</span><input type="number" inputmode="numeric" data-k="month" min="0" step="50" placeholder="0"></span></label>
           </div>
         </details>
       </form>
@@ -315,7 +362,7 @@
     </div>
   </div>
 </footer>
-<script src="/assets/site.js?v=6859cb80" defer></script>
+<script src="/assets/site.js?v=3aefd55f" defer></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

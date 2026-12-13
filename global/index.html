@@ -42,7 +42,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=75184bd8">
+<link rel="stylesheet" href="/assets/site.css?v=a5e9c86e">
 
 <script>document.documentElement.className+=" js"</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.aasvaalabs.com/global", "name": "Aasvaa Global", "inLanguage": "en", "about": {"@id": "https://www.aasvaalabs.com/#org"}}</script>
@@ -67,15 +67,47 @@
 </header>
 <main id="main">
 
-<section class="ph dark texture">
-  <div class="wrap">
-    <div class="ph-text" data-rv>
+<section class="hx dark texture">
+  <div class="wrap hx-grid">
+    <div data-rv>
       <span class="kicker dot">Aasvaa Global · Manthaan OS</span>
-      <h1 class="t-hero">Sovereign AI that stays inside your borders, <span class="hl">on your data.</span></h1>
+      <h1>Sovereign AI that stays inside your borders, <span class="hl">on your data.</span></h1>
       <p class="lead">Manthaan OS connects the systems you already run, answers with sources, and turns records into plans, decisions and finished work. It runs on your own servers or on a sovereign cloud in your country. For governments, public bodies and enterprises.</p>
       <div class="btns"><a class="btn btn-y" href="/global/contact">Book a demo <span class="arr" aria-hidden="true">&rarr;</span></a><a class="btn btn-o" href="/global/partners">Partner with us <span class="arr" aria-hidden="true">&rarr;</span></a></div>
       <div class="proofline"><span class="tag live pulse">Live at state scale: Rajasthan, India</span><span class="tag live">Products live since December 2024</span><span class="tag">Built in India</span></div>
     </div>
+    <div class="demo gdemo" data-demo data-loop>
+  <div class="demo-top"><span class="who">Manthaan OS · inside your network</span><div class="demo-tabs" role="tablist" aria-label="Example questions"><button type="button" role="tab" id="gdt0" aria-controls="gds0" aria-selected="true">Government</button><button type="button" role="tab" id="gdt1" aria-controls="gds1" aria-selected="false" tabindex="-1">Factory</button><button type="button" role="tab" id="gdt2" aria-controls="gds2" aria-selected="false" tabindex="-1">Contracts</button></div></div>
+  <div class="demo-body"><div class="scn on run" id="gds0" role="tabpanel" aria-labelledby="gdt0">
+  <div class="bub"><small>You ask</small><p class="q">Which road works in District 4 are more than 30 days late?</p><p class="tr">Asked by a district officer, in English</p></div>
+  <div class="bub"><small>Manthaan reads your records</small><div class="src"><span style="--i:0">Public works register</span><span style="--i:1">Contractor list</span><span style="--i:2">Approval orders</span></div></div>
+  <div class="bub ans"><small>Answer, with sources</small><p>4 road works are more than 30 days late. Contractor X holds 2 of them. A short brief for the review meeting is ready.<span class="cite" style="--i:0">1</span><span class="cite" style="--i:1">3</span></p></div>
+  <details class="trace"><summary>How Manthaan checked this</summary><ol>
+    <li><b>Access checked</b><span>District officer. Can see District 4 records only.</span></li>
+    <li><b>Numbers computed by code</b><code dir="ltr">works.filter(district = 4, days_late &gt; 30)<br>count = 4 · contractor_X = 2</code></li>
+    <li><b>Sources cited</b><ul><li>Works register, 4 rows</li><li>Contractor list, 2 rows</li><li>Approval orders, 4 files</li></ul></li></ol></details>
+  <p class="log"><span>Access checked: district officer, District 4 only</span><span>3 sources read</span><b>Logged</b></p>
+</div><div class="scn" id="gds1" role="tabpanel" aria-labelledby="gdt1" aria-hidden="true">
+  <div class="bub"><small>You ask</small><p class="q">Compare Line 2 scrap rate this week with the 30-day average.</p><p class="tr">Asked by the plant head, in English</p></div>
+  <div class="bub"><small>Manthaan reads your records</small><div class="src"><span style="--i:0">Production log</span><span style="--i:1">Quality rejection register</span><span style="--i:2">Maintenance log</span></div></div>
+  <div class="bub ans"><small>Answer, with sources</small><p>Line 2 scrap is 4.6% this week, against a 30-day average of 2.8%. Most of the rise is on Shift B, after Tuesday's die change.<span class="cite" style="--i:0">1</span><span class="cite" style="--i:1">3</span></p></div>
+  <details class="trace"><summary>How Manthaan checked this</summary><ol>
+    <li><b>Access checked</b><span>Plant head. Can see Plant 1 production and quality data.</span></li>
+    <li><b>Numbers computed by code</b><code dir="ltr">scrap = rejected / produced<br>this week: 1,150 / 25,000 = 4.6%<br>Shift B: 740 / 10,700 = 6.9%</code></li>
+    <li><b>Sources cited</b><ul><li>Production log, Line 2, 7 shifts</li><li>Rejection register, 38 entries</li><li>Maintenance log, die change entry on Tuesday</li></ul></li></ol></details>
+  <p class="log"><span>Access checked: plant head, Plant 1</span><span>3 sources read</span><b>Logged</b></p>
+</div><div class="scn" id="gds2" role="tabpanel" aria-labelledby="gdt2" aria-hidden="true">
+  <div class="bub"><small>You ask</small><p class="q">Which supplier contracts renew in the next 60 days?</p><p class="tr">Asked by the head of procurement, in English</p></div>
+  <div class="bub"><small>Manthaan reads your records</small><div class="src"><span style="--i:0">Contract repository</span><span style="--i:1">Supplier list</span><span style="--i:2">Renewal calendar</span></div></div>
+  <div class="bub ans"><small>Answer, with sources</small><p>6 contracts renew in the next 60 days. 2 renew automatically unless notice is sent by 15 January. Notice letters are drafted for your review.<span class="cite" style="--i:0">1</span><span class="cite" style="--i:1">3</span></p></div>
+  <details class="trace"><summary>How Manthaan checked this</summary><ol>
+    <li><b>Access checked</b><span>Head of procurement. Can see supplier contracts.</span></li>
+    <li><b>Numbers computed by code</b><code dir="ltr">contracts.filter(renewal_date &lt;= today + 60)<br>count = 6 · auto_renew = 2</code></li>
+    <li><b>Sources cited</b><ul><li>Contract repository, 6 contracts</li><li>Supplier list, 6 rows</li><li>Renewal calendar, next 60 days</li></ul></li></ol></details>
+  <p class="log"><span>Access checked: head of procurement, supplier contracts</span><span>3 sources read</span><b>Logged</b></p>
+</div></div>
+  <p class="note">Illustrative example with sample data. Pick a tab, then open "How Manthaan checked this".</p>
+</div>
   </div>
 </section>
 
@@ -83,9 +115,9 @@
   <div class="wrap">
     <div class="head" data-rv><span class="kicker">Where to start</span><h2 class="t-h2">Three ways in. Pick yours.</h2></div>
     <div class="g g3">
-      <div class="card" data-rv><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M9 21V10M15 21V10M19 21V10M2 10h20L12 3z"/></svg></span><h3 class="t-h4">Government and public sector</h3><p class="body">Plans, budgets, works and citizen services on one sovereign platform, with officials in charge of every decision.</p><a class="more" href="/global/industries#government">Governance OS and Manthaan ONE <span class="arr" aria-hidden="true">&rarr;</span></a></div>
-      <div class="card" data-rv><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V10l6 4V10l6 4V6h6v15z"/><path d="M7 18h2M12 18h2M17 18h2"/></svg></span><h3 class="t-h4">Enterprise and industry</h3><p class="body">Private AI that reads your ERP, contracts and plant data and answers with sources. Factory OS is available for pilot.</p><a class="more" href="/global/industries#enterprise">Manthaan Enterprise <span class="arr" aria-hidden="true">&rarr;</span></a></div>
-      <div class="card" data-rv><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11l3-3a2 2 0 013 0l4 4"/><path d="M3 12l4 4 3 1 4-1 4-4M14 8l2-2 5 5"/></svg></span><h3 class="t-h4">System integrators and clouds</h3><p class="body">Add sovereign AI to the projects you deliver, or offer Manthaan modules on your cloud and marketplace.</p><a class="more" href="/global/partners">Partner with us <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+      <div class="card gx-path-card" data-rv><div class="gx-mini" aria-hidden="true"><ul class="gx-rows"><li><i class="d on"></i><span>Village plan</span><em class="live">Live</em></li><li><i class="d on"></i><span>Ward plan</span><em class="live">Live</em></li><li><i class="d"></i><span>Budget</span><em class="build">In development</em></li><li><i class="d"></i><span>Works on the map</span><em class="build">In development</em></li></ul></div><h3 class="t-h4">Government and public sector</h3><p class="body">Plans, budgets, works and citizen services on one sovereign platform, with officials in charge of every decision.</p><a class="more" href="/global/industries#government">Governance OS and Manthaan ONE <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+      <div class="card gx-path-card" data-rv><div class="gx-mini" aria-hidden="true"><div class="gx-bars"><i style="--h:28%"></i><i style="--h:30%"></i><i style="--h:26%"></i><i style="--h:46%" class=hi></i><i style="--h:52%" class=hi></i><i style="--h:41%"></i><i style="--h:33%"></i></div><div class="gx-cap"><span>Line 2 scrap, sample week</span><span class="cite">3</span></div></div><h3 class="t-h4">Enterprise and industry</h3><p class="body">Private AI that reads your ERP, contracts and plant data and answers with sources. Factory OS is available for pilot.</p><a class="more" href="/global/industries#enterprise">Manthaan Enterprise <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+      <div class="card gx-path-card" data-rv><div class="gx-mini" aria-hidden="true"><div class="gx-chain"><span>Your client</span><b>&rarr;</b><span class="me">You</span><b>&rarr;</b><span class="os">Manthaan OS</span></div></div><h3 class="t-h4">System integrators and clouds</h3><p class="body">Add sovereign AI to the projects you deliver, or offer Manthaan modules on your cloud and marketplace.</p><a class="more" href="/global/partners">Partner with us <span class="arr" aria-hidden="true">&rarr;</span></a></div>
     </div>
   </div>
 </section>
@@ -130,6 +162,7 @@
       </div>
     </div>
   </div>
+  <div class="wrap mt-l"><div class="capband gx-nums" data-rv><div><span class="bignum" data-count="14402" data-suffix="">14,402</span><p>Gram Panchayats covered by the state planning portal</p></div><div><span class="bignum" data-count="10245" data-suffix="">10,245</span><p>urban wards covered by the same portal</p></div><div><span class="bignum" data-count="30" data-suffix="+">30+</span><p>IT products delivered by our founder</p></div><div><span class="bignum" data-count="4" data-suffix="+">4+</span><p>Rajasthan Government projects in our founder's record</p></div></div></div>
 </section>
 
 <section class="sec dark texture" id="gulf">
@@ -139,6 +172,20 @@
       <h2 class="t-h2">Built for the Gulf's <span class="hl">data rules.</span></h2>
       <p class="lead mt">Governments and enterprises across the Gulf want AI that keeps national data at home. Manthaan OS is designed for exactly that, for in-country delivery through local system integrators and sovereign cloud partners. We are building those partnerships across the region now.</p>
       <div class="btns mt"><a class="btn btn-y" href="/global/contact?topic=Partner%20or%20SI">Talk to us about the Gulf <span class="arr" aria-hidden="true">&rarr;</span></a><a class="btn btn-o" href="/global/partners">Partner with us <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+      <div class="gx-clock on-dark" data-clock data-t-shared="{n} hours of shared working time on weekdays" data-t-none="Little shared working time. We can meet early or late in your day." data-rv>
+  <div class="gx-ck-top"><span class="kicker">Compare working hours</span><div class="gx-ck-chips" role="group" aria-label="Compare working hours"><button type="button" class="chip" data-tz="" aria-pressed="true">Your time</button><button type="button" class="chip" data-tz="Asia/Dubai" aria-pressed="false">Dubai</button><button type="button" class="chip" data-tz="Asia/Riyadh" aria-pressed="false">Riyadh</button><button type="button" class="chip" data-tz="Europe/London" aria-pressed="false">London</button><button type="button" class="chip" data-tz="Europe/Berlin" aria-pressed="false">Berlin</button><button type="button" class="chip" data-tz="Asia/Singapore" aria-pressed="false">Singapore</button><button type="button" class="chip" data-tz="Asia/Tokyo" aria-pressed="false">Tokyo</button><button type="button" class="chip" data-tz="America/New_York" aria-pressed="false">New York</button></div></div>
+  <div class="gx-ck-now">
+    <div><span data-ck-lab>Your time</span><b data-ck="you">--:--</b></div>
+    <div><span>Our time in Jaipur</span><b data-ck="us">--:--</b></div>
+  </div>
+  <div class="gx-ck-bar" dir="ltr" aria-hidden="true">
+    <div class="gx-ck-row"><span>Your working day</span><i data-ck-bar="you"></i></div>
+    <div class="gx-ck-row us"><span>Our working day in Jaipur</span><i data-ck-bar="us"></i></div>
+    <div class="gx-ck-axis"><span>0:00</span><span>6:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div>
+  </div>
+  <p class="gx-ck-sum" data-ck="sum" aria-live="polite">Our team in India is 1.5 to 2.5 hours ahead of Gulf time.</p>
+  <p class="note">Based on working hours of 9 am to 6 pm on both sides, shown in the time zone you pick.</p>
+</div>
     </div>
     <ul class="ticks" data-rv>
       <li><div><b>In-country hosting</b><span>Runs on your premises or on a sovereign or government cloud inside your country, so data, models and logs stay there.</span></div></li>
@@ -165,7 +212,7 @@
     <div class="head" data-rv><span class="kicker">Free ROI calculator</span><h2 class="t-h2">What are the manual hours in your team <span class="hl">worth?</span></h2><p class="lead">Move the sliders to match your team. The value updates as you go. No sign-up needed.</p></div>
     <div class="calc" data-roi data-rv data-cur="USD" data-t-months="months" data-t-first="From month one" data-t-higher="Running cost is higher" data-t-err="Please add a valid email so we can reply.">
       <form class="calc-in" onsubmit="return false" aria-label="ROI calculator inputs">
-        <div class="presets"><span>Try an example</span><button type="button" class="chip" data-preset="15,2,30,60">Government office</button><button type="button" class="chip" data-preset="25,1.5,35,60">Manufacturing plant</button><button type="button" class="chip" data-preset="12,2,45,65">Services firm, 50 staff</button></div>
+        <div class="curpick"><label for="roi-cur">Currency</label><select class="select" id="roi-cur" data-cur-sel><option value="USD">USD</option></select><span class="note">Starting values are examples in the currency you pick. We do not convert between currencies.</span></div><div class="presets"><span>Try an example</span><button type="button" class="chip" data-preset="15,2,30,60">Government office</button><button type="button" class="chip" data-preset="25,1.5,35,60">Manufacturing plant</button><button type="button" class="chip" data-preset="12,2,45,65">Services firm, 50 staff</button></div>
         <div class="sl">
   <div class="sl-top"><label for="roi-emp">People doing the manual work</label><span class="sl-v"><input class="sl-num" type="number" inputmode="decimal" data-k="emp" min="1" step="1" value="10" aria-label="People doing the manual work, exact number"><span class="u">people</span></span></div>
   <input class="sl-r" id="roi-emp" type="range" data-k="emp" min="1" max="200" step="1" value="10">
@@ -173,7 +220,7 @@
   <div class="sl-top"><label for="roi-hrs">Hours each spends on it a day</label><span class="sl-v"><input class="sl-num" type="number" inputmode="decimal" data-k="hrs" min="0.5" step="0.5" value="2" aria-label="Hours each spends on it a day, exact number"><span class="u">hours</span></span></div>
   <input class="sl-r" id="roi-hrs" type="range" data-k="hrs" min="0.5" max="8" step="0.5" value="2">
 </div><div class="sl">
-  <div class="sl-top"><label for="roi-rate">Cost of one hour of their time</label><span class="sl-v"><span class="u">$</span><input class="sl-num" type="number" inputmode="decimal" data-k="rate" min="5" step="1" value="30" aria-label="Cost of one hour of their time, exact number"></span></div>
+  <div class="sl-top"><label for="roi-rate">Cost of one hour of their time</label><span class="sl-v"><span class="u" data-cur-sym>$</span><input class="sl-num" type="number" inputmode="decimal" data-k="rate" min="5" step="1" value="30" aria-label="Cost of one hour of their time, exact number"></span></div>
   <input class="sl-r" id="roi-rate" type="range" data-k="rate" min="5" max="200" step="1" value="30">
 </div><div class="sl">
   <div class="sl-top"><label for="roi-cut">Share of that time AI can take off</label><span class="sl-v"><input class="sl-num" type="number" inputmode="decimal" data-k="cut" min="10" step="5" value="70" aria-label="Share of that time AI can take off, exact number"><span class="u">%</span></span></div>
@@ -186,8 +233,8 @@
         </div></div>
         <details class="costs"><summary>Add your costs to see payback <span class="opt">(optional)</span></summary>
           <div class="cost-row">
-            <label>One-time set-up<span class="cin"><span class="u">$</span><input type="number" inputmode="numeric" data-k="setup" min="0" step="100" placeholder="0"></span></label>
-            <label>Running cost a month<span class="cin"><span class="u">$</span><input type="number" inputmode="numeric" data-k="month" min="0" step="50" placeholder="0"></span></label>
+            <label>One-time set-up<span class="cin"><span class="u" data-cur-sym>$</span><input type="number" inputmode="numeric" data-k="setup" min="0" step="100" placeholder="0"></span></label>
+            <label>Running cost a month<span class="cin"><span class="u" data-cur-sym>$</span><input type="number" inputmode="numeric" data-k="month" min="0" step="50" placeholder="0"></span></label>
           </div>
         </details>
       </form>
@@ -314,7 +361,7 @@
     </div>
   </div>
 </footer>
-<script src="/assets/site.js?v=6859cb80" defer></script>
+<script src="/assets/site.js?v=3aefd55f" defer></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

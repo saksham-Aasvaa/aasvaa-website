@@ -43,7 +43,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=75184bd8">
+<link rel="stylesheet" href="/assets/site.css?v=a5e9c86e">
 
 <script>document.documentElement.className+=" js"</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.aasvaalabs.com/global", "name": "Aasvaa Global", "inLanguage": "en", "about": {"@id": "https://www.aasvaalabs.com/#org"}}</script>
@@ -68,15 +68,47 @@
 </header>
 <main id="main">
 
-<section class="ph dark texture">
-  <div class="wrap">
-    <div class="ph-text" data-rv>
+<section class="hx dark texture">
+  <div class="wrap hx-grid">
+    <div data-rv>
       <span class="kicker dot">Aasvaa Global · Manthaan OS</span>
-      <h1 class="t-hero">AI อธิปไตยที่อยู่ภายในพรมแดนของคุณ <span class="hl">บนข้อมูลของคุณ</span></h1>
+      <h1>AI อธิปไตยที่อยู่ภายในพรมแดนของคุณ <span class="hl">บนข้อมูลของคุณ</span></h1>
       <p class="lead">Manthaan OS เชื่อมต่อระบบที่คุณใช้อยู่แล้ว ตอบพร้อมแหล่งที่มา และเปลี่ยนข้อมูลให้เป็นแผน การตัดสินใจ และงานที่เสร็จสมบูรณ์ ทำงานบนเซิร์ฟเวอร์ของคุณหรือคลาวด์อธิปไตยในประเทศของคุณ สำหรับภาครัฐ หน่วยงานสาธารณะ และองค์กร</p>
       <div class="btns"><a class="btn btn-y" href="/global/th/contact">นัดเดโม <span class="arr" aria-hidden="true">&rarr;</span></a><a class="btn btn-o" href="/global/th/partners">ร่วมเป็นพันธมิตร <span class="arr" aria-hidden="true">&rarr;</span></a></div>
       <div class="proofline"><span class="tag live pulse">ใช้งานจริงในระดับรัฐ: ราชสถาน อินเดีย</span><span class="tag live">ผลิตภัณฑ์ใช้งานจริงตั้งแต่ธันวาคม 2024</span><span class="tag">สร้างในอินเดีย</span></div>
     </div>
+    <div class="demo gdemo" data-demo data-loop>
+  <div class="demo-top"><span class="who">Manthaan OS · ภายในเครือข่ายของคุณ</span><div class="demo-tabs" role="tablist" aria-label="ตัวอย่างคำถาม"><button type="button" role="tab" id="gdt0" aria-controls="gds0" aria-selected="true">ภาครัฐ</button><button type="button" role="tab" id="gdt1" aria-controls="gds1" aria-selected="false" tabindex="-1">โรงงาน</button><button type="button" role="tab" id="gdt2" aria-controls="gds2" aria-selected="false" tabindex="-1">สัญญา</button></div></div>
+  <div class="demo-body"><div class="scn on run" id="gds0" role="tabpanel" aria-labelledby="gdt0">
+  <div class="bub"><small>คุณถาม</small><p class="q">งานถนนใดในอำเภอ 4 ที่ล่าช้าเกิน 30 วัน</p><p class="tr">คำถามจากเจ้าหน้าที่อำเภอ เป็นภาษาอังกฤษ</p></div>
+  <div class="bub"><small>Manthaan อ่านเอกสารของคุณ</small><div class="src"><span style="--i:0">ทะเบียนงานสาธารณะ</span><span style="--i:1">รายชื่อผู้รับเหมา</span><span style="--i:2">คำสั่งอนุมัติ</span></div></div>
+  <div class="bub ans"><small>คำตอบ พร้อมแหล่งที่มา</small><p>งานถนน 4 รายการล่าช้าเกิน 30 วัน ผู้รับเหมา X ถือ 2 รายการ บันทึกสั้นสำหรับการประชุมทบทวนพร้อมแล้ว<span class="cite" style="--i:0">1</span><span class="cite" style="--i:1">3</span></p></div>
+  <details class="trace"><summary>Manthaan ตรวจสอบอย่างไร</summary><ol>
+    <li><b>ตรวจสิทธิ์แล้ว</b><span>เจ้าหน้าที่อำเภอ เห็นเฉพาะเอกสารของอำเภอ 4</span></li>
+    <li><b>ตัวเลขที่คำนวณโดยโค้ด</b><code dir="ltr">works.filter(district = 4, days_late &gt; 30)<br>count = 4 · contractor_X = 2</code></li>
+    <li><b>แหล่งที่อ้างอิง</b><ul><li>ทะเบียนงาน 4 แถว</li><li>รายชื่อผู้รับเหมา 2 แถว</li><li>คำสั่งอนุมัติ 4 ไฟล์</li></ul></li></ol></details>
+  <p class="log"><span>ตรวจสิทธิ์แล้ว: เจ้าหน้าที่อำเภอ เฉพาะอำเภอ 4</span><span>อ่านแล้ว 3 แหล่ง</span><b>บันทึกแล้ว</b></p>
+</div><div class="scn" id="gds1" role="tabpanel" aria-labelledby="gdt1" aria-hidden="true">
+  <div class="bub"><small>คุณถาม</small><p class="q">เปรียบเทียบอัตราของเสียของไลน์ 2 สัปดาห์นี้กับค่าเฉลี่ย 30 วัน</p><p class="tr">คำถามจากผู้จัดการโรงงาน เป็นภาษาอังกฤษ</p></div>
+  <div class="bub"><small>Manthaan อ่านเอกสารของคุณ</small><div class="src"><span style="--i:0">บันทึกการผลิต</span><span style="--i:1">ทะเบียนของเสียด้านคุณภาพ</span><span style="--i:2">บันทึกการซ่อมบำรุง</span></div></div>
+  <div class="bub ans"><small>คำตอบ พร้อมแหล่งที่มา</small><p>ของเสียไลน์ 2 สัปดาห์นี้อยู่ที่ 4.6% เทียบกับค่าเฉลี่ย 30 วันที่ 2.8% ส่วนใหญ่ที่เพิ่มขึ้นอยู่ในกะ B หลังเปลี่ยนแม่พิมพ์วันอังคาร<span class="cite" style="--i:0">1</span><span class="cite" style="--i:1">3</span></p></div>
+  <details class="trace"><summary>Manthaan ตรวจสอบอย่างไร</summary><ol>
+    <li><b>ตรวจสิทธิ์แล้ว</b><span>ผู้จัดการโรงงาน เห็นข้อมูลการผลิตและคุณภาพของโรงงาน 1</span></li>
+    <li><b>ตัวเลขที่คำนวณโดยโค้ด</b><code dir="ltr">scrap = rejected / produced<br>this week: 1,150 / 25,000 = 4.6%<br>Shift B: 740 / 10,700 = 6.9%</code></li>
+    <li><b>แหล่งที่อ้างอิง</b><ul><li>บันทึกการผลิต ไลน์ 2 7 กะ</li><li>ทะเบียนของเสีย 38 รายการ</li><li>บันทึกการซ่อมบำรุง รายการเปลี่ยนแม่พิมพ์วันอังคาร</li></ul></li></ol></details>
+  <p class="log"><span>ตรวจสิทธิ์แล้ว: ผู้จัดการโรงงาน โรงงาน 1</span><span>อ่านแล้ว 3 แหล่ง</span><b>บันทึกแล้ว</b></p>
+</div><div class="scn" id="gds2" role="tabpanel" aria-labelledby="gdt2" aria-hidden="true">
+  <div class="bub"><small>คุณถาม</small><p class="q">สัญญาซัพพลายเออร์ใดจะต่ออายุใน 60 วันข้างหน้า</p><p class="tr">คำถามจากหัวหน้าฝ่ายจัดซื้อ เป็นภาษาอังกฤษ</p></div>
+  <div class="bub"><small>Manthaan อ่านเอกสารของคุณ</small><div class="src"><span style="--i:0">คลังสัญญา</span><span style="--i:1">รายชื่อซัพพลายเออร์</span><span style="--i:2">ปฏิทินต่ออายุ</span></div></div>
+  <div class="bub ans"><small>คำตอบ พร้อมแหล่งที่มา</small><p>สัญญา 6 ฉบับจะต่ออายุใน 60 วันข้างหน้า 2 ฉบับจะต่ออายุอัตโนมัติหากไม่ส่งหนังสือแจ้งภายใน 15 มกราคม ร่างหนังสือแจ้งพร้อมให้คุณตรวจแล้ว<span class="cite" style="--i:0">1</span><span class="cite" style="--i:1">3</span></p></div>
+  <details class="trace"><summary>Manthaan ตรวจสอบอย่างไร</summary><ol>
+    <li><b>ตรวจสิทธิ์แล้ว</b><span>หัวหน้าฝ่ายจัดซื้อ เห็นสัญญากับซัพพลายเออร์</span></li>
+    <li><b>ตัวเลขที่คำนวณโดยโค้ด</b><code dir="ltr">contracts.filter(renewal_date &lt;= today + 60)<br>count = 6 · auto_renew = 2</code></li>
+    <li><b>แหล่งที่อ้างอิง</b><ul><li>คลังสัญญา 6 ฉบับ</li><li>รายชื่อซัพพลายเออร์ 6 แถว</li><li>ปฏิทินต่ออายุ 60 วันข้างหน้า</li></ul></li></ol></details>
+  <p class="log"><span>ตรวจสิทธิ์แล้ว: หัวหน้าฝ่ายจัดซื้อ สัญญากับซัพพลายเออร์</span><span>อ่านแล้ว 3 แหล่ง</span><b>บันทึกแล้ว</b></p>
+</div></div>
+  <p class="note">ตัวอย่างด้วยข้อมูลจำลอง เลือกแท็บ แล้วเปิด "Manthaan ตรวจสอบอย่างไร"</p>
+</div>
   </div>
 </section>
 
@@ -84,9 +116,9 @@
   <div class="wrap">
     <div class="head" data-rv><span class="kicker">จุดเริ่มต้น</span><h2 class="t-h2">สามทางเริ่มต้น เลือกทางของคุณ</h2></div>
     <div class="g g3">
-      <div class="card" data-rv><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M9 21V10M15 21V10M19 21V10M2 10h20L12 3z"/></svg></span><h3 class="t-h4">ภาครัฐและภาคสาธารณะ</h3><p class="body">แผน งบประมาณ งานโครงการ และบริการประชาชน บนแพลตฟอร์มอธิปไตยเดียว โดยเจ้าหน้าที่เป็นผู้ตัดสินใจทุกเรื่อง</p><a class="more" href="/global/th/industries#government">Governance OS และ Manthaan ONE <span class="arr" aria-hidden="true">&rarr;</span></a></div>
-      <div class="card" data-rv><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V10l6 4V10l6 4V6h6v15z"/><path d="M7 18h2M12 18h2M17 18h2"/></svg></span><h3 class="t-h4">องค์กรและอุตสาหกรรม</h3><p class="body">AI ส่วนตัวที่อ่าน ERP สัญญา และข้อมูลโรงงานของคุณ และตอบพร้อมแหล่งที่มา Factory OS พร้อมสำหรับโครงการนำร่อง</p><a class="more" href="/global/th/industries#enterprise">Manthaan Enterprise <span class="arr" aria-hidden="true">&rarr;</span></a></div>
-      <div class="card" data-rv><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11l3-3a2 2 0 013 0l4 4"/><path d="M3 12l4 4 3 1 4-1 4-4M14 8l2-2 5 5"/></svg></span><h3 class="t-h4">ผู้รวมระบบและคลาวด์</h3><p class="body">เพิ่ม AI อธิปไตยให้กับโครงการที่คุณส่งมอบ หรือนำเสนอโมดูล Manthaan บนคลาวด์และมาร์เก็ตเพลสของคุณ</p><a class="more" href="/global/th/partners">ร่วมเป็นพันธมิตร <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+      <div class="card gx-path-card" data-rv><div class="gx-mini" aria-hidden="true"><ul class="gx-rows"><li><i class="d on"></i><span>แผนหมู่บ้าน</span><em class="live">ใช้งานจริง</em></li><li><i class="d on"></i><span>แผนชุมชนเมือง</span><em class="live">ใช้งานจริง</em></li><li><i class="d"></i><span>งบประมาณ</span><em class="build">กำลังพัฒนา</em></li><li><i class="d"></i><span>งานบนแผนที่</span><em class="build">กำลังพัฒนา</em></li></ul></div><h3 class="t-h4">ภาครัฐและภาคสาธารณะ</h3><p class="body">แผน งบประมาณ งานโครงการ และบริการประชาชน บนแพลตฟอร์มอธิปไตยเดียว โดยเจ้าหน้าที่เป็นผู้ตัดสินใจทุกเรื่อง</p><a class="more" href="/global/th/industries#government">Governance OS และ Manthaan ONE <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+      <div class="card gx-path-card" data-rv><div class="gx-mini" aria-hidden="true"><div class="gx-bars"><i style="--h:28%"></i><i style="--h:30%"></i><i style="--h:26%"></i><i style="--h:46%" class=hi></i><i style="--h:52%" class=hi></i><i style="--h:41%"></i><i style="--h:33%"></i></div><div class="gx-cap"><span>ของเสียไลน์ 2 สัปดาห์ตัวอย่าง</span><span class="cite">3</span></div></div><h3 class="t-h4">องค์กรและอุตสาหกรรม</h3><p class="body">AI ส่วนตัวที่อ่าน ERP สัญญา และข้อมูลโรงงานของคุณ และตอบพร้อมแหล่งที่มา Factory OS พร้อมสำหรับโครงการนำร่อง</p><a class="more" href="/global/th/industries#enterprise">Manthaan Enterprise <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+      <div class="card gx-path-card" data-rv><div class="gx-mini" aria-hidden="true"><div class="gx-chain"><span>ลูกค้าของคุณ</span><b>&rarr;</b><span class="me">คุณ</span><b>&rarr;</b><span class="os">Manthaan OS</span></div></div><h3 class="t-h4">ผู้รวมระบบและคลาวด์</h3><p class="body">เพิ่ม AI อธิปไตยให้กับโครงการที่คุณส่งมอบ หรือนำเสนอโมดูล Manthaan บนคลาวด์และมาร์เก็ตเพลสของคุณ</p><a class="more" href="/global/th/partners">ร่วมเป็นพันธมิตร <span class="arr" aria-hidden="true">&rarr;</span></a></div>
     </div>
   </div>
 </section>
@@ -131,6 +163,7 @@
       </div>
     </div>
   </div>
+  <div class="wrap mt-l"><div class="capband gx-nums" data-rv><div><span class="bignum" data-count="14402" data-suffix="">14,402</span><p>กรัมปัญจายัตที่พอร์ทัลวางแผนของรัฐครอบคลุม</p></div><div><span class="bignum" data-count="10245" data-suffix="">10,245</span><p>เขตเมืองที่พอร์ทัลเดียวกันครอบคลุม</p></div><div><span class="bignum" data-count="30" data-suffix="+">30+</span><p>ผลิตภัณฑ์ไอทีที่ผู้ก่อตั้งของเราส่งมอบ</p></div><div><span class="bignum" data-count="4" data-suffix="+">4+</span><p>โครงการของรัฐบาลราชสถานในประวัติงานของผู้ก่อตั้งเรา</p></div></div></div>
 </section>
 
 <section class="sec dark texture" id="gulf">
@@ -140,6 +173,20 @@
       <h2 class="t-h2">ออกแบบตามกฎด้านข้อมูล <span class="hl">ของภูมิภาคอ่าว</span></h2>
       <p class="lead mt">ภาครัฐและองค์กรทั่วภูมิภาคอ่าวต้องการ AI ที่เก็บข้อมูลของชาติไว้ในประเทศ Manthaan OS ออกแบบมาเพื่อสิ่งนี้โดยเฉพาะ เพื่อส่งมอบภายในประเทศผ่านผู้รวมระบบท้องถิ่นและผู้ให้บริการคลาวด์อธิปไตย ขณะนี้เรากำลังสร้างความร่วมมือเหล่านี้ในภูมิภาค</p>
       <div class="btns mt"><a class="btn btn-y" href="/global/th/contact?topic=Partner%20or%20SI">คุยกับเราเรื่องภูมิภาคอ่าว <span class="arr" aria-hidden="true">&rarr;</span></a><a class="btn btn-o" href="/global/th/partners">ร่วมเป็นพันธมิตร <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+      <div class="gx-clock on-dark" data-clock data-t-shared="เวลาทำงานร่วมกัน {n} ชั่วโมงในวันธรรมดา" data-t-none="เวลาทำงานตรงกันน้อย เราคุยได้ช่วงเช้าหรือช่วงเย็นของวันคุณ" data-rv>
+  <div class="gx-ck-top"><span class="kicker">เปรียบเทียบเวลาทำงาน</span><div class="gx-ck-chips" role="group" aria-label="เปรียบเทียบเวลาทำงาน"><button type="button" class="chip" data-tz="" aria-pressed="true">เวลาของคุณ</button><button type="button" class="chip" data-tz="Asia/Dubai" aria-pressed="false">ดูไบ</button><button type="button" class="chip" data-tz="Asia/Riyadh" aria-pressed="false">ริยาด</button><button type="button" class="chip" data-tz="Europe/London" aria-pressed="false">ลอนดอน</button><button type="button" class="chip" data-tz="Europe/Berlin" aria-pressed="false">เบอร์ลิน</button><button type="button" class="chip" data-tz="Asia/Singapore" aria-pressed="false">สิงคโปร์</button><button type="button" class="chip" data-tz="Asia/Tokyo" aria-pressed="false">โตเกียว</button><button type="button" class="chip" data-tz="America/New_York" aria-pressed="false">นิวยอร์ก</button></div></div>
+  <div class="gx-ck-now">
+    <div><span data-ck-lab>เวลาของคุณ</span><b data-ck="you">--:--</b></div>
+    <div><span>เวลาของเราที่ชัยปุระ</span><b data-ck="us">--:--</b></div>
+  </div>
+  <div class="gx-ck-bar" dir="ltr" aria-hidden="true">
+    <div class="gx-ck-row"><span>วันทำงานของคุณ</span><i data-ck-bar="you"></i></div>
+    <div class="gx-ck-row us"><span>วันทำงานของเราที่ชัยปุระ</span><i data-ck-bar="us"></i></div>
+    <div class="gx-ck-axis"><span>0:00</span><span>6:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div>
+  </div>
+  <p class="gx-ck-sum" data-ck="sum" aria-live="polite">ทีมของเราในอินเดียเร็วกว่าเวลาอ่าวเปอร์เซีย 1.5 ถึง 2.5 ชั่วโมง</p>
+  <p class="note">อิงเวลาทำงาน 9:00 ถึง 18:00 ของทั้งสองฝ่าย แสดงตามเขตเวลาที่คุณเลือก</p>
+</div>
     </div>
     <ul class="ticks" data-rv>
       <li><div><b>โฮสต์ภายในประเทศ</b><span>ทำงานในสถานที่ของคุณ หรือบนคลาวด์อธิปไตยหรือคลาวด์ภาครัฐภายในประเทศของคุณ ข้อมูล โมเดล และบันทึกจึงอยู่ที่นั่น</span></div></li>
@@ -166,7 +213,7 @@
     <div class="head" data-rv><span class="kicker">เครื่องคำนวณ ROI ฟรี</span><h2 class="t-h2">ชั่วโมงงานด้วยมือในทีมของคุณ <span class="hl">มีมูลค่าเท่าไร</span></h2><p class="lead">เลื่อนแถบให้ตรงกับทีมของคุณ ค่าจะอัปเดตทันที ไม่ต้องสมัครสมาชิก</p></div>
     <div class="calc" data-roi data-rv data-cur="USD" data-t-months="เดือน" data-t-first="ตั้งแต่เดือนแรก" data-t-higher="ค่าใช้จ่ายดำเนินงานสูงกว่า" data-t-err="โปรดระบุอีเมลที่ถูกต้องเพื่อให้เราตอบกลับได้">
       <form class="calc-in" onsubmit="return false" aria-label="ข้อมูลสำหรับเครื่องคำนวณ ROI">
-        <div class="presets"><span>ลองดูตัวอย่าง</span><button type="button" class="chip" data-preset="15,2,30,60">หน่วยงานรัฐ</button><button type="button" class="chip" data-preset="25,1.5,35,60">โรงงานผลิต</button><button type="button" class="chip" data-preset="12,2,45,65">บริษัทบริการ พนักงาน 50 คน</button></div>
+        <div class="curpick"><label for="roi-cur">สกุลเงิน</label><select class="select" id="roi-cur" data-cur-sel><option value="USD">USD</option></select><span class="note">ค่าเริ่มต้นเป็นตัวอย่างในสกุลเงินที่คุณเลือก เราไม่แปลงค่าระหว่างสกุลเงิน</span></div><div class="presets"><span>ลองดูตัวอย่าง</span><button type="button" class="chip" data-preset="15,2,30,60">หน่วยงานรัฐ</button><button type="button" class="chip" data-preset="25,1.5,35,60">โรงงานผลิต</button><button type="button" class="chip" data-preset="12,2,45,65">บริษัทบริการ พนักงาน 50 คน</button></div>
         <div class="sl">
   <div class="sl-top"><label for="roi-emp">จำนวนคนที่ทำงานด้วยมือ</label><span class="sl-v"><input class="sl-num" type="number" inputmode="decimal" data-k="emp" min="1" step="1" value="10" aria-label="จำนวนคนที่ทำงานด้วยมือ ตัวเลขที่แน่นอน"><span class="u">คน</span></span></div>
   <input class="sl-r" id="roi-emp" type="range" data-k="emp" min="1" max="200" step="1" value="10">
@@ -174,7 +221,7 @@
   <div class="sl-top"><label for="roi-hrs">จำนวนชั่วโมงที่แต่ละคนใช้ต่อวัน</label><span class="sl-v"><input class="sl-num" type="number" inputmode="decimal" data-k="hrs" min="0.5" step="0.5" value="2" aria-label="จำนวนชั่วโมงที่แต่ละคนใช้ต่อวัน ตัวเลขที่แน่นอน"><span class="u">ชั่วโมง</span></span></div>
   <input class="sl-r" id="roi-hrs" type="range" data-k="hrs" min="0.5" max="8" step="0.5" value="2">
 </div><div class="sl">
-  <div class="sl-top"><label for="roi-rate">ค่าใช้จ่ายต่อชั่วโมงของพวกเขา</label><span class="sl-v"><span class="u">$</span><input class="sl-num" type="number" inputmode="decimal" data-k="rate" min="5" step="1" value="30" aria-label="ค่าใช้จ่ายต่อชั่วโมงของพวกเขา ตัวเลขที่แน่นอน"></span></div>
+  <div class="sl-top"><label for="roi-rate">ค่าใช้จ่ายต่อชั่วโมงของพวกเขา</label><span class="sl-v"><span class="u" data-cur-sym>$</span><input class="sl-num" type="number" inputmode="decimal" data-k="rate" min="5" step="1" value="30" aria-label="ค่าใช้จ่ายต่อชั่วโมงของพวกเขา ตัวเลขที่แน่นอน"></span></div>
   <input class="sl-r" id="roi-rate" type="range" data-k="rate" min="5" max="200" step="1" value="30">
 </div><div class="sl">
   <div class="sl-top"><label for="roi-cut">สัดส่วนเวลาที่ AI รับไปได้</label><span class="sl-v"><input class="sl-num" type="number" inputmode="decimal" data-k="cut" min="10" step="5" value="70" aria-label="สัดส่วนเวลาที่ AI รับไปได้ ตัวเลขที่แน่นอน"><span class="u">%</span></span></div>
@@ -187,8 +234,8 @@
         </div></div>
         <details class="costs"><summary>ใส่ต้นทุนของคุณเพื่อดูระยะเวลาคืนทุน <span class="opt">(ไม่บังคับ)</span></summary>
           <div class="cost-row">
-            <label>ค่าติดตั้งครั้งเดียว<span class="cin"><span class="u">$</span><input type="number" inputmode="numeric" data-k="setup" min="0" step="100" placeholder="0"></span></label>
-            <label>ค่าใช้จ่ายดำเนินงานต่อเดือน<span class="cin"><span class="u">$</span><input type="number" inputmode="numeric" data-k="month" min="0" step="50" placeholder="0"></span></label>
+            <label>ค่าติดตั้งครั้งเดียว<span class="cin"><span class="u" data-cur-sym>$</span><input type="number" inputmode="numeric" data-k="setup" min="0" step="100" placeholder="0"></span></label>
+            <label>ค่าใช้จ่ายดำเนินงานต่อเดือน<span class="cin"><span class="u" data-cur-sym>$</span><input type="number" inputmode="numeric" data-k="month" min="0" step="50" placeholder="0"></span></label>
           </div>
         </details>
       </form>
@@ -315,7 +362,7 @@
     </div>
   </div>
 </footer>
-<script src="/assets/site.js?v=6859cb80" defer></script>
+<script src="/assets/site.js?v=3aefd55f" defer></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

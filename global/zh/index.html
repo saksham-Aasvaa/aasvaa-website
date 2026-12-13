@@ -43,7 +43,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=75184bd8">
+<link rel="stylesheet" href="/assets/site.css?v=a5e9c86e">
 
 <script>document.documentElement.className+=" js"</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.aasvaalabs.com/global", "name": "Aasvaa Global", "inLanguage": "en", "about": {"@id": "https://www.aasvaalabs.com/#org"}}</script>
@@ -68,15 +68,47 @@
 </header>
 <main id="main">
 
-<section class="ph dark texture">
-  <div class="wrap">
-    <div class="ph-text" data-rv>
+<section class="hx dark texture">
+  <div class="wrap hx-grid">
+    <div data-rv>
       <span class="kicker dot">Aasvaa Global · Manthaan OS</span>
-      <h1 class="t-hero">留在您国境之内的主权 AI， <span class="hl">基于您的数据。</span></h1>
+      <h1>留在您国境之内的主权 AI， <span class="hl">基于您的数据。</span></h1>
       <p class="lead">Manthaan OS 连接您已在使用的系统，给出有出处的答案，并把记录转化为计划、决策和完成的工作。它运行在您自己的服务器上，或您所在国家的主权云上。面向政府、公共机构和企业。</p>
       <div class="btns"><a class="btn btn-y" href="/global/zh/contact">预约演示 <span class="arr" aria-hidden="true">&rarr;</span></a><a class="btn btn-o" href="/global/zh/partners">成为合作伙伴 <span class="arr" aria-hidden="true">&rarr;</span></a></div>
       <div class="proofline"><span class="tag live pulse">已以邦级规模上线：印度拉贾斯坦邦</span><span class="tag live">产品自 2024 年 12 月起投入运行</span><span class="tag">印度研发</span></div>
     </div>
+    <div class="demo gdemo" data-demo data-loop>
+  <div class="demo-top"><span class="who">Manthaan OS · 在您的网络之内</span><div class="demo-tabs" role="tablist" aria-label="示例问题"><button type="button" role="tab" id="gdt0" aria-controls="gds0" aria-selected="true">政府</button><button type="button" role="tab" id="gdt1" aria-controls="gds1" aria-selected="false" tabindex="-1">工厂</button><button type="button" role="tab" id="gdt2" aria-controls="gds2" aria-selected="false" tabindex="-1">合同</button></div></div>
+  <div class="demo-body"><div class="scn on run" id="gds0" role="tabpanel" aria-labelledby="gdt0">
+  <div class="bub"><small>您提问</small><p class="q">第 4 区哪些道路工程延误超过 30 天？</p><p class="tr">区级官员提问，英文</p></div>
+  <div class="bub"><small>Manthaan 读取您的档案</small><div class="src"><span style="--i:0">公共工程登记册</span><span style="--i:1">承包商名单</span><span style="--i:2">审批令</span></div></div>
+  <div class="bub ans"><small>回答，附来源</small><p>4 项道路工程延误超过 30 天，其中 2 项由承包商 X 负责。评审会议的简报已备好。<span class="cite" style="--i:0">1</span><span class="cite" style="--i:1">3</span></p></div>
+  <details class="trace"><summary>Manthaan 如何核查</summary><ol>
+    <li><b>权限已核验</b><span>区级官员。只能查看第 4 区的档案。</span></li>
+    <li><b>由代码计算的数字</b><code dir="ltr">works.filter(district = 4, days_late &gt; 30)<br>count = 4 · contractor_X = 2</code></li>
+    <li><b>引用的来源</b><ul><li>工程登记册，4 行</li><li>承包商名单，2 行</li><li>审批令，4 个文件</li></ul></li></ol></details>
+  <p class="log"><span>权限已核验：区级官员，仅限第 4 区</span><span>已读取 3 个来源</span><b>已记录</b></p>
+</div><div class="scn" id="gds1" role="tabpanel" aria-labelledby="gdt1" aria-hidden="true">
+  <div class="bub"><small>您提问</small><p class="q">将 2 号线本周的废品率与 30 天平均值比较。</p><p class="tr">厂长提问，英文</p></div>
+  <div class="bub"><small>Manthaan 读取您的档案</small><div class="src"><span style="--i:0">生产日志</span><span style="--i:1">质量拒收登记册</span><span style="--i:2">维护日志</span></div></div>
+  <div class="bub ans"><small>回答，附来源</small><p>2 号线本周废品率为 4.6%，30 天平均为 2.8%。增幅主要来自 B 班，发生在周二换模之后。<span class="cite" style="--i:0">1</span><span class="cite" style="--i:1">3</span></p></div>
+  <details class="trace"><summary>Manthaan 如何核查</summary><ol>
+    <li><b>权限已核验</b><span>厂长。可查看 1 号工厂的生产和质量数据。</span></li>
+    <li><b>由代码计算的数字</b><code dir="ltr">scrap = rejected / produced<br>this week: 1,150 / 25,000 = 4.6%<br>Shift B: 740 / 10,700 = 6.9%</code></li>
+    <li><b>引用的来源</b><ul><li>生产日志，2 号线，7 个班次</li><li>拒收登记册，38 条记录</li><li>维护日志，周二换模记录</li></ul></li></ol></details>
+  <p class="log"><span>权限已核验：厂长，1 号工厂</span><span>已读取 3 个来源</span><b>已记录</b></p>
+</div><div class="scn" id="gds2" role="tabpanel" aria-labelledby="gdt2" aria-hidden="true">
+  <div class="bub"><small>您提问</small><p class="q">哪些供应商合同将在未来 60 天内续约？</p><p class="tr">采购负责人提问，英文</p></div>
+  <div class="bub"><small>Manthaan 读取您的档案</small><div class="src"><span style="--i:0">合同库</span><span style="--i:1">供应商名单</span><span style="--i:2">续约日历</span></div></div>
+  <div class="bub ans"><small>回答，附来源</small><p>6 份合同将在未来 60 天内续约。其中 2 份如未在 1 月 15 日前发出通知将自动续约。通知函已起草，供您审阅。<span class="cite" style="--i:0">1</span><span class="cite" style="--i:1">3</span></p></div>
+  <details class="trace"><summary>Manthaan 如何核查</summary><ol>
+    <li><b>权限已核验</b><span>采购负责人。可查看供应商合同。</span></li>
+    <li><b>由代码计算的数字</b><code dir="ltr">contracts.filter(renewal_date &lt;= today + 60)<br>count = 6 · auto_renew = 2</code></li>
+    <li><b>引用的来源</b><ul><li>合同库，6 份合同</li><li>供应商名单，6 行</li><li>续约日历，未来 60 天</li></ul></li></ol></details>
+  <p class="log"><span>权限已核验：采购负责人，供应商合同</span><span>已读取 3 个来源</span><b>已记录</b></p>
+</div></div>
+  <p class="note">使用示例数据的示意。选择一个标签，然后打开“Manthaan 如何核查”。</p>
+</div>
   </div>
 </section>
 
@@ -84,9 +116,9 @@
   <div class="wrap">
     <div class="head" data-rv><span class="kicker">从哪里开始</span><h2 class="t-h2">三种开始方式，选择适合您的。</h2></div>
     <div class="g g3">
-      <div class="card" data-rv><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M9 21V10M15 21V10M19 21V10M2 10h20L12 3z"/></svg></span><h3 class="t-h4">政府与公共部门</h3><p class="body">计划、预算、工程和公共服务集中在一个主权平台上，每项决策都由政府人员把关。</p><a class="more" href="/global/zh/industries#government">Governance OS 与 Manthaan ONE <span class="arr" aria-hidden="true">&rarr;</span></a></div>
-      <div class="card" data-rv><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V10l6 4V10l6 4V6h6v15z"/><path d="M7 18h2M12 18h2M17 18h2"/></svg></span><h3 class="t-h4">企业与工业</h3><p class="body">读取您的 ERP、合同和工厂数据并给出有出处答案的私有 AI。Factory OS 可开展试点。</p><a class="more" href="/global/zh/industries#enterprise">Manthaan Enterprise <span class="arr" aria-hidden="true">&rarr;</span></a></div>
-      <div class="card" data-rv><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11l3-3a2 2 0 013 0l4 4"/><path d="M3 12l4 4 3 1 4-1 4-4M14 8l2-2 5 5"/></svg></span><h3 class="t-h4">系统集成商与云服务商</h3><p class="body">在您交付的项目中加入主权 AI，或在您的云平台和应用市场上提供 Manthaan 模块。</p><a class="more" href="/global/zh/partners">成为合作伙伴 <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+      <div class="card gx-path-card" data-rv><div class="gx-mini" aria-hidden="true"><ul class="gx-rows"><li><i class="d on"></i><span>村庄规划</span><em class="live">已上线</em></li><li><i class="d on"></i><span>城区规划</span><em class="live">已上线</em></li><li><i class="d"></i><span>预算</span><em class="build">开发中</em></li><li><i class="d"></i><span>地图上的工程</span><em class="build">开发中</em></li></ul></div><h3 class="t-h4">政府与公共部门</h3><p class="body">计划、预算、工程和公共服务集中在一个主权平台上，每项决策都由政府人员把关。</p><a class="more" href="/global/zh/industries#government">Governance OS 与 Manthaan ONE <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+      <div class="card gx-path-card" data-rv><div class="gx-mini" aria-hidden="true"><div class="gx-bars"><i style="--h:28%"></i><i style="--h:30%"></i><i style="--h:26%"></i><i style="--h:46%" class=hi></i><i style="--h:52%" class=hi></i><i style="--h:41%"></i><i style="--h:33%"></i></div><div class="gx-cap"><span>2 号线废品，示例周</span><span class="cite">3</span></div></div><h3 class="t-h4">企业与工业</h3><p class="body">读取您的 ERP、合同和工厂数据并给出有出处答案的私有 AI。Factory OS 可开展试点。</p><a class="more" href="/global/zh/industries#enterprise">Manthaan Enterprise <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+      <div class="card gx-path-card" data-rv><div class="gx-mini" aria-hidden="true"><div class="gx-chain"><span>您的客户</span><b>&rarr;</b><span class="me">您</span><b>&rarr;</b><span class="os">Manthaan OS</span></div></div><h3 class="t-h4">系统集成商与云服务商</h3><p class="body">在您交付的项目中加入主权 AI，或在您的云平台和应用市场上提供 Manthaan 模块。</p><a class="more" href="/global/zh/partners">成为合作伙伴 <span class="arr" aria-hidden="true">&rarr;</span></a></div>
     </div>
   </div>
 </section>
@@ -131,6 +163,7 @@
       </div>
     </div>
   </div>
+  <div class="wrap mt-l"><div class="capband gx-nums" data-rv><div><span class="bignum" data-count="14402" data-suffix="">14,402</span><p>个村务委员会（Gram Panchayat）由邦规划门户覆盖</p></div><div><span class="bignum" data-count="10245" data-suffix="">10,245</span><p>个城市选区由同一门户覆盖</p></div><div><span class="bignum" data-count="30" data-suffix="+">30+</span><p>个 IT 产品由我们的创始人交付</p></div><div><span class="bignum" data-count="4" data-suffix="+">4+</span><p>个拉贾斯坦邦政府项目在我们创始人的履历中</p></div></div></div>
 </section>
 
 <section class="sec dark texture" id="gulf">
@@ -140,6 +173,20 @@
       <h2 class="t-h2">专为海湾地区的 <span class="hl">数据规则而打造。</span></h2>
       <p class="lead mt">海湾地区的政府和企业希望 AI 能把国家数据留在本国。Manthaan OS 正是为此设计的，可通过当地系统集成商和主权云服务商在本国交付。我们正在该地区建立这些合作伙伴关系。</p>
       <div class="btns mt"><a class="btn btn-y" href="/global/zh/contact?topic=Partner%20or%20SI">聊聊海湾地区 <span class="arr" aria-hidden="true">&rarr;</span></a><a class="btn btn-o" href="/global/zh/partners">成为合作伙伴 <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+      <div class="gx-clock on-dark" data-clock data-t-shared="工作日共有 {n} 小时共同工作时间" data-t-none="共同工作时间很少。我们可以在您一天的早些或晚些时候沟通。" data-rv>
+  <div class="gx-ck-top"><span class="kicker">比较工作时间</span><div class="gx-ck-chips" role="group" aria-label="比较工作时间"><button type="button" class="chip" data-tz="" aria-pressed="true">您的时间</button><button type="button" class="chip" data-tz="Asia/Dubai" aria-pressed="false">迪拜</button><button type="button" class="chip" data-tz="Asia/Riyadh" aria-pressed="false">利雅得</button><button type="button" class="chip" data-tz="Europe/London" aria-pressed="false">伦敦</button><button type="button" class="chip" data-tz="Europe/Berlin" aria-pressed="false">柏林</button><button type="button" class="chip" data-tz="Asia/Singapore" aria-pressed="false">新加坡</button><button type="button" class="chip" data-tz="Asia/Tokyo" aria-pressed="false">东京</button><button type="button" class="chip" data-tz="America/New_York" aria-pressed="false">纽约</button></div></div>
+  <div class="gx-ck-now">
+    <div><span data-ck-lab>您的时间</span><b data-ck="you">--:--</b></div>
+    <div><span>我们在斋浦尔的时间</span><b data-ck="us">--:--</b></div>
+  </div>
+  <div class="gx-ck-bar" dir="ltr" aria-hidden="true">
+    <div class="gx-ck-row"><span>您的工作日</span><i data-ck-bar="you"></i></div>
+    <div class="gx-ck-row us"><span>我们在斋浦尔的工作日</span><i data-ck-bar="us"></i></div>
+    <div class="gx-ck-axis"><span>0:00</span><span>6:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div>
+  </div>
+  <p class="gx-ck-sum" data-ck="sum" aria-live="polite">我们在印度的团队比海湾时间早 1.5 至 2.5 小时。</p>
+  <p class="note">按双方上午 9 点至下午 6 点的工作时间计算，以您所选时区显示。</p>
+</div>
     </div>
     <ul class="ticks" data-rv>
       <li><div><b>本国托管</b><span>运行在您的本地环境，或您所在国家的主权云或政务云上，因此数据、模型和日志都留在那里。</span></div></li>
@@ -166,7 +213,7 @@
     <div class="head" data-rv><span class="kicker">免费 ROI 计算器</span><h2 class="t-h2">您团队的人工工时 <span class="hl">价值多少？</span></h2><p class="lead">拖动滑块以匹配您的团队，数值会随时更新。无需注册。</p></div>
     <div class="calc" data-roi data-rv data-cur="USD" data-t-months="个月" data-t-first="第一个月起" data-t-higher="运行成本更高" data-t-err="请填写有效的邮箱，以便我们回复。">
       <form class="calc-in" onsubmit="return false" aria-label="ROI 计算器输入项">
-        <div class="presets"><span>试试示例</span><button type="button" class="chip" data-preset="15,2,30,60">政府办公室</button><button type="button" class="chip" data-preset="25,1.5,35,60">制造工厂</button><button type="button" class="chip" data-preset="12,2,45,65">服务公司，50 名员工</button></div>
+        <div class="curpick"><label for="roi-cur">货币</label><select class="select" id="roi-cur" data-cur-sel><option value="USD">USD</option></select><span class="note">初始值是您所选货币的示例。我们不进行货币换算。</span></div><div class="presets"><span>试试示例</span><button type="button" class="chip" data-preset="15,2,30,60">政府办公室</button><button type="button" class="chip" data-preset="25,1.5,35,60">制造工厂</button><button type="button" class="chip" data-preset="12,2,45,65">服务公司，50 名员工</button></div>
         <div class="sl">
   <div class="sl-top"><label for="roi-emp">从事手工工作的人数</label><span class="sl-v"><input class="sl-num" type="number" inputmode="decimal" data-k="emp" min="1" step="1" value="10" aria-label="从事手工工作的人数，精确数值"><span class="u">人</span></span></div>
   <input class="sl-r" id="roi-emp" type="range" data-k="emp" min="1" max="200" step="1" value="10">
@@ -174,7 +221,7 @@
   <div class="sl-top"><label for="roi-hrs">每人每天花在这上面的小时数</label><span class="sl-v"><input class="sl-num" type="number" inputmode="decimal" data-k="hrs" min="0.5" step="0.5" value="2" aria-label="每人每天花在这上面的小时数，精确数值"><span class="u">小时</span></span></div>
   <input class="sl-r" id="roi-hrs" type="range" data-k="hrs" min="0.5" max="8" step="0.5" value="2">
 </div><div class="sl">
-  <div class="sl-top"><label for="roi-rate">他们每小时的成本</label><span class="sl-v"><span class="u">$</span><input class="sl-num" type="number" inputmode="decimal" data-k="rate" min="5" step="1" value="30" aria-label="他们每小时的成本，精确数值"></span></div>
+  <div class="sl-top"><label for="roi-rate">他们每小时的成本</label><span class="sl-v"><span class="u" data-cur-sym>$</span><input class="sl-num" type="number" inputmode="decimal" data-k="rate" min="5" step="1" value="30" aria-label="他们每小时的成本，精确数值"></span></div>
   <input class="sl-r" id="roi-rate" type="range" data-k="rate" min="5" max="200" step="1" value="30">
 </div><div class="sl">
   <div class="sl-top"><label for="roi-cut">AI 可以分担的时间比例</label><span class="sl-v"><input class="sl-num" type="number" inputmode="decimal" data-k="cut" min="10" step="5" value="70" aria-label="AI 可以分担的时间比例，精确数值"><span class="u">%</span></span></div>
@@ -187,8 +234,8 @@
         </div></div>
         <details class="costs"><summary>填入成本，查看回本时间 <span class="opt">（选填）</span></summary>
           <div class="cost-row">
-            <label>一次性部署<span class="cin"><span class="u">$</span><input type="number" inputmode="numeric" data-k="setup" min="0" step="100" placeholder="0"></span></label>
-            <label>每月运行成本<span class="cin"><span class="u">$</span><input type="number" inputmode="numeric" data-k="month" min="0" step="50" placeholder="0"></span></label>
+            <label>一次性部署<span class="cin"><span class="u" data-cur-sym>$</span><input type="number" inputmode="numeric" data-k="setup" min="0" step="100" placeholder="0"></span></label>
+            <label>每月运行成本<span class="cin"><span class="u" data-cur-sym>$</span><input type="number" inputmode="numeric" data-k="month" min="0" step="50" placeholder="0"></span></label>
           </div>
         </details>
       </form>
@@ -315,7 +362,7 @@
     </div>
   </div>
 </footer>
-<script src="/assets/site.js?v=6859cb80" defer></script>
+<script src="/assets/site.js?v=3aefd55f" defer></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
