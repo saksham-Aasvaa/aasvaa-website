@@ -42,7 +42,7 @@
     d.querySelectorAll('[data-count]').forEach(function(el){co.observe(el);});
   }
 
-  // hero demo: three example questions, rotates gently, stops on any interaction
+  // hero demo: three example questions with a trace, rotates gently, stops on any interaction
   var demo=d.querySelector('[data-demo]');
   if(demo){
     var sc=demo.querySelectorAll('.scn'),tb=demo.querySelectorAll('[role=tab]'),cur=0,held=0,hov=0,plays=1;
@@ -55,6 +55,7 @@
       b.addEventListener('click',function(){held=1;show(i);});
       b.addEventListener('keydown',function(e){var k=e.key,n=null;if(k==='ArrowRight')n=(cur+1)%tb.length;if(k==='ArrowLeft')n=(cur-1+tb.length)%tb.length;if(n!==null){e.preventDefault();held=1;show(n,true);}});
     });
+    demo.querySelectorAll('details').forEach(function(x){x.addEventListener('toggle',function(){if(x.open)held=1;});});
     demo.addEventListener('mouseenter',function(){hov=1;});demo.addEventListener('mouseleave',function(){hov=0;});
     demo.addEventListener('focusin',function(){hov=1;});demo.addEventListener('focusout',function(){hov=0;});
     if(!reduce){var t=setInterval(function(){if(held||hov||d.hidden||demo.classList.contains('paused'))return;if(++plays>6){clearInterval(t);return;}show((cur+1)%sc.length);},9000);}

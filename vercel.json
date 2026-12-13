@@ -103,6 +103,16 @@
       "source": "/aari-readiness",
       "destination": "/aari",
       "permanent": true
+    },
+    {
+      "source": "/case-studies/riti-rajasthan",
+      "destination": "/viksit-rajasthan",
+      "permanent": false
+    },
+    {
+      "source": "/case-studies",
+      "destination": "/viksit-rajasthan",
+      "permanent": false
     }
   ]
 }

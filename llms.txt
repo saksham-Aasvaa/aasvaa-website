@@ -14,7 +14,7 @@ Key facts:
 - [Manthaan OS](https://www.aasvaalabs.com/platform): the sovereign AI platform under every product; on-premise or cloud; SAP, Tally and files; Hindi and English.
 - [Governance OS](https://www.aasvaalabs.com/government): AI for government departments: plan, decide, budget, execute and allocate. Planning is live in Rajasthan; later stages are being built.
 - [Manthaan Enterprise and Factory OS](https://www.aasvaalabs.com/enterprise): private AI for business and manufacturing on SAP, Tally and plant data. Available for pilot.
-- [Manthaan Lite](https://www.aasvaalabs.com/manthaan-lite): a light AI desk for growing businesses that reads Tally, Excel and Google Sheets read-only.
+- [Manthaan Lite](https://www.aasvaalabs.com/manthaan-lite): a light AI desk for growing businesses that reads Tally, Excel and Google Sheets read-only. Starts from ₹14,999.
 - [AARI free AI readiness check](https://www.aasvaalabs.com/aari): free AI score in 8 areas with a 90-day plan. [Take the check](https://www.aasvaalabs.com/aari-readiness-check).
 
 ## Proof and company
@@ -32,6 +32,7 @@ Key facts:
 
 ## Optional
 
+- [Security and data protection](https://www.aasvaalabs.com/security)
 - [Privacy notice](https://www.aasvaalabs.com/privacy)
 - [Sitemap](https://www.aasvaalabs.com/sitemap.xml)
 - [Blog RSS feed](https://www.aasvaalabs.com/blog/feed.xml)
