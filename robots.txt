@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /aari-demo
+Disallow: /manthaan-desk-demo
 
 Sitemap: https://www.aasvaalabs.com/sitemap.xml

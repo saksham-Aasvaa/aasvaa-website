@@ -107,7 +107,7 @@
     });
   });
 
-  // Manthaan Lite sample desk: side menu switches the view. Without this file the first view shows.
+  // Manthaan Desk sample desk: side menu switches the view. Without this file the first view shows.
   d.querySelectorAll('[data-desk]').forEach(function(dk){
     var bs=[].slice.call(dk.querySelectorAll('.side button')),vs=[].slice.call(dk.querySelectorAll('.dv'));
     bs.forEach(function(b){b.addEventListener('click',function(){
@@ -200,7 +200,7 @@
     var INTENT={
       'Government':['Request a workshop','A workshop for your department.','Tell us the department and the work you want to improve. We will run a use-case workshop on your own records.','Governance OS'],
       'Enterprise':['Book a technical demo','See Manthaan on your own systems.','Tell us which systems you run and what you want to solve. We will show it working on data like yours, with your IT team in the room.','Manthaan Enterprise and Factory OS'],
-      'Growing business (AARI)':['Start with your free AI score','Find your first AI workflow.','Take the free AI score, or tell us what you want to solve and we will suggest the first workflow for Manthaan Lite.','Manthaan Lite'],
+      'Growing business (AI Fit Check)':['Start with the free AI Fit Check','Find your first AI workflow.','Take the free AI Fit Check, or tell us what you want to solve and we will suggest the first workflow for Manthaan Desk.','Manthaan Desk'],
       'Partner or SI':['Discuss partnership','Build, sell or deploy Manthaan with us.','Tell us about your clients and the projects you run. We will come back with where Manthaan fits first.','A partnership'],
       'Other':['Book a demo','See Manthaan on your own use case.','Tell us what you want to solve. We will set up a demo around it, or a workshop for government departments.','Not sure yet']
     };
@@ -267,7 +267,7 @@
   else if(cur==='en'&&LANGS.indexOf(lang)>-1)want=lang;
   if(!want||want===cur)return;
   var link=menu.querySelector('a[data-site-pref="'+want+'"]'); if(!link)return;
-  var T={india:['In India? Our India site has prices in rupees, Manthaan Desk and the free AI score.','Go to the India site'],
+  var T={india:['In India? Our India site has prices in rupees, Manthaan Desk and the free AI Fit Check.','Go to the India site'],
     en:['Visiting from outside India? See Aasvaa Global.','Open the global site'],
     de:['Diese Seite gibt es auch auf Deutsch.','Auf Deutsch lesen'],
     it:['Questa pagina è disponibile anche in italiano.','Leggi in italiano'],

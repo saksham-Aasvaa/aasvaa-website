@@ -7,15 +7,15 @@ Key facts:
 - Contact: saksham@aasvaalabs.com, +91 80588 88814 (call or WhatsApp).
 - Platform: Manthaan OS, a sovereign, private AI platform. Data, models and logs can stay inside the customer's boundary. Access follows role and jurisdiction. Answers cite their sources and totals are computed by code.
 - Live reference: Manthaan runs the Viksit Rajasthan @ 2047 planning portal for the Government of Rajasthan (RITI), with plans for 14,402 Gram Panchayats and 10,245 urban wards.
-- Free tool: AARI, a free AI readiness check that scores an organisation in 8 areas in about 5 minutes and gives use cases and a 90-day plan.
+- Free tool: the AI Fit Check, a free AI readiness check that scores an organisation in 8 areas in about 5 minutes and gives an AI Readiness Index report with use cases and a 90-day plan.
 
 ## Products
 
 - [Manthaan OS](https://www.aasvaalabs.com/platform): the sovereign AI platform under every product; on-premise or cloud; SAP, Tally and files; Hindi and English.
 - [Governance OS](https://www.aasvaalabs.com/government): AI for government departments: plan, decide, budget, execute and allocate. Planning is live in Rajasthan; later stages are being built.
 - [Manthaan Enterprise and Factory OS](https://www.aasvaalabs.com/enterprise): private AI for business and manufacturing on SAP, Tally and plant data. Available for pilot.
-- [Manthaan Lite](https://www.aasvaalabs.com/manthaan-lite): a light AI desk for growing businesses that reads Tally, Excel and Google Sheets read-only. Starts from ₹14,999.
-- [AARI free AI readiness check](https://www.aasvaalabs.com/aari): free AI score in 8 areas with a 90-day plan. [Take the check](https://www.aasvaalabs.com/aari-readiness-check).
+- [Manthaan Desk](https://www.aasvaalabs.com/manthaan-desk): a light AI desk for growing businesses that reads Tally, Excel and Google Sheets read-only. Starts from ₹14,999.
+- [AI Fit Check, free AI readiness check](https://www.aasvaalabs.com/ai-fit-check): a free test in 8 areas that gives an AI Readiness Index report and a 90-day plan. [Take the check](https://www.aasvaalabs.com/ai-fit-check-start).
 
 ## Proof and company
 

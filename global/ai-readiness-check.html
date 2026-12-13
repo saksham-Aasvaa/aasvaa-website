@@ -6,12 +6,12 @@
 <title>Free AI Fit Check | Aasvaa Global</title>
 <link rel="canonical" href="https://www.aasvaalabs.com/global/ai-readiness-check">
 <link rel="alternate" hreflang="en" href="https://www.aasvaalabs.com/global/ai-readiness-check">
-<link rel="alternate" hreflang="en-IN" href="https://www.aasvaalabs.com/aari-readiness-check">
+<link rel="alternate" hreflang="en-IN" href="https://www.aasvaalabs.com/ai-fit-check-start">
 <meta name="description" content="Free AI readiness check for your organisation. About 5 minutes: a score across 8 areas, including security and cost, use cases that fit you and a 90-day plan.">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Aasvaa Innovation Labs">
-<meta property="og:title" content="Free AI readiness check | Aasvaa">
+<meta property="og:title" content="Free AI Fit Check | Aasvaa">
 <meta property="og:description" content="About 5 minutes: a score across 8 areas, including security and cost, use cases that fit you and a 90-day plan.">
 <meta property="og:url" content="https://www.aasvaalabs.com/global/ai-readiness-check">
 <meta property="og:image" content="https://www.aasvaalabs.com/assets/brand/og-image.jpg">
@@ -580,7 +580,7 @@ details.priv p{margin-top:4px;line-height:1.5}
 <section id="intro">
   <div class="hero">
     <div>
-      <span class="kicker">AARI · Free AI Readiness Check</span>
+      <span class="kicker">AI Fit Check · Free</span>
       <h1>How ready is <span class="hl" id="heroOrg">your organisation</span> for AI?</h1>
       <p class="sub">12 quick steps, mostly taps. Watch your AI shape build as you answer, then get your score across 8 areas, including security and cost, the use cases that fit you, and a 90-day plan.</p>
       <div class="startbox">
@@ -591,7 +591,7 @@ details.priv p{margin-top:4px;line-height:1.5}
         <input class="inp" id="orgName" maxlength="60" autocomplete="organization" placeholder="For example, your company or department name">
         <div class="err" id="orgErr"></div>
         <div class="startrow">
-          <button class="btn dark" id="startBtn" type="button">Get my free AI score <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <button class="btn dark" id="startBtn" type="button">Take the free AI Fit Check <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
         </div>
         <div class="resume hidden" id="resumeRow">You have a check in progress. <button type="button" id="resumeBtn">Continue where you left off</button></div>
         <div class="ticks">
@@ -641,7 +641,7 @@ details.priv p{margin-top:4px;line-height:1.5}
     <h2>How it works</h2>
     <div class="steps3">
       <div class="st3"><i>1</i><div><b>Answer</b><p class="disc">Tap the options that fit. Many questions allow more than one answer.</p></div></div>
-      <div class="st3"><i>2</i><div><b>See your score</b><p class="disc">Your overall score and area scores appear as soon as you finish.</p></div></div>
+      <div class="st3"><i>2</i><div><b>See your score</b><p class="disc">Your AI Readiness Index and area scores appear as soon as you finish.</p></div></div>
       <div class="st3"><i>3</i><div><b>Get the full report</b><p class="disc">Share your name and email to open the full report and save it as a PDF.</p></div></div>
     </div>
     <div class="trust">
@@ -653,8 +653,8 @@ details.priv p{margin-top:4px;line-height:1.5}
   </div>
 
   <div class="band on-dark">
-    <h3>Five minutes to your AI score.</h3>
-    <button class="btn lemon" type="button" id="startBtn2">Get my free AI score</button>
+    <h3>Five minutes to your AI Readiness Index.</h3>
+    <button class="btn lemon" type="button" id="startBtn2">Take the free AI Fit Check</button>
     <a class="btn line" id="bandDemo" href="#" target="_blank" rel="noopener">Book a demo</a>
   </div>
 </section>
@@ -1619,7 +1619,7 @@ function sendLead(){
 }
 function leadMsg(C){
   const pk=product(C),ucs=useCases(C);
-  return "Hi Aasvaa, I just took the AI Readiness Check.\n"+
+  return "Hi Aasvaa, I just took the AI Fit Check.\n"+
     "Organisation: "+S.org+" ("+TYPES[S.type].label+", "+(sizeRow()[1]||"")+")\n"+
     "Score: "+C.overall+"/100, "+LEVELS[C.lvl].n+"\n"+
     "Security: "+C.sc.sec+", Cost readiness: "+C.sc.cost+"\n"+
@@ -1673,12 +1673,12 @@ function renderReport(){
   const today=new Date().toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"});
   const secFirst=C.sc.sec!==null&&C.sc.sec<40;
   let h='<div class="rep">';
-  h+='<div class="printhead"><img src="'+document.querySelector(".logo img").src+'" alt=""><b>Aasvaa Innovation Labs</b> · AI Readiness Report · '+esc(today)+'</div>';
+  h+='<div class="printhead"><img src="'+document.querySelector(".logo img").src+'" alt=""><b>Aasvaa Innovation Labs</b> · AI Readiness Index report · '+esc(today)+'</div>';
 
   /* cover */
   const c=2*Math.PI*54;
   h+='<div class="cover on-dark"><div class="mini"><svg viewBox="0 0 132 132"><circle cx="66" cy="66" r="54" fill="none" stroke="#2E322E" stroke-width="12"/><circle cx="66" cy="66" r="54" fill="none" stroke="#F6ED49" stroke-width="12" stroke-linecap="round" stroke-dasharray="'+c.toFixed(1)+'" stroke-dashoffset="'+(c*(1-C.overall/100)).toFixed(1)+'"/></svg><b>'+C.overall+'</b></div><div>';
-  h+='<div class="kick">AI readiness report</div><h1>'+esc(S.org)+'</h1><div class="who">'+esc(T.label)+' · '+esc(sizeRow()[1]||"")+' · Prepared for '+esc(S.lead.name)+' on '+esc(today)+'</div>';
+  h+='<div class="kick">AI Readiness Index report</div><h1>'+esc(S.org)+'</h1><div class="who">'+esc(T.label)+' · '+esc(sizeRow()[1]||"")+' · Prepared for '+esc(S.lead.name)+' on '+esc(today)+'</div>';
   h+='<span class="lvl">'+esc(L.n)+': '+esc(lc(L.t))+'</span>';
   h+='<p class="sum">'+esc(summary(C,best,worst,ucs))+'</p><p class="flav">'+esc(T.flav)+'</p></div></div>';
 
@@ -1694,7 +1694,7 @@ function renderReport(){
   h+='<nav class="rnav noprint" aria-label="Report sections">'+nav.map((n,i)=>'<a href="#'+n[0]+'"'+(i===0?' class="cur"':'')+'>'+n[1]+'</a>').join("")+'</nav>';
 
   /* scores */
-  h+='<section class="sec" id="s-scores"><h3>Your scores in eight areas</h3><p class="ss">Overall score '+C.overall+' out of 100. Each area is weighted by how much it matters for AI. Security and cost carry the most weight after data.</p>';
+  h+='<section class="sec" id="s-scores"><h3>Your scores in eight areas</h3><p class="ss">AI Readiness Index '+C.overall+' out of 100. Each area is weighted by how much it matters for AI. Security and cost carry the most weight after data.</p>';
   if(C.cap)h+='<div class="warnbar">'+ic("alert")+'<span>'+esc(capNote(C))+'</span></div>';
   h+='<details class="how" style="margin:0 0 14px"><summary>'+ic("chev")+'How your score is worked out</summary><p>Each answer scores from 0 to 100. An area score is the average of your answers in that area. Questions that did not apply to you were not asked and do not count. Your overall score is the weighted average of the eight areas:</p><div class="weights">'+AREAS.slice().sort((a,b)=>b.w-a.w).map(a=>'<div><span>'+esc(pv(shortArea(a.k)))+'</span><b>'+a.w+'%</b></div>').join("")+'</div><p>Two safety rules apply. If data scores under 30, the level stays at Starter, because AI needs reliable data. If security scores under 40, the level stays at Builder until the basics are in place.</p></details>';
   h+='<div class="two"><div class="radar">'+bigRadar(C)+'</div><div class="acards">';
@@ -1774,7 +1774,7 @@ function summary(C,best,worst,ucs){
   return o+" is well placed to use AI across the organisation. The focus now is on bigger projects, starting with "+first+", and on measuring what each one returns.";
 }
 function selfMsg(C,ucs){
-  return "My AI Readiness Check for "+S.org+": "+C.overall+"/100 ("+LEVELS[C.lvl].n+"). Best first use case: "+pv(ucs[0].u.n)+". Security: "+C.sc.sec+"/100. Cost readiness: "+C.sc.cost+"/100.";
+  return "My AI Readiness Index for "+S.org+": "+C.overall+"/100 ("+LEVELS[C.lvl].n+"). Best first use case: "+pv(ucs[0].u.n)+". Security: "+C.sc.sec+"/100. Cost readiness: "+C.sc.cost+"/100.";
 }
 function costSec(C,K){
   const g=grp();const br=budgetRow();

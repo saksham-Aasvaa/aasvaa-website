@@ -50,6 +50,26 @@
   ],
   "redirects": [
     {
+      "source": "/manthaan-lite",
+      "destination": "/manthaan-desk",
+      "permanent": true
+    },
+    {
+      "source": "/aari",
+      "destination": "/ai-fit-check",
+      "permanent": true
+    },
+    {
+      "source": "/aari-readiness-check",
+      "destination": "/ai-fit-check-start",
+      "permanent": true
+    },
+    {
+      "source": "/aari-demo",
+      "destination": "/manthaan-desk-demo",
+      "permanent": true
+    },
+    {
       "source": "/about",
       "destination": "/company",
       "permanent": true
@@ -101,7 +121,7 @@
     },
     {
       "source": "/aari-readiness",
-      "destination": "/aari",
+      "destination": "/ai-fit-check",
       "permanent": true
     },
     {
