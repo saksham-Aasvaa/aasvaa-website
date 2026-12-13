@@ -130,9 +130,15 @@
   // ROI calculator: indicative productivity value, all maths in the browser
   d.querySelectorAll('[data-roi]').forEach(function(box){
     var sec=box.closest('section')||d;
+    // money in rupees on the India site; boxes marked data-cur="USD" (global site) show US dollars in the page's language
+    var usdBox=box.getAttribute('data-cur')==='USD';
+    var lg=(d.documentElement.lang||'en').slice(0,2), loc=usdBox?({de:'de-DE',it:'it-IT'}[lg]||'en-US'):'en-IN';
+    var money=usdBox?function(x){try{return new Intl.NumberFormat(loc,{style:'currency',currency:'USD',maximumFractionDigits:0}).format(Math.round(x));}catch(e){return (x<0?'-':'')+'$'+Math.round(Math.abs(x)).toLocaleString('en-US');}}:inr;
+    var num=function(x,f){return f?x.toLocaleString(usdBox?loc:'en-US',{minimumFractionDigits:f,maximumFractionDigits:f}):Math.round(x).toLocaleString(loc);};
+    var tw=function(k,v){return box.getAttribute('data-t-'+k)||v;};
     var ranges=box.querySelectorAll('.sl-r'), nums=box.querySelectorAll('.sl-num');
     var get=function(k){var el=box.querySelector('.sl-num[data-k="'+k+'"]')||box.querySelector('input[data-k="'+k+'"]');var n=parseFloat(el&&el.value);return isFinite(n)&&n>0?n:0;};
-    var days=function(){var r=box.querySelector('input[data-k="days"]:checked');return r?+r.value:312;};
+    var days=function(){var r=box.querySelector('input[data-k="days"]:checked');return r?+r.value:(usdBox?260:312);};
     var o=function(k,t){var el=box.querySelector('[data-o="'+k+'"]');if(el&&el.textContent!==t){el.textContent=t;}};
     var fill=function(r){var mn=+r.min,mx=+r.max,v=Math.min(Math.max(+r.value,mn),mx);r.style.setProperty('--p',((v-mn)/(mx-mn)*100)+'%');};
     var last={};
@@ -141,13 +147,13 @@
       var monthHrs=emp*hrs*dy/12, saved=emp*hrs*dy*cut/100;
       var year=saved*rate, month=year/12, setup=get('setup'), mon=get('month');
       var net=year-setup-12*mon, gain=month-mon;
-      o('year',inr(year));o('hours',Math.round(saved).toLocaleString('en-IN'));o('month',inr(month));
-      o('fte',(saved/(8*dy)).toFixed(1));
-      o('now',Math.round(monthHrs).toLocaleString('en-IN'));o('after',Math.round(monthHrs*(1-cut/100)).toLocaleString('en-IN'));
+      o('year',money(year));o('hours',num(saved));o('month',money(month));
+      o('fte',usdBox?num(saved/(8*dy),1):(saved/(8*dy)).toFixed(1));
+      o('now',num(monthHrs));o('after',num(monthHrs*(1-cut/100)));
       var a=box.querySelector('[data-w="after"]');if(a)a.style.width=Math.max(2,100-cut)+'%';
       var pay=box.querySelector('[data-pay]');
-      if(pay){pay.hidden=!(setup||mon);o('net',inr(net));
-        o('pay',gain<=0?'Running cost is higher':(setup?(Math.ceil(setup/gain*10)/10)+' months':'From month one'));}
+      if(pay){pay.hidden=!(setup||mon);o('net',money(net));
+        o('pay',gain<=0?tw('higher','Running cost is higher'):(setup?(usdBox?num(Math.ceil(setup/gain*10)/10,1):(Math.ceil(setup/gain*10)/10))+' '+tw('months','months'):tw('first','From month one')));}
       var yb=box.querySelector('[data-o="year"]');if(yb&&last.y!==undefined&&Math.round(last.y)!==Math.round(year)){yb.classList.remove('bump');void yb.offsetWidth;yb.classList.add('bump');}
       last={y:year,emp:emp,hrs:hrs,rate:rate,cut:cut,days:dy,setup:setup,mon:mon,saved:saved,monthHrs:monthHrs};
     };
@@ -164,13 +170,13 @@
     var lf=sec.querySelector('[data-lead="roi"]');
     if(lf){lf.addEventListener('submit',function(e){e.preventDefault();
       var em=lf.querySelector('[name=email]'),err=lf.querySelector('.cl-err'),v=em.value.trim();
-      if(!okMail(v)){em.setAttribute('aria-invalid','true');err.textContent='Please add a valid email so we can reply.';em.focus();return;}
+      if(!okMail(v)){em.setAttribute('aria-invalid','true');err.textContent=tw('err','Please add a valid email so we can reply.');em.focus();return;}
       em.setAttribute('aria-invalid','false');err.textContent='';
       var L=last;
       sendLead({Name:lf.querySelector('[name=name]').value.trim(),Email:v,Business:lf.querySelector('[name=org]').value.trim(),
         Industry:'ROI calculator','Team size':String(L.emp),Goals:'ROI estimate',
-        'Est. money a year':inr(L.y),'Est. hours a month':String(Math.round(L.saved/12)),
-        'All answers':'people='+L.emp+', hours a day='+L.hrs+', cost an hour='+L.rate+', share saved='+L.cut+'%, working days='+L.days+', set-up='+L.setup+', running a month='+L.mon,
+        'Est. money a year':money(L.y),'Est. hours a month':String(Math.round(L.saved/12)),
+        'All answers':(usdBox?'edition=global, currency=USD, ':'')+'people='+L.emp+', hours a day='+L.hrs+', cost an hour='+L.rate+', share saved='+L.cut+'%, working days='+L.days+', set-up='+L.setup+', running a month='+L.mon,
         hp:lf.querySelector('[name=hp]').value});
       lf.classList.add('sent');var dn=lf.querySelector('.cl-done');if(dn){dn.hidden=false;}
     });
@@ -198,15 +204,16 @@
       'Partner or SI':['Discuss partnership','Build, sell or deploy Manthaan with us.','Tell us about your clients and the projects you run. We will come back with where Manthaan fits first.','A partnership'],
       'Other':['Book a demo','See Manthaan on your own use case.','Tell us what you want to solve. We will set up a demo around it, or a workshop for government departments.','Not sure yet']
     };
+    var EN=(d.documentElement.lang||'en').slice(0,2)==='en';
     var setIntent=function(t){var m=INTENT[t];if(!m)return;
-      if(q('c-k'))q('c-k').textContent=m[0];if(q('c-h'))q('c-h').textContent=m[1];if(q('c-l'))q('c-l').textContent=m[2];
-      var sel=q('f-demo');if(sel){for(var i=0;i<sel.options.length;i++){if(sel.options[i].text===m[3]){sel.selectedIndex=i;break;}}}};
+      if(EN&&q('c-k'))q('c-k').textContent=m[0];if(EN&&q('c-h'))q('c-h').textContent=m[1];if(EN&&q('c-l'))q('c-l').textContent=m[2];
+      var sel=q('f-demo');if(sel){for(var i=0;i<sel.options.length;i++){if(sel.options[i].value===m[3]){sel.selectedIndex=i;break;}}}};
     if(topic){var r=form.querySelector('input[name=type][value="'+topic.replace(/"/g,'')+'"]'); if(r){r.checked=true;setIntent(r.value);}}
     form.addEventListener('change',function(e){if(e.target.name==='type')setIntent(e.target.value);});
     var fields=[['f-name','e-name','Please add your name.'],['f-org','e-org','Please add your organisation.'],['f-email','e-email','Please add a valid email.'],['f-msg','e-msg','Tell us briefly what you want to solve.']];
     var check=function(show){var first=null;fields.forEach(function(f){var el=q(f[0]),v=el.value.trim(),ok=v.length>1;
       if(f[0]==='f-email')ok=okMail(v);
-      if(show){el.setAttribute('aria-invalid',ok?'false':'true');q(f[1]).textContent=ok?'':f[2];}
+      if(show){el.setAttribute('aria-invalid',ok?'false':'true');q(f[1]).textContent=ok?'':(el.getAttribute('data-err')||f[2]);}
       if(!ok&&!first)first=el;});return first;};
     var type=function(){return (form.querySelector('input[name=type]:checked')||{}).value||'';};
     var compose=function(){
@@ -236,4 +243,39 @@
   }
 
   d.querySelectorAll('[data-year]').forEach(function(el){el.textContent=new Date().getFullYear();});
+})();
+
+// India | Global and language menu: remember the choice; offer the other edition once
+(function(){
+  var d=document, KEY='aasvaa-site';
+  var get=function(){try{return localStorage.getItem(KEY);}catch(e){return null;}};
+  var set=function(v){try{localStorage.setItem(KEY,v);}catch(e){}};
+  d.querySelectorAll('[data-site-pref]').forEach(function(a){a.addEventListener('click',function(){set(a.getAttribute('data-site-pref'));});});
+  d.addEventListener('click',function(e){d.querySelectorAll('details.sm[open]').forEach(function(m){if(!m.contains(e.target))m.removeAttribute('open');});});
+  d.addEventListener('keydown',function(e){if(e.key==='Escape')d.querySelectorAll('details.sm[open]').forEach(function(m){m.removeAttribute('open');});});
+  var menu=d.querySelector('details.sm'); if(!menu||get())return;
+  var cur=(menu.querySelector('a[aria-current]')||{}).getAttribute?menu.querySelector('a[aria-current]').getAttribute('data-site-pref'):'';
+  var tz='',lang=(navigator.language||'').slice(0,2).toLowerCase();
+  try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';}catch(e){}
+  var inIndia=/^Asia\/(Kolkata|Calcutta)$/.test(tz);
+  var want=null;
+  if(cur==='india'&&tz&&!inIndia)want=(['de','it','ar'].indexOf(lang)>-1?lang:'en');
+  else if(cur!=='india'&&inIndia)want='india';
+  else if(cur==='en'&&['de','it','ar'].indexOf(lang)>-1)want=lang;
+  if(!want||want===cur)return;
+  var link=menu.querySelector('a[data-site-pref="'+want+'"]'); if(!link)return;
+  var T={india:['In India? Our India site has prices in rupees, Manthaan Lite and the free AI score.','Go to the India site'],
+    en:['Visiting from outside India? See Aasvaa Global.','Open the global site'],
+    de:['Diese Seite gibt es auch auf Deutsch.','Auf Deutsch lesen'],
+    it:['Questa pagina è disponibile anche in italiano.','Leggi in italiano'],
+    ar:['هذه الصفحة متاحة أيضًا باللغة العربية.','اقرأ بالعربية']};
+  var t=T[want], bar=d.createElement('div');
+  bar.className='geo-bar'; bar.setAttribute('role','region'); bar.setAttribute('aria-label','Site suggestion');
+  if(want!=='india'&&want!=='en'){bar.setAttribute('lang',want);if(want==='ar')bar.setAttribute('dir','rtl');}
+  var p=d.createElement('p'); p.textContent=t[0];
+  var a=d.createElement('a'); a.className='btn btn-y'; a.href=link.getAttribute('href'); a.textContent=t[1];
+  a.addEventListener('click',function(){set(want);});
+  var x=d.createElement('button'); x.type='button'; x.setAttribute('aria-label','Close'); x.textContent='×';
+  x.addEventListener('click',function(){set(cur||'stay');bar.remove();});
+  bar.appendChild(p);bar.appendChild(a);bar.appendChild(x);d.body.appendChild(bar);
 })();
