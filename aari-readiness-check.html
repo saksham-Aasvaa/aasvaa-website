@@ -1325,7 +1325,7 @@ function setShape(vals,animate){
   };
   if(!animate||reduce||!window.requestAnimationFrame){apply(1);return;}
   const t0=performance.now(),d=560;
-  const f=now=>{const p=Math.min(1,(now-t0)/d);apply(1-Math.pow(1-p,3));if(p<1)requestAnimationFrame(f);};
+  const f=now=>{const p=Math.max(0,Math.min(1,(now-t0)/d));apply(1-Math.pow(1-p,3));if(p<1)requestAnimationFrame(f);};
   requestAnimationFrame(f);
 }
 function renderLive(animate){
@@ -1573,7 +1573,7 @@ function capNote(C){
   if(C.cap==="data")return "Your overall score points higher, but the level is held at Starter until the data foundation is stronger. AI is only as good as the data it works on.";
   return "Your overall score points higher, but the level is held at Builder until security basics are in place.";
 }
-function countUp(el,to){if(reduce){el.textContent=to;return;}const t0=performance.now(),d=1100;const f=t=>{const p=Math.min(1,(t-t0)/d);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f);};requestAnimationFrame(f);}
+function countUp(el,to){if(reduce){el.textContent=to;return;}const t0=performance.now(),d=1100;const f=t=>{const p=Math.max(0,Math.min(1,(t-t0)/d));el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f);};requestAnimationFrame(f);}
 
 /* =================== lead =================== */
 function submitLead(e){
