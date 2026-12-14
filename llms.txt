@@ -26,6 +26,7 @@ Key facts:
 
 ## Blog
 
+- [Why AI chat tools get Tally and MIS totals wrong, and how to fix it](https://www.aasvaalabs.com/blog/why-ai-gets-tally-totals-wrong): AI chat tools often get Tally and MIS totals wrong. Here is why it happens and how running code on your data gives totals you can check and trust.
 - [What sovereign AI means for Indian government departments](https://www.aasvaalabs.com/blog/sovereign-ai-for-government-departments-india): What sovereign AI means for an Indian government department, what to check before you buy, and how to start with one workflow that keeps data inside.
 - [How to check your organisation's AI readiness in 8 areas](https://www.aasvaalabs.com/blog/how-to-check-ai-readiness): A simple way to check if your business or department is ready for AI: eight areas to score, questions to ask in each, and signs you are ready to start.
 - [Using AI on SAP and Tally data in manufacturing: a practical start](https://www.aasvaalabs.com/blog/ai-on-sap-and-tally-data-manufacturing): A practical way for Indian manufacturers to use AI on the data SAP, Tally and plant spreadsheets already hold: read first, one workflow, data kept inside.

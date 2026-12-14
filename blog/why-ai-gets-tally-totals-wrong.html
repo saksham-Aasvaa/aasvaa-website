@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="alternate" type="application/rss+xml" title="Aasvaa blog" href="https://www.aasvaalabs.com/blog/feed.xml">
+<title>Why AI Gets Tally Totals Wrong, and How to Fix It | Aasvaa</title>
+<meta name="description" content="AI chat tools often get Tally and MIS totals wrong. Here is why it happens and how running code on your data gives totals you can check and trust.">
+<meta name="theme-color" content="#0E100E">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://www.aasvaalabs.com/blog/why-ai-gets-tally-totals-wrong">
+<meta property="og:url" content="https://www.aasvaalabs.com/blog/why-ai-gets-tally-totals-wrong">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-14">
+<meta property="article:modified_time" content="2026-12-14">
+<meta property="article:section" content="Business">
+<meta property="article:author" content="Aasvaa Innovation Labs">
+<meta property="og:site_name" content="Aasvaa Innovation Labs">
+<meta property="og:title" content="Why AI Gets Tally Totals Wrong, and How to Fix It | Aasvaa">
+<meta property="og:description" content="AI chat tools often get Tally and MIS totals wrong. Here is why it happens and how running code on your data gives totals you can check and trust.">
+<meta property="og:locale" content="en_IN">
+<meta property="og:image" content="https://www.aasvaalabs.com/assets/brand/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aasvaa Innovation Labs, makers of Manthaan OS">
+<meta name="twitter:title" content="Why AI Gets Tally Totals Wrong, and How to Fix It | Aasvaa">
+<meta name="twitter:description" content="AI chat tools often get Tally and MIS totals wrong. Here is why it happens and how running code on your data gives totals you can check and trust.">
+<meta name="twitter:image" content="https://www.aasvaalabs.com/assets/brand/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/assets/brand/favicon.png">
+<link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css?v=a5e9c86e">
+
+<script>document.documentElement.className+=" js"</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "@id": "https://www.aasvaalabs.com/blog/why-ai-gets-tally-totals-wrong#post", "headline": "Why AI chat tools get Tally and MIS totals wrong, and how to fix it", "description": "AI chat tools often get Tally and MIS totals wrong. Here is why it happens and how running code on your data gives totals you can check and trust.", "datePublished": "2026-12-14", "dateModified": "2026-12-14", "inLanguage": "en-IN", "articleSection": "Business", "author": {"@type": "Organization", "@id": "https://www.aasvaalabs.com/#org", "name": "Aasvaa Innovation Labs", "url": "https://www.aasvaalabs.com/"}, "publisher": {"@id": "https://www.aasvaalabs.com/#org", "@type": "Organization", "name": "Aasvaa Innovation Labs", "logo": {"@type": "ImageObject", "url": "https://www.aasvaalabs.com/assets/brand/logo-dark@2x.png"}}, "image": "https://www.aasvaalabs.com/assets/brand/og-image.jpg", "mainEntityOfPage": "https://www.aasvaalabs.com/blog/why-ai-gets-tally-totals-wrong", "url": "https://www.aasvaalabs.com/blog/why-ai-gets-tally-totals-wrong", "isPartOf": {"@id": "https://www.aasvaalabs.com/blog#blog"}, "abstract": "A chat model writes the most likely next words; it does not add up your ledger. When you paste a Tally export or MIS sheet into a chat tool, it may read only part of the file, guess at sums and miss rules like the April to March financial year. The fix is to let code compute every total from the data and let the AI explain the result, with a link to the rows it used."}, {"@type": "WebPage", "@id": "https://www.aasvaalabs.com/blog/why-ai-gets-tally-totals-wrong", "url": "https://www.aasvaalabs.com/blog/why-ai-gets-tally-totals-wrong", "name": "Why AI chat tools get Tally and MIS totals wrong, and how to fix it", "inLanguage": "en-IN", "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".post-h1", ".qa p"]}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.aasvaalabs.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.aasvaalabs.com/blog"}, {"@type": "ListItem", "position": 3, "name": "Why AI chat tools get Tally and MIS totals wrong, and how to fix it", "item": "https://www.aasvaalabs.com/blog/why-ai-gets-tally-totals-wrong"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/" aria-label="Aasvaa Innovation Labs home"><img src="/assets/brand/logo-dark.png" srcset="/assets/brand/logo-dark@2x.png 2x" alt="Aasvaa Innovation Labs" width="142" height="38"></a>
+    <nav aria-label="Main"><ul class="menu"><li><a href="/platform">Manthaan OS</a></li><li><a href="/government">Government</a></li><li><a href="/enterprise">Enterprise</a></li><li><a href="/manthaan-desk">Manthaan Desk</a></li><li><a href="/viksit-rajasthan">Proof</a></li><li><a href="/partners">Partners</a></li><li><a href="/company">Company</a></li><li><a class="hot" href="/ai-fit-check"><span class="hot-dot" aria-hidden="true"></span>Free AI Fit Check</a></li></ul></nav>
+    <details class="sm"><summary aria-label="Choose site and language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>India</span></summary><div class="sm-pop"><p>India</p><a href="/blog" hreflang="en-IN" lang="en" data-site-pref="india" aria-current="true">India<small>English, prices in rupees</small></a><p>Global</p><a href="/global/" hreflang="en" lang="en" data-site-pref="en">English</a><a href="/global/fr/" hreflang="fr" lang="fr" data-site-pref="fr">Français</a><a href="/global/de/" hreflang="de" lang="de" data-site-pref="de">Deutsch</a><a href="/global/it/" hreflang="it" lang="it" data-site-pref="it">Italiano</a><a href="/global/es/" hreflang="es" lang="es" data-site-pref="es">Español</a><a href="/global/pt/" hreflang="pt" lang="pt" data-site-pref="pt">Português</a><a href="/global/id/" hreflang="id" lang="id" data-site-pref="id">Bahasa Indonesia</a><a href="/global/ru/" hreflang="ru" lang="ru" data-site-pref="ru">Русский</a><a href="/global/ar/" hreflang="ar" lang="ar" data-site-pref="ar">العربية</a><a href="/global/zh/" hreflang="zh-Hans" lang="zh-Hans" data-site-pref="zh">简体中文</a><a href="/global/ja/" hreflang="ja" lang="ja" data-site-pref="ja">日本語</a><a href="/global/ko/" hreflang="ko" lang="ko" data-site-pref="ko">한국어</a><a href="/global/th/" hreflang="th" lang="th" data-site-pref="th">ไทย</a></div></details>
+    <a class="btn btn-o btn-s nav-cta" href="/contact">Book a demo</a>
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mob"><i></i></button>
+  </div>
+  <div class="mob" id="mob">
+    <a class="m hot" href="/ai-fit-check">Free AI Fit Check<span>About 5 minutes. A score across 8 areas and a 90-day plan.</span></a>
+    <a class="m" href="/">Home<span>Start here</span></a>
+    <a class="m" href="/platform">Manthaan OS<span>The engine under every product</span></a><a class="m" href="/government">Government<span>Governance OS, ONE and Assistant</span></a><a class="m" href="/enterprise">Enterprise<span>Factory OS and private AI for business</span></a><a class="m" href="/manthaan-desk">Manthaan Desk<span>Your first, fastest step into AI</span></a><a class="m" href="/viksit-rajasthan">Proof<span>Live with the Government of Rajasthan</span></a><a class="m" href="/partners">Partners<span>Build, sell or deploy Manthaan with us</span></a><a class="m" href="/company">Company<span>Who we are and what we have built</span></a>
+    <a class="m" href="/blog" aria-current="page">Blog<span>Plain answers on sovereign AI in India</span></a>
+    <a class="m" href="/contact">Contact<span>Book a demo, call or WhatsApp</span></a>
+    <a class="m" href="/assets/Aasvaa-Brochure.pdf" download>Brochure<span>Download the Aasvaa brochure (PDF)</span></a>
+    <a class="btn btn-o" href="/contact">Book a demo <span class="arr" aria-hidden="true">&rarr;</span></a>
+  </div>
+</header>
+<main id="main">
+
+<section class="ph dark"><div class="wrap"><div class="ph-text"><div class="crumbs"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/blog">Blog</a><span aria-hidden="true">/</span><span>Business</span></div><p class="pmeta"><span class="tag ill">Business</span><span>By Aasvaa Innovation Labs</span><time datetime="2026-12-14">14 December 2026</time><span>3 min read</span></p>
+<h1 class="t-h2 post-h1">Why AI chat tools get Tally and MIS totals wrong, and how to fix it</h1></div></div></section>
+<section class="sec post-sec">
+  <div class="wrap post-grid">
+    <article class="post">
+      <div class="qa"><span class="kicker">Short answer</span><p>A chat model writes the most likely next words; it does not add up your ledger. When you paste a Tally export or MIS sheet into a chat tool, it may read only part of the file, guess at sums and miss rules like the April to March financial year. The fix is to let code compute every total from the data and let the AI explain the result, with a link to the rows it used.</p></div>
+      <p>Owners and accountants are trying AI chat tools on their own numbers. They paste a Tally export or a monthly MIS sheet and ask, "What were our sales last quarter?" The answer comes back fast and sounds sure. Then someone checks it against Tally, and it is off.</p>
+<p>This is not a sign that AI is useless for accounts. It is a sign that the tool is being asked to do a job it was not built for.</p>
+<h2 id="why-do-ai-chat-tools-get-totals-wrong">Why do AI chat tools get totals wrong?</h2>
+<p>A language model is built to write the most likely next words. It is very good at reading, summarising and explaining. It is not a calculator, and four things trip it up on accounts data:</p>
+<ul><li><b>It does not really add.</b> When a model "totals" a column, it is predicting what a total looks like. On a few rows it is often right. On hundreds of vouchers it drifts.</li><li><b>It may not read the whole file.</b> Large exports can go past what the tool reads in one go. It answers from the part it saw, and it rarely tells you so.</li><li><b>Accounting rules are not obvious from the data.</b> Is the amount with or without GST? Should cancelled or optional vouchers count? Does "last year" mean the calendar year or the April to March financial year? A person knows these rules. A chat tool guesses.</li><li><b>Ledger names are messy.</b> The same buyer can appear as "Sharma Traders", "Sharma Trdrs" and "M/s Sharma Traders". A model may treat them as one party in one answer and three in the next.</li></ul>
+<h2 id="how-running-code-on-the-data-fixes-it">How running code on the data fixes it</h2>
+<p>The reliable way is to split the job. Code does the counting, and the AI does the talking.</p>
+<ol><li><b>The question is turned into a query.</b> "Sales last quarter" becomes a precise filter: sales vouchers, a date range in the financial year, cancelled vouchers left out, amounts before or after GST as you decide.</li><li><b>Code runs the query on the full data.</b> Every row is counted, not a sample, and the same question gives the same number every time.</li><li><b>The AI explains the result</b> in plain English or Hindi, for example which three buyers drove the change from last quarter.</li><li><b>The answer shows its source.</b> You can open the exact vouchers or rows behind any number and check them in Tally.</li></ol>
+<h2 id="how-to-check-any-ai-answer-on-your-books">How to check any AI answer on your books</h2>
+<ul><li><b>Tie it out once.</b> Pick one number you already know, such as last month's sales in Tally, and ask the tool for it. If it does not match, stop there.</li><li><b>Ask what was included.</b> A good system can tell you the date range, voucher types and GST treatment it used.</li><li><b>Ask for the rows.</b> If a tool cannot show which records a total came from, do not use that total in a meeting.</li><li><b>Keep it read-only.</b> The AI should read your books, not change them.</li></ul>
+<h2 id="where-aasvaa-fits">Where Aasvaa fits</h2>
+<p><a href="/manthaan-desk">Manthaan Desk</a> is built this way for growing businesses on Tally. It reads Tally, Excel and Google Sheets read-only, computes totals with code from your data, and answers in Hindi or English with a link to the records behind each number. Pricing starts from ₹14,999. Larger plants on SAP and other ERPs can look at <a href="/enterprise">Factory OS</a>.</p>
+<p>Not sure where to start? Take the free <a href="/ai-fit-check">AI Fit Check</a> to get your AI Readiness Index report.</p>
+      <div class="post-faq" id="faq"><div class="head" data-rv><span class="kicker">Quick answers</span><h2 class="t-h2">Questions people ask</h2></div><div class="faq" data-rv><details><summary>Can ChatGPT or other chat tools calculate totals from a Tally export?</summary><p>They can try, but they often get large totals wrong because they predict numbers instead of computing them, and they may not read the whole file. Use a tool that computes totals with code and shows the rows used.</p></details><details><summary>Why does the AI give a different total each time I ask?</summary><p>A chat model's answer can change between attempts. When code computes the total from your data, the same question always gives the same number.</p></details><details><summary>How do I check whether an AI answer on my accounts is right?</summary><p>Ask it for a number you already know from Tally, ask what date range and voucher types it included, and ask to see the records behind the total.</p></details><details><summary>Does the AI need to change my Tally data?</summary><p>No. Reading your books is enough for reports and questions. Keep AI access read-only.</p></details></div><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can ChatGPT or other chat tools calculate totals from a Tally export?", "acceptedAnswer": {"@type": "Answer", "text": "They can try, but they often get large totals wrong because they predict numbers instead of computing them, and they may not read the whole file. Use a tool that computes totals with code and shows the rows used."}}, {"@type": "Question", "name": "Why does the AI give a different total each time I ask?", "acceptedAnswer": {"@type": "Answer", "text": "A chat model's answer can change between attempts. When code computes the total from your data, the same question always gives the same number."}}, {"@type": "Question", "name": "How do I check whether an AI answer on my accounts is right?", "acceptedAnswer": {"@type": "Answer", "text": "Ask it for a number you already know from Tally, ask what date range and voucher types it included, and ask to see the records behind the total."}}, {"@type": "Question", "name": "Does the AI need to change my Tally data?", "acceptedAnswer": {"@type": "Answer", "text": "No. Reading your books is enough for reports and questions. Keep AI access read-only."}}]}</script></div>
+    </article>
+    <aside class="post-side" aria-label="On this page"><p class="side-h">On this page</p><ul><li><a href="#why-do-ai-chat-tools-get-totals-wrong">Why do AI chat tools get totals wrong?</a></li><li><a href="#how-running-code-on-the-data-fixes-it">How running code on the data fixes it</a></li><li><a href="#how-to-check-any-ai-answer-on-your-books">How to check any AI answer on your books</a></li><li><a href="#where-aasvaa-fits">Where Aasvaa fits</a></li><li><a href="#faq">Questions people ask</a></li></ul>
+      <div class="side-cta"><b>Where does AI pay off for you?</b><p>Score 8 areas in about 5 minutes and get a 90-day plan.</p><a class="btn btn-y" href="/ai-fit-check-start">Take the free AI Fit Check <span class="arr" aria-hidden="true">&rarr;</span></a></div></aside>
+  </div>
+</section>
+<section class="sec soft"><div class="wrap"><div class="head" data-rv><span class="kicker">Keep reading</span><h2 class="t-h2">More from the blog</h2></div><div class="g g2"><article class="card bcard" data-rv><div class="bmeta"><span class="tag ill">Government</span><time datetime="2026-12-12">12 December 2026</time></div><h3 class="t-h3"><a href="/blog/sovereign-ai-for-government-departments-india">What sovereign AI means for Indian government departments</a></h3><p class="body">What sovereign AI means for an Indian government department, what to check before you buy, and how to start with one workflow that keeps data inside.</p><a class="more" href="/blog/sovereign-ai-for-government-departments-india" aria-hidden="true" tabindex="-1">Read <span class="arr" aria-hidden="true">&rarr;</span></a></article><article class="card bcard" data-rv><div class="bmeta"><span class="tag ill">AI readiness</span><time datetime="2026-12-12">12 December 2026</time></div><h3 class="t-h3"><a href="/blog/how-to-check-ai-readiness">How to check your organisation's AI readiness in 8 areas</a></h3><p class="body">A simple way to check if your business or department is ready for AI: eight areas to score, questions to ask in each, and signs you are ready to start.</p><a class="more" href="/blog/how-to-check-ai-readiness" aria-hidden="true" tabindex="-1">Read <span class="arr" aria-hidden="true">&rarr;</span></a></article></div></div></section>
+<section class="sec">
+  <div class="wrap">
+    <div class="cta" data-rv>
+      <h2 class="t-h2">Bring one workflow. We will show you Manthaan on it.</h2>
+      <p class="lead">Tell us what you want to solve. We will set up a demo on your own use case, or a workshop for government departments.</p>
+      <div class="btns"><a class="btn btn-y" href="/contact">Book a demo <span class="arr" aria-hidden="true">&rarr;</span></a><a class="btn btn-o" href="/ai-fit-check-start">Take the free AI Fit Check <span class="arr" aria-hidden="true">&rarr;</span></a><a class="btn btn-o" href="https://wa.me/918058888814" target="_blank" rel="noopener">Chat on WhatsApp<span class="sr"> (opens in a new tab)</span> <span class="arr" aria-hidden="true">&#8599;</span></a><a class="btn btn-o" href="/assets/Aasvaa-Brochure.pdf" download>Download the brochure (PDF) <span class="arr" aria-hidden="true">&darr;</span></a></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <img src="/assets/brand/logo-dark.png" srcset="/assets/brand/logo-dark@2x.png 2x" alt="Aasvaa Innovation Labs" width="142" height="38">
+        <p>Sovereign AI for government and enterprise, built in Jaipur. Manthaan OS turns your own records into plans, decisions and finished work.</p>
+      </div>
+      <div><p class="foot-h">Products</p><ul>
+        <li><a href="/platform">Manthaan OS</a></li>
+        <li><a href="/government">Governance OS</a></li>
+        <li><a href="/government#one">Manthaan ONE</a></li>
+        <li><a href="/government#assistant">Manthaan Assistant</a></li>
+        <li><a href="/enterprise">Manthaan Enterprise</a></li>
+        <li><a href="/manthaan-desk">Manthaan Desk</a></li>
+        <li><a href="/ai-fit-check">AI Fit Check: free AI readiness check</a></li>
+      </ul></div>
+      <div><p class="foot-h">Company</p><ul>
+        <li><a href="/viksit-rajasthan">Proof: live in Rajasthan</a></li>
+        <li><a href="/company">About Aasvaa</a></li>
+        <li><a href="/partners">Partner programme</a></li>
+        <li><a href="/blog">Blog</a></li>
+        <li><a href="/ai-fit-check-start">Take the free AI Fit Check</a></li>
+        <li><a href="/assets/Aasvaa-Brochure.pdf" download>Brochure (PDF)</a></li>
+        <li><a href="/contact">Book a demo</a></li>
+        <li><a href="/security">Security</a></li>
+        <li><a href="/privacy">Privacy</a></li>
+      </ul></div>
+      <div><p class="foot-h">Talk to us</p><ul>
+        <li><a href="mailto:saksham@aasvaalabs.com">saksham@aasvaalabs.com</a></li>
+        <li><a href="tel:+918058888814">+91 80588 88814</a></li>
+        <li><a href="https://wa.me/918058888814" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="https://www.linkedin.com/company/aasvaainnovationlabs" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li>313, Shastri Nagar, Jaipur 302016</li>
+      </ul></div>
+    </div>
+    <div class="foot-bot">
+      <span>&copy; <span data-year>2026</span> Aasvaa Universal Private Limited. Aasvaa Innovation Labs is its operating brand. GSTIN 08AAZCA9802E1Z9.</span>
+      <span>Screens marked Illustrative show sample data. <a href="/privacy">Privacy</a></span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/site.js?v=3aefd55f" defer></script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
