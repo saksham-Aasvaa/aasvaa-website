@@ -1,6 +1,6 @@
 # Aasvaa Innovation Labs
 
-> Aasvaa Innovation Labs (Aasvaa Universal Private Limited) is an AI company in Jaipur, India. It builds Manthaan OS, sovereign AI for Indian government and enterprise that runs on premises, in a private or government cloud, or hybrid, connects existing systems such as SAP, Tally, files and portals, answers in Hindi and English with sources, and logs every step.
+> Aasvaa Innovation Labs (Aasvaa Universal Private Limited) is an AI company in Jaipur, India, that builds AI for institutions (Institutional Intelligence Infrastructure). It builds Manthaan OS, sovereign AI for Indian government and enterprise that runs on premises, in a private or government cloud, or hybrid, connects existing systems such as SAP, Tally, files and portals, answers in Hindi and English with sources, and logs every step.
 
 Key facts:
 - Company: Aasvaa Innovation Labs, operating brand of Aasvaa Universal Private Limited, 313, Shastri Nagar, Jaipur 302016, Rajasthan, India.
@@ -12,8 +12,9 @@ Key facts:
 ## Products
 
 - [Manthaan OS](https://www.aasvaalabs.com/platform): the sovereign AI platform under every product; on-premise or cloud; SAP, Tally and files; Hindi and English.
-- [Governance OS](https://www.aasvaalabs.com/government): AI for government departments: plan, decide, budget, execute and allocate. Planning is live in Rajasthan; later stages are being built.
-- [Manthaan Enterprise and Factory OS](https://www.aasvaalabs.com/enterprise): private AI for business and manufacturing on SAP, Tally and plant data. Available for pilot.
+- [Governance OS](https://www.aasvaalabs.com/governance-os): AI for government: plan, decide, budget, execute and allocate, for every Gram Panchayat and ward, rolling up to district and state. Planning is live in Rajasthan; later stages are being built. [AI for government, ONE and Assistant](https://www.aasvaalabs.com/government).
+- [Industrial OS](https://www.aasvaalabs.com/industrial-os): modular AI for manufacturers and miners on SAP, Tally and plant data: Talk to Data, role-wise dashboards, reports and alerts. Standard modules start from ₹4 lakh. Available for pilot.
+- [Manthaan Enterprise](https://www.aasvaalabs.com/enterprise): private AI for business on SAP, Tally, contracts and files, including the Factory OS plant module. Available for pilot.
 - [Manthaan Desk](https://www.aasvaalabs.com/manthaan-desk): a light AI desk for growing businesses that reads Tally, Excel and Google Sheets read-only. Starts from ₹14,999.
 - [AI Fit Check, free AI readiness check](https://www.aasvaalabs.com/ai-fit-check): a free test in 8 areas that gives an AI Readiness Index report and a 90-day plan. [Take the check](https://www.aasvaalabs.com/ai-fit-check-start).
 
@@ -21,7 +22,7 @@ Key facts:
 
 - [Viksit Rajasthan @ 2047 case study](https://www.aasvaalabs.com/viksit-rajasthan): the live state planning portal built on Manthaan.
 - [About Aasvaa](https://www.aasvaalabs.com/company): principles, track record and company details.
-- [Partner programme](https://www.aasvaalabs.com/partners): for system integrators, consultants and technology partners.
+- [Partner programme](https://www.aasvaalabs.com/partners): for system integrators, cloud marketplaces, consultants and technology partners.
 - [Contact and demos](https://www.aasvaalabs.com/contact): book a demo or a government workshop.
 
 ## Blog

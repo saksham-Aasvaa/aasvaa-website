@@ -181,7 +181,7 @@
       ]
     },
     {
-      "source": "/:p(government|enterprise)",
+      "source": "/:p(government|enterprise|governance-os|industrial-os)",
       "destination": "/global/ar/industries",
       "permanent": false,
       "has": [
@@ -342,7 +342,7 @@
       ]
     },
     {
-      "source": "/:p(government|enterprise)",
+      "source": "/:p(government|enterprise|governance-os|industrial-os)",
       "destination": "/global/fr/industries",
       "permanent": false,
       "has": [
@@ -503,7 +503,7 @@
       ]
     },
     {
-      "source": "/:p(government|enterprise)",
+      "source": "/:p(government|enterprise|governance-os|industrial-os)",
       "destination": "/global/de/industries",
       "permanent": false,
       "has": [
@@ -664,7 +664,7 @@
       ]
     },
     {
-      "source": "/:p(government|enterprise)",
+      "source": "/:p(government|enterprise|governance-os|industrial-os)",
       "destination": "/global/it/industries",
       "permanent": false,
       "has": [
@@ -825,7 +825,7 @@
       ]
     },
     {
-      "source": "/:p(government|enterprise)",
+      "source": "/:p(government|enterprise|governance-os|industrial-os)",
       "destination": "/global/es/industries",
       "permanent": false,
       "has": [
@@ -986,7 +986,7 @@
       ]
     },
     {
-      "source": "/:p(government|enterprise)",
+      "source": "/:p(government|enterprise|governance-os|industrial-os)",
       "destination": "/global/pt/industries",
       "permanent": false,
       "has": [
@@ -1147,7 +1147,7 @@
       ]
     },
     {
-      "source": "/:p(government|enterprise)",
+      "source": "/:p(government|enterprise|governance-os|industrial-os)",
       "destination": "/global/zh/industries",
       "permanent": false,
       "has": [
@@ -1308,7 +1308,7 @@
       ]
     },
     {
-      "source": "/:p(government|enterprise)",
+      "source": "/:p(government|enterprise|governance-os|industrial-os)",
       "destination": "/global/ja/industries",
       "permanent": false,
       "has": [
@@ -1469,7 +1469,7 @@
       ]
     },
     {
-      "source": "/:p(government|enterprise)",
+      "source": "/:p(government|enterprise|governance-os|industrial-os)",
       "destination": "/global/ru/industries",
       "permanent": false,
       "has": [
@@ -1630,7 +1630,7 @@
       ]
     },
     {
-      "source": "/:p(government|enterprise)",
+      "source": "/:p(government|enterprise|governance-os|industrial-os)",
       "destination": "/global/ko/industries",
       "permanent": false,
       "has": [
@@ -1791,7 +1791,7 @@
       ]
     },
     {
-      "source": "/:p(government|enterprise)",
+      "source": "/:p(government|enterprise|governance-os|industrial-os)",
       "destination": "/global/th/industries",
       "permanent": false,
       "has": [
@@ -1952,7 +1952,7 @@
       ]
     },
     {
-      "source": "/:p(government|enterprise)",
+      "source": "/:p(government|enterprise|governance-os|industrial-os)",
       "destination": "/global/id/industries",
       "permanent": false,
       "has": [
@@ -2121,7 +2121,7 @@
       ]
     },
     {
-      "source": "/:p(government|enterprise)",
+      "source": "/:p(government|enterprise|governance-os|industrial-os)",
       "destination": "/global/industries",
       "permanent": false,
       "has": [
