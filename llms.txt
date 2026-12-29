@@ -15,7 +15,9 @@ Key facts:
 - [Governance OS](https://www.aasvaalabs.com/governance-os): AI for government: plan, decide, budget, execute and allocate, for every Gram Panchayat and ward, rolling up to district and state. Planning is live in Rajasthan; later stages are being built. [AI for government, ONE and Assistant](https://www.aasvaalabs.com/government).
 - [Industrial OS](https://www.aasvaalabs.com/industrial-os): modular AI for manufacturers and miners on SAP, Tally and plant data: Talk to Data, role-wise dashboards, reports and alerts. Standard modules start from ₹4 lakh. Available for pilot.
 - [Manthaan Enterprise](https://www.aasvaalabs.com/enterprise): private AI for business on SAP, Tally, contracts and files, including the Factory OS plant module. Available for pilot.
-- [Manthaan Desk](https://www.aasvaalabs.com/manthaan-desk): a light AI desk for growing businesses that reads Tally, Excel and Google Sheets read-only. Starts from ₹14,999.
+- [Manthaan Desk Corporate](https://www.aasvaalabs.com/manthaan-desk): a light AI desk for growing businesses that reads Tally, Excel and Google Sheets read-only. From ₹19,999 a year for up to 3 users.
+- [Manthaan Desk Individual](https://www.aasvaalabs.com/individual-desk): Manthaan Desk for one professional, such as a chartered accountant, consultant or property agent. Answers about your own clients and files and drafts reminders for approval. Introductory price ₹9,999 a year for one user, for sign-ups until 31 March 2027, locked for 3 years.
+- [UAE and UK](https://www.aasvaalabs.com/global/uae-uk): Manthaan Desk and Manthaan OS for businesses and governments in the UAE and the UK, with their own country pages and prices.
 - [AI Fit Check, free AI readiness check](https://www.aasvaalabs.com/ai-fit-check): a free test in 8 areas that gives an AI Readiness Index report and a 90-day plan. [Take the check](https://www.aasvaalabs.com/ai-fit-check-start).
 
 ## Proof and company

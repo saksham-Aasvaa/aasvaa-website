@@ -135,6 +135,29 @@
       "permanent": false
     },
     {
+      "source": "/:p(desk|individual-desk|manthaan-desk|manthaan-lite)",
+      "destination": "/global/uae-uk",
+      "permanent": false,
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "(AE|GB)"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "aasvaa-site"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|facebookexternalhit|WhatsApp|Lighthouse|HeadlessChrome|Google-InspectionTool|Mediapartners).*"
+        }
+      ]
+    },
+    {
       "source": "/",
       "destination": "/global/ar",
       "permanent": false,
@@ -204,7 +227,7 @@
       ]
     },
     {
-      "source": "/:p(manthaan-lite|manthaan-desk)",
+      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk)",
       "destination": "/global/ar",
       "permanent": false,
       "has": [
@@ -365,7 +388,7 @@
       ]
     },
     {
-      "source": "/:p(manthaan-lite|manthaan-desk)",
+      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk)",
       "destination": "/global/fr",
       "permanent": false,
       "has": [
@@ -526,7 +549,7 @@
       ]
     },
     {
-      "source": "/:p(manthaan-lite|manthaan-desk)",
+      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk)",
       "destination": "/global/de",
       "permanent": false,
       "has": [
@@ -687,7 +710,7 @@
       ]
     },
     {
-      "source": "/:p(manthaan-lite|manthaan-desk)",
+      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk)",
       "destination": "/global/it",
       "permanent": false,
       "has": [
@@ -848,7 +871,7 @@
       ]
     },
     {
-      "source": "/:p(manthaan-lite|manthaan-desk)",
+      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk)",
       "destination": "/global/es",
       "permanent": false,
       "has": [
@@ -1009,7 +1032,7 @@
       ]
     },
     {
-      "source": "/:p(manthaan-lite|manthaan-desk)",
+      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk)",
       "destination": "/global/pt",
       "permanent": false,
       "has": [
@@ -1170,7 +1193,7 @@
       ]
     },
     {
-      "source": "/:p(manthaan-lite|manthaan-desk)",
+      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk)",
       "destination": "/global/zh",
       "permanent": false,
       "has": [
@@ -1331,7 +1354,7 @@
       ]
     },
     {
-      "source": "/:p(manthaan-lite|manthaan-desk)",
+      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk)",
       "destination": "/global/ja",
       "permanent": false,
       "has": [
@@ -1492,7 +1515,7 @@
       ]
     },
     {
-      "source": "/:p(manthaan-lite|manthaan-desk)",
+      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk)",
       "destination": "/global/ru",
       "permanent": false,
       "has": [
@@ -1653,7 +1676,7 @@
       ]
     },
     {
-      "source": "/:p(manthaan-lite|manthaan-desk)",
+      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk)",
       "destination": "/global/ko",
       "permanent": false,
       "has": [
@@ -1814,7 +1837,7 @@
       ]
     },
     {
-      "source": "/:p(manthaan-lite|manthaan-desk)",
+      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk)",
       "destination": "/global/th",
       "permanent": false,
       "has": [
@@ -1975,7 +1998,7 @@
       ]
     },
     {
-      "source": "/:p(manthaan-lite|manthaan-desk)",
+      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk)",
       "destination": "/global/id",
       "permanent": false,
       "has": [
@@ -2148,7 +2171,7 @@
       ]
     },
     {
-      "source": "/:p(manthaan-lite|manthaan-desk)",
+      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk)",
       "destination": "/global",
       "permanent": false,
       "has": [
