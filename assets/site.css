@@ -1419,3 +1419,22 @@ html[lang="ko"] .kicker,html[lang="th"] .kicker,html[lang="ru"] .kicker{text-tra
 .curpick .note{grid-column:1/-1;margin:0;font-size:12.5px}
 
 .tabs.gx-six .tabbar{flex-wrap:wrap}
+/* laptop widths: keep the whole header row inside the page (1261 to 1560px) */
+@media (min-width:1261px) and (max-width:1560px){
+  .nav-in{gap:12px}
+  .menu{gap:0}
+  .menu a{padding:8px 8px;font-size:14px}
+  .nav-cta.btn-s{padding:9px 14px;font-size:14px}
+}
+@media (min-width:1261px) and (max-width:1360px){
+  .nav-in{gap:8px}
+  .menu a{padding:8px 7px;font-size:13.5px}
+  .brand img{height:34px}
+}
+/* Desk compare table: label each plan on phones */
+@media (max-width:640px){
+  .cmp2 .ir{grid-template-columns:minmax(0,1fr);gap:4px}
+  .cmp2 .ir.ih{display:none}
+  .cmp2 .ir span,.cmp2 .ir span:last-child{grid-column:auto;font-size:14.5px;color:var(--text)}
+  .cmp2 .ir span::before{content:attr(data-l) ": ";font-weight:600;color:var(--faint)}
+}

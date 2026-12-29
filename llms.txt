@@ -17,12 +17,12 @@ Key facts:
 - [Manthaan Enterprise](https://www.aasvaalabs.com/enterprise): private AI for business on SAP, Tally, contracts and files, including the Factory OS plant module. Available for pilot.
 - [Manthaan Desk Corporate](https://www.aasvaalabs.com/manthaan-desk): a light AI desk for growing businesses that reads Tally, Excel and Google Sheets read-only. From ₹19,999 a year for up to 3 users.
 - [Manthaan Desk Individual](https://www.aasvaalabs.com/individual-desk): Manthaan Desk for one professional, such as a chartered accountant, consultant or property agent. Answers about your own clients and files and drafts reminders for approval. Introductory price ₹9,999 a year for one user, for sign-ups until 31 March 2027, locked for 3 years.
-- [UAE and UK](https://www.aasvaalabs.com/global/uae-uk): Manthaan Desk and Manthaan OS for businesses and governments in the UAE and the UK, with their own country pages and prices.
 - [Manthaan Desk for Hospitals](https://www.aasvaalabs.com/manthaan-desk-hospitals): private hospitals and nursing homes: claims, billing and cash, business side only.
-- [Manthaan Desk for Universities and Colleges](https://www.aasvaalabs.com/manthaan-desk-universities): private universities and colleges: admissions, fee dues and report data packs.
-- [Manthaan Desk for Schools](https://www.aasvaalabs.com/manthaan-desk-schools): schools and school groups: fee dues, admission enquiries and parent circulars.
-- [Manthaan Desk for Manufacturers](https://www.aasvaalabs.com/manthaan-desk-manufacturers): small and mid manufacturers: collections, stock and leads from Tally.
-- [Manthaan Desk for Real Estate Developers](https://www.aasvaalabs.com/manthaan-desk-real-estate): real estate developers: buyer payments, site spend and RERA dates.
+- [Manthaan Desk for Universities and Colleges](https://www.aasvaalabs.com/manthaan-desk-universities): admissions, fee dues and report data packs.
+- [Manthaan Desk for Schools](https://www.aasvaalabs.com/manthaan-desk-schools): fee dues, admission enquiries and parent circulars.
+- [Manthaan Desk for Manufacturers](https://www.aasvaalabs.com/manthaan-desk-manufacturers): collections, stock and leads from Tally.
+- [Manthaan Desk for Real Estate Developers](https://www.aasvaalabs.com/manthaan-desk-real-estate): buyer payments, site spend and RERA dates.
+- [UAE and UK](https://www.aasvaalabs.com/global/uae-uk): Manthaan Desk and Manthaan OS for businesses and governments in the UAE and the UK, with their own country pages and prices.
 - [AI Fit Check, free AI readiness check](https://www.aasvaalabs.com/ai-fit-check): a free test in 8 areas that gives an AI Readiness Index report and a 90-day plan. [Take the check](https://www.aasvaalabs.com/ai-fit-check-start).
 
 ## Proof and company

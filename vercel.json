@@ -135,7 +135,7 @@
       "permanent": false
     },
     {
-      "source": "/:p(desk|individual-desk|manthaan-desk|manthaan-lite)",
+      "source": "/:p(desk|individual-desk|manthaan-desk|manthaan-lite|manthaan-desk-hospitals|manthaan-desk-universities|manthaan-desk-schools|manthaan-desk-manufacturers|manthaan-desk-real-estate)",
       "destination": "/global/uae-uk",
       "permanent": false,
       "has": [
@@ -227,7 +227,7 @@
       ]
     },
     {
-      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk)",
+      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk|manthaan-desk-hospitals|manthaan-desk-universities|manthaan-desk-schools|manthaan-desk-manufacturers|manthaan-desk-real-estate)",
       "destination": "/global/ar",
       "permanent": false,
       "has": [
@@ -388,7 +388,7 @@
       ]
     },
     {
-      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk)",
+      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk|manthaan-desk-hospitals|manthaan-desk-universities|manthaan-desk-schools|manthaan-desk-manufacturers|manthaan-desk-real-estate)",
       "destination": "/global/fr",
       "permanent": false,
       "has": [
@@ -549,7 +549,7 @@
       ]
     },
     {
-      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk)",
+      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk|manthaan-desk-hospitals|manthaan-desk-universities|manthaan-desk-schools|manthaan-desk-manufacturers|manthaan-desk-real-estate)",
       "destination": "/global/de",
       "permanent": false,
       "has": [
@@ -710,7 +710,7 @@
       ]
     },
     {
-      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk)",
+      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk|manthaan-desk-hospitals|manthaan-desk-universities|manthaan-desk-schools|manthaan-desk-manufacturers|manthaan-desk-real-estate)",
       "destination": "/global/it",
       "permanent": false,
       "has": [
@@ -871,7 +871,7 @@
       ]
     },
     {
-      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk)",
+      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk|manthaan-desk-hospitals|manthaan-desk-universities|manthaan-desk-schools|manthaan-desk-manufacturers|manthaan-desk-real-estate)",
       "destination": "/global/es",
       "permanent": false,
       "has": [
@@ -1032,7 +1032,7 @@
       ]
     },
     {
-      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk)",
+      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk|manthaan-desk-hospitals|manthaan-desk-universities|manthaan-desk-schools|manthaan-desk-manufacturers|manthaan-desk-real-estate)",
       "destination": "/global/pt",
       "permanent": false,
       "has": [
@@ -1193,7 +1193,7 @@
       ]
     },
     {
-      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk)",
+      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk|manthaan-desk-hospitals|manthaan-desk-universities|manthaan-desk-schools|manthaan-desk-manufacturers|manthaan-desk-real-estate)",
       "destination": "/global/zh",
       "permanent": false,
       "has": [
@@ -1354,7 +1354,7 @@
       ]
     },
     {
-      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk)",
+      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk|manthaan-desk-hospitals|manthaan-desk-universities|manthaan-desk-schools|manthaan-desk-manufacturers|manthaan-desk-real-estate)",
       "destination": "/global/ja",
       "permanent": false,
       "has": [
@@ -1515,7 +1515,7 @@
       ]
     },
     {
-      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk)",
+      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk|manthaan-desk-hospitals|manthaan-desk-universities|manthaan-desk-schools|manthaan-desk-manufacturers|manthaan-desk-real-estate)",
       "destination": "/global/ru",
       "permanent": false,
       "has": [
@@ -1676,7 +1676,7 @@
       ]
     },
     {
-      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk)",
+      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk|manthaan-desk-hospitals|manthaan-desk-universities|manthaan-desk-schools|manthaan-desk-manufacturers|manthaan-desk-real-estate)",
       "destination": "/global/ko",
       "permanent": false,
       "has": [
@@ -1837,7 +1837,7 @@
       ]
     },
     {
-      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk)",
+      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk|manthaan-desk-hospitals|manthaan-desk-universities|manthaan-desk-schools|manthaan-desk-manufacturers|manthaan-desk-real-estate)",
       "destination": "/global/th",
       "permanent": false,
       "has": [
@@ -1998,7 +1998,7 @@
       ]
     },
     {
-      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk)",
+      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk|manthaan-desk-hospitals|manthaan-desk-universities|manthaan-desk-schools|manthaan-desk-manufacturers|manthaan-desk-real-estate)",
       "destination": "/global/id",
       "permanent": false,
       "has": [
@@ -2171,7 +2171,7 @@
       ]
     },
     {
-      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk)",
+      "source": "/:p(manthaan-lite|manthaan-desk|desk|individual-desk|manthaan-desk-hospitals|manthaan-desk-universities|manthaan-desk-schools|manthaan-desk-manufacturers|manthaan-desk-real-estate)",
       "destination": "/global",
       "permanent": false,
       "has": [
