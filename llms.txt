@@ -34,6 +34,8 @@ Key facts:
 
 ## Blog
 
+- [Designing Hindi and English workflows for government departments](https://www.aasvaalabs.com/blog/hindi-english-workflows-government-departments): How a government department can let officers work in Hindi, English or both, keep one record, and show the source behind every AI answer.
+- [Manthaan Desk Corporate vs Individual: which one fits your work](https://www.aasvaalabs.com/blog/manthaan-desk-corporate-vs-individual): Compare Manthaan Desk Individual (₹9,999 a year, one user) and Corporate (from ₹19,999 a year, up to 3 users) and pick the AI desk that fits your work.
 - [Why AI chat tools get Tally and MIS totals wrong, and how to fix it](https://www.aasvaalabs.com/blog/why-ai-gets-tally-totals-wrong): AI chat tools often get Tally and MIS totals wrong. Here is why it happens and how running code on your data gives totals you can check and trust.
 - [What sovereign AI means for Indian government departments](https://www.aasvaalabs.com/blog/sovereign-ai-for-government-departments-india): What sovereign AI means for an Indian government department, what to check before you buy, and how to start with one workflow that keeps data inside.
 - [How to check your organisation's AI readiness in 8 areas](https://www.aasvaalabs.com/blog/how-to-check-ai-readiness): A simple way to check if your business or department is ready for AI: eight areas to score, questions to ask in each, and signs you are ready to start.
